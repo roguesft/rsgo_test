@@ -1,0 +1,35 @@
+$Group "game"
+{
+	"bonesetup"
+	"client"
+	"server"
+	"mathlib"
+	"missionchooser"
+	"shaderlib"
+	"interfaces"
+	"game_shader"
+	"responserules"
+	"togl"
+	"vrad_dll"
+	"vrad_launcher"
+	"vidcfg"
+}
+
+$Group "shaders"
+{
+	"shaderlib"
+//	"game_shader"
+}
+
+$Group "everything"
+{
+	"bonesetup"
+	"client"
+	"server"
+	"mathlib"
+	"missionchooser"
+	"shaderlib"
+	"interfaces"
+	"game_shader"
+	"responserules"
+}

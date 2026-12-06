@@ -1,0 +1,67 @@
+$Project "client"
+{
+	"game\client\client_deferred.vpc"	[$DEFERRED]
+	"game\client\client_template.vpc"	[$TEMPLATE]
+	"game\client\client_hl2.vpc"		[$HL2]
+	"game\client\client_hl2_template.vpc"		[$HL2_TEMPLATE]
+	"game\client\client_episodic.vpc"		[$HL2_EPISODIC]
+	"game\client\client_vectronic.vpc"		[$VECTRONIC]
+	"game\client\client_skeleton.vpc"		[$SKELETON]
+}
+
+$Project "server"
+{
+	"game\server\server_deferred.vpc"	[$DEFERRED]
+	"game\server\server_template.vpc"	[$TEMPLATE]
+	"game\server\server_hl2.vpc"		[$HL2]
+	"game\server\server_hl2_template.vpc"		[$HL2_TEMPLATE]
+	"game\server\server_episodic.vpc"		[$HL2_EPISODIC]
+	"game\server\server_vectronic.vpc"		[$VECTRONIC]
+	"game\server\server_skeleton.vpc"		[$SKELETON]
+}
+
+
+$Project "missionchooser"
+{
+}
+
+
+$Project "shaderlib"
+{
+	"materialsystem\shaderlib\shaderlib.vpc"
+}
+
+$Project "game_shader"
+{
+	"materialsystem\deferredshaders\game_shader_generic_deferred.vpc"	[$DEFERRED]
+}
+
+$Project "responserules"
+{
+	"responserules\runtime\responserules_runtime.vpc"
+}
+
+$Project "interfaces"
+{
+	"interfaces/interfaces.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
+}
+
+$Project "vrad_dll"
+{
+	"utils/vrad/vrad_dll.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
+}
+
+$Project "vrad_launcher"
+{
+	"utils/vrad_launcher/vrad_launcher.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
+}
+
+$Project "bonesetup"
+{
+	"bonesetup/bonesetup.vpc" [$POSIX]
+}
+
+$Project "vidcfg"
+{
+	"videocfg/videocfg.vpc" [$POSIX]
+}

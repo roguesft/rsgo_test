@@ -1,0 +1,26 @@
+//-----------------------------------------------------------------------------
+//	VIDEOCFG.VPC
+//
+//	Project Script
+//-----------------------------------------------------------------------------
+
+$Macro SRCDIR		".."
+
+$include "$SRCDIR\vpc_scripts\source_lib_base.vpc"
+
+
+$Configuration
+{
+	$Compiler
+	{
+		$AdditionalIncludeDirectories	"$BASE;..\public;..\public\videocfg"
+	}
+}
+
+$Project "videocfg"
+{
+	$Folder	"Source Files"
+	{
+        $File   "videocfg.cpp"
+	}
+}
