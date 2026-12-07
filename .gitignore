@@ -21,8 +21,10 @@ ipch
 *.sln
 
 # OSX/Linux build products
-*.mak
+*_linux64*.mak
+*_linux32*.mak
 *.mak.vpc_crc
+rlgo_partner.mak
 *.xcodeproj/
 obj*/
 !devtools/*.mak
