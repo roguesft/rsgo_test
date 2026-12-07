@@ -1,3 +1,6 @@
 [submodule "src/videocfg"]
 	path = src/videocfg
 	url = https://github.com/roguesft/videocfg
+[submodule "src/bonesetup"]
+	path = src/bonesetup
+	url = https://github.com/roguesft/bonesetup-asw
