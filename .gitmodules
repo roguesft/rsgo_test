@@ -1,0 +1,3 @@
+[submodule "src/videocfg"]
+	path = src/videocfg
+	url = https://github.com/roguesft/videocfg
