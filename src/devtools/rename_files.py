@@ -1,24 +1,32 @@
+
 import os
+import uuid
 
 def rename_files_to_lowercase():
-    for filename in os.listdir("."):
-        old_path = os.path.join(".", filename)
+    for root, dirs, files in os.walk("."):
+        for filename in files:
+            if filename == filename.lower():
+                continue
 
-        if not os.path.isfile(old_path):
-            continue
+            old_path = os.path.join(root, filename)
+            new_path = os.path.join(root, filename.lower())
 
-        new_filename = filename.lower()
-        new_path = os.path.join(".", new_filename)
+            temp_path = os.path.join(
+                root, f".rename_{uuid.uuid4().hex}"
+            )
 
-        if filename == new_filename:
-            continue
+            try:
+                os.rename(old_path, temp_path)
+                os.rename(temp_path, new_path)
 
-        if os.path.exists(new_path):
-            print(f"Skipped: {filename} (target already exists)")
-            continue
+                print(f"Renamed: {filename} -> {filename.lower()}")
 
-        os.rename(old_path, new_path)
-        print(f"Renamed: {filename} -> {new_filename}")
+            except OSError as e:
+                print(f"Failed: {old_path}: {e}")
+
+                if os.path.exists(temp_path):
+                    os.rename(temp_path, old_path)
+
 
 if __name__ == "__main__":
     rename_files_to_lowercase()
