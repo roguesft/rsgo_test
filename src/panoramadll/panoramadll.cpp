@@ -47,7 +47,7 @@ public:
 #if defined(POSIX)
             "panorama_original_client.so"
 #else
-            "panorama_original_.dll"
+            "panorama_original.dll"
 #endif
         );
 
