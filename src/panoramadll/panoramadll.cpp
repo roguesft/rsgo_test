@@ -45,9 +45,9 @@ public:
     {
         module = Sys_LoadModule(
 #if defined(POSIX)
-            "panorama_client.so"
+            "panorama_original_client.so"
 #else
-            "panorama.dll"
+            "panorama_original_.dll"
 #endif
         );
 
