@@ -5,7 +5,8 @@
 //-----------------------------------------------------------------------------
 
 $Macro SRCDIR		".."
-$Macro OUTBINDIR	"$SRCDIR\..\game\bin"
+$Macro OUTBINDIR	"$SRCDIR\..\game\bin" [!$POSIX]
+$Macro OUTBINDIR	"$SRCDIR\..\game\bin\linux64" [$POSIX]
 
 $Include "$SRCDIR\vpc_scripts\source_dll_base.vpc"
 
