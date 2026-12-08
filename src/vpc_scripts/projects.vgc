@@ -65,3 +65,8 @@ $Project "vidcfg"
 {
 	"videocfg/videocfg.vpc" [$POSIX]
 }
+
+$Project "panoramadll"
+{
+	"panoramadll/panoramadll.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
+}

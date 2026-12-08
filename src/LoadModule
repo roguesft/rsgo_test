@@ -1,0 +1,87 @@
+utils/common/bsplib.cpp:	unsigned int currPosition = g_pFileSystem->Tell( hFile );
+utils/common/bsplib.cpp:	lump->fileofs = g_pFileSystem->Tell( g_hBSPFile );
+utils/common/bsplib.cpp:	lump->fileofs = g_pFileSystem->Tell( g_hBSPFile );
+utils/common/bsplib.cpp:	lump->fileofs = g_pFileSystem->Tell( g_hBSPFile );
+utils/common/bsplib.cpp:	g_pFileSystem->Seek( g_hBSPFile, 0, FILESYSTEM_SEEK_HEAD );
+utils/common/bsplib.cpp:	g_pFileSystem->Close( g_hBSPFile );
+utils/common/bsplib.cpp:		if ( !g_pFileSystem->FileExists( lumpfilename ) )
+utils/common/bsplib.cpp:	FileHandle_t lumpfile = g_pFileSystem->Open(lumppre, "wb");
+utils/common/bsplib.cpp:	FileHandle_t lumpfile = g_pFileSystem->Open(lumppre, "wb");
+utils/common/bsplib.cpp:	g_pFileSystem->Close( lumpfile );
+utils/common/bsplib.cpp:	FileHandle_t fp = g_pFileSystem->Open( pszFileName, "rb" );
+utils/common/bsplib.cpp:		g_pFileSystem->Seek( fp, curLump->fileofs, FILESYSTEM_SEEK_HEAD );
+utils/common/bsplib.cpp:				nBytesRead = g_pFileSystem->Read( chunk, 1024, fp );
+utils/common/bsplib.cpp:				nBytesRead = g_pFileSystem->Read( chunk, nSize, fp );
+utils/common/bsplib.cpp:				g_pFileSystem->Close( fp );
+utils/common/bsplib.cpp:	g_pFileSystem->Close( fp );
+utils/common/bsplib.cpp:	if ( !g_pFileSystem->FileExists( pInFilename ) )
+utils/common/bsplib.cpp:	g_pFileSystem->Seek( g_hBSPFile, 0, FILESYSTEM_SEEK_HEAD );
+utils/common/bsplib.cpp:	g_pFileSystem->Close( g_hBSPFile );
+utils/common/bsplib.cpp:		if ( !g_pFileSystem->ReadFile( pOutFilename, NULL, inputBuffer ) )
+utils/common/bsplib.cpp:		g_pFileSystem->Close( g_hBSPFile );
+utils/common/bsplib.cpp:	if ( !g_pFileSystem->FileExists( pBSPFilename ) )
+utils/common/bsplib.cpp:	if ( !g_pFileSystem->FileExists( pBSPFilename ) )
+utils/common/bsplib.cpp:	g_pFileSystem->Seek( g_hBSPFile, 0, FILESYSTEM_SEEK_HEAD );
+utils/common/bsplib.cpp:	g_pFileSystem->Close( g_hBSPFile );
+utils/common/bsplib.cpp:	if ( !g_pFileSystem->FileExists( pBSPFilename ) )
+utils/common/cmdlib.cpp:			g_pFileSystem->Write( buf.Base(), ret, hFile );
+utils/common/cmdlib.cpp:		if ( !g_pFileSystem->Read( &c, 1, hFile ) )
+utils/common/cmdlib.cpp:			g_pFileSystem->Flush( g_pLogFile );
+utils/common/cmdlib.cpp:	g_pLogFile = g_pFileSystem->Open( pFilename, "w" );
+utils/common/cmdlib.cpp:		g_pFileSystem->Close( g_pLogFile );
+utils/common/cmdlib.cpp:	return g_pFileSystem->Size( f );
+utils/common/cmdlib.cpp:	FileHandle_t f = g_pFileSystem->Open(filename, "wb");
+utils/common/cmdlib.cpp:			f = g_pFileSystem->Open( tmp, "rb" );
+utils/common/cmdlib.cpp:		f = g_pFileSystem->Open( filename, "rb" );
+utils/common/cmdlib.cpp:	if ( g_pFileSystem->Read (buffer, count, f) != (size_t)count)
+utils/common/cmdlib.cpp:	if (g_pFileSystem->Write (buffer, count, f) != (size_t)count)
+utils/common/cmdlib.cpp:	FileHandle_t hFile = g_pFileSystem->Open( filename, "rb" );
+utils/common/cmdlib.cpp:		g_pFileSystem->Close( hFile );
+utils/common/cmdlib.cpp:		g_pFileSystem->Close (f);
+utils/common/cmdlib.cpp:	g_pFileSystem->Close (f);
+utils/vrad/incremental.cpp:	return (long)g_pFileSystem->Open( pFilename, bRead ? "rb" : "wb" );
+utils/vrad/incremental.cpp:		g_pFileSystem->Close( (FILE*)fp );
+utils/vrad/incremental.cpp:	if( g_bFileError || g_pFileSystem->Read( pOut, size, (FileHandle_t)fp ) != size )
+utils/vrad/incremental.cpp:	if( g_bFileError || g_pFileSystem->Write( pData, size, (FileHandle_t)fp ) != size )
+utils/vrad/lightmap.cpp:		out = g_pFileSystem->Open( "face.txt", "w" );
+utils/vrad/macro_texture.cpp:	FileHandle_t hFile = g_pFileSystem->Open( pFilename, "rb" );
+utils/vrad/macro_texture.cpp:	tempData.SetSize( g_pFileSystem->Size( hFile ) );
+utils/vrad/macro_texture.cpp:	g_pFileSystem->Read( tempData.Base(), tempData.Count(), hFile );
+utils/vrad/macro_texture.cpp:	g_pFileSystem->Close( hFile );
+utils/vrad/mpivrad.cpp:		FileHandle_t fp = g_pFileSystem->Open( g_LightResultsFilename.Base(), "rb", VMPI_VIRTUAL_FILES_PATH_ID );
+utils/vrad/mpivrad.cpp:		int size = g_pFileSystem->Size( fp );
+utils/vrad/mpivrad.cpp:			g_pFileSystem->Read( pdlightdata->Base(), lightSize, fp );
+utils/vrad/mpivrad.cpp:			g_pFileSystem->Read( faceData.Base(), faceSize, fp );
+utils/vrad/mpivrad.cpp:			g_pFileSystem->Close( fp );
+utils/vrad/radial.cpp:		pFpLuxels = g_pFileSystem->Open( "luxels.txt", "w" );
+utils/vrad/radial.cpp:			pFileLuxels[iBump] = g_pFileSystem->Open( szFileName, "w" );
+utils/vrad/radial.cpp:			g_pFileSystem->Close( pFileLuxels[iBump] );
+utils/vrad/vrad.cpp:	FileHandle_t f = g_pFileSystem->Open( filename, "r" );
+utils/vrad/vrad.cpp:	g_pFileSystem->Close( f );
+utils/vrad/vrad.cpp:	pFpTrans = g_pFileSystem->Open( "trans.txt", "w" );
+utils/vrad/vrad.cpp:	out = g_pFileSystem->Open( name, "w" );
+utils/vrad/vrad.cpp:	g_pFileSystem->Close( out );
+utils/vrad/vrad.cpp:	out = g_pFileSystem->Open( name, "w" );
+utils/vrad/vrad.cpp:	g_pFileSystem->Close( out );
+utils/vrad/vrad.cpp:	out = g_pFileSystem->Open( pFileName, "a" );
+utils/vrad/vrad.cpp:	g_pFileSystem->Close( out );
+utils/vrad/vrad.cpp:	FileHandle_t dFp = g_pFileSystem->Open( "lightemit.txt", "w" );
+utils/vrad/vrad.cpp:g_pFileSystem->Close( dFp );
+utils/vrad/vrad.cpp:			pFileSamples[iStyle][iBump] = g_pFileSystem->Open( szFilename, "w" );
+utils/vrad/vrad.cpp:	if ( !g_pFileSystem->FileExists( global_lights ) )
+utils/vrad/vrad.cpp:	if ( !g_pFileSystem->FileExists( level_lights ) )
+utils/vrad/vrad.cpp:				g_pFileSystem->Close( pFileSamples[iStyle][iBump] );
+utils/vrad/vraddetailprops.cpp:	FileHandle_t fp = g_pFileSystem->Open( pFilename, "a" );
+utils/vrad/vraddetailprops.cpp:	g_pFileSystem->Close( fp );
+utils/vrad/vraddll.cpp:	FileHandle_t fp = g_pFileSystem->Open( tempFilename, "wb" );
+utils/vrad/vraddll.cpp:	g_pFileSystem->Write( pVMFFile, strlen(pVMFFile)+1, fp );
+utils/vrad/vraddll.cpp:	g_pFileSystem->Close( fp );
+utils/vrad/vradstaticprops.cpp:	FileHandle_t fileHandle = g_pFileSystem->Open( pFilename, "rb" );
+utils/vrad/vradstaticprops.cpp:	int texSize = g_pFileSystem->Size( fileHandle );
+utils/vrad/vradstaticprops.cpp:	int nBytesRead = g_pFileSystem->Read( buf.Base(), texSize, fileHandle );
+utils/vrad/vradstaticprops.cpp:	g_pFileSystem->Close( fileHandle );
+utils/vrad/vradstaticprops.cpp:	FileHandle_t fileHandle = g_pFileSystem->Open( fileName, "rb" );
+utils/vrad/vradstaticprops.cpp:	int vvdSize = g_pFileSystem->Size( fileHandle );
+utils/vrad/vradstaticprops.cpp:		g_pFileSystem->Close( fileHandle );
+utils/vrad/vradstaticprops.cpp:	g_pFileSystem->Read( pVvdHdr, vvdSize, fileHandle );
+utils/vrad/vradstaticprops.cpp:	g_pFileSystem->Close( fileHandle );

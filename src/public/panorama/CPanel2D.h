@@ -22,7 +22,7 @@
  */
 
 /* This is totally reverse-engineered code and may be wrong */
-#ifdef CPANEL2D_H
+#ifndef CPANEL2D_H
 #define CPANEL2D_H
 
 #pragma once

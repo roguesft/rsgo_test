@@ -22,7 +22,7 @@
 */
 
 /* This is totally reverse-engineered code and may be wrong */
-#ifdef TYPES_H
+#ifndef TYPES_H
 #define TYPES_H
 #pragma once
 

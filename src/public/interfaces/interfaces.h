@@ -93,6 +93,8 @@ class IVGuiRenderSurface;
 class IScaleformUISystemMgr;
 class IScaleformUI;
 
+class IPanoramaUIEngine;
+
 namespace vgui
 {
 	class ISurface;
@@ -275,6 +277,9 @@ DECLARE_TIER3_INTERFACE( ISoundEmitterSystemBase, g_pSoundEmitterSystem );
 
 #define WORLD_RENDERER_MGR_INTERFACE_VERSION	"WorldRendererMgr001"
 DECLARE_TIER3_INTERFACE( IWorldRendererMgr, g_pWorldRendererMgr );
+
+#define PANORAMAUI_ENGINE_INTERFACE_VERSION "PanoramaUIEngine001"
+DECLARE_TIER3_INTERFACE( IPanoramaUIEngine, g_pPanoramaUIEngine );
 
 //-----------------------------------------------------------------------------
 // Fills out global DLL exported interface pointers

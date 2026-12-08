@@ -23,7 +23,7 @@
 
 /* This is totally reverse-engineered code and may be wrong */
 
-#ifdef IUIEVENT_H
+#ifndef IUIEVENT_H
 #define IUIEVENT_H
 
 #pragma once

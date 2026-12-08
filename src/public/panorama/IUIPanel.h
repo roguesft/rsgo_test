@@ -22,7 +22,7 @@
  */
 
 /* This is totally reverse-engineered code and may be wrong */
-#ifdef IUIPANEL_H
+#ifndef IUIPANEL_H
 #define IUIPANEL_H
 
 #pragma once

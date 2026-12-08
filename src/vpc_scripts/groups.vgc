@@ -13,6 +13,7 @@ $Group "game"
 	"vrad_dll"
 	"vrad_launcher"
 	"vidcfg"
+	"panoramadll"
 }
 
 $Group "shaders"
