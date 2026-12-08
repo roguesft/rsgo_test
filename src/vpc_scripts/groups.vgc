@@ -14,6 +14,7 @@ $Group "game"
 	"vrad_launcher"
 	"vidcfg"
 	"panoramadll"
+	"shaderapiempty"
 }
 
 $Group "shaders"

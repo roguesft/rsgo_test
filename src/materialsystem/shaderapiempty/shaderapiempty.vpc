@@ -1,0 +1,34 @@
+//-----------------------------------------------------------------------------
+//	SHADEREMPTY.VPC
+//
+//	Project Script
+//-----------------------------------------------------------------------------
+
+$Macro SRCDIR		"..\.."
+$Macro OUTBINDIR	"$SRCDIR\..\game\bin" [!$POSIX]
+$Macro OUTBINDIR	"$SRCDIR\..\game\bin\linux64" [$POSIX]
+
+$Include "$SRCDIR\vpc_scripts\source_dll_base.vpc"
+
+$Configuration
+{
+	$Compiler
+	{
+		$AdditionalIncludeDirectories		"$BASE;..\"
+		$PreprocessorDefinitions			"$BASE;SHADER_DLL_EXPORT;PROTECTED_THINGS_ENABLE"
+	}
+
+	$Linker
+	{
+		$AdditionalDependencies				"odbc32.lib odbccp32.lib" [$WINDOWS]
+		$SystemLibraries                    "iconv" [$OSXALL]
+	}
+}
+
+$Project "shaderapiempty"
+{
+	$Folder	"Source Files"
+	{
+		$File	"shaderapiempty.cpp"
+	}
+}
