@@ -6,8 +6,8 @@
 #define _FUNCTOR_UTILS_H_
 
 #ifdef NEXTBOTS
-#include "NextBotInterface.h"
-#include "NextBotManager.h"
+#include "nextbotinterface.h"
+#include "nextbotmanager.h"
 #endif
 
 //--------------------------------------------------------------------------------------------------------

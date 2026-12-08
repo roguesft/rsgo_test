@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "debugmorphaccumulator_ps30.inc"
 #include "debugmorphaccumulator_vs30.inc"

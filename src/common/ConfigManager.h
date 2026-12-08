@@ -10,7 +10,7 @@
 #pragma once
 #endif
 
-#include "KeyValues.h"
+#include "keyvalues.h"
 #include "utlvector.h"
 #include "filesystem_init.h"
 

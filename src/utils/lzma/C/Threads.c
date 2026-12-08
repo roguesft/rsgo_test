@@ -1,13 +1,13 @@
 /* Threads.c -- multithreading library
 2013-11-12 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #ifndef _WIN32_WCE
 #include <process.h>
 #endif
 
-#include "Threads.h"
+#include "threads.h"
 
 static WRes GetError()
 {

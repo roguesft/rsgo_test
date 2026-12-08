@@ -4,7 +4,7 @@
 //
 //=====================================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "vertexlitgeneric_dx9_helper.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

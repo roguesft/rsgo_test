@@ -13,7 +13,7 @@
 
 // Maya includes
 
-#include <maya/MDagPath.h>
+#include <maya/mdagpath.h>
 
 // Valve includes
 

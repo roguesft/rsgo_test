@@ -5,9 +5,9 @@
 //
 //===============================================================================
 
-#include "LevelTheme.h"
-#include "MapLayout.h"
-#include "Room.h"
+#include "leveltheme.h"
+#include "maplayout.h"
+#include "room.h"
 #include "tilegen_layout_system.h"
 #include "tilegen_ranges.h"
 #include "tilegen_actions.h"

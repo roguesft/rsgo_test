@@ -4,7 +4,7 @@
 #pragma once
 #endif
 
-#include "TileGenDialog.h"
+#include "tilegendialog.h"
 
 namespace vgui
 {

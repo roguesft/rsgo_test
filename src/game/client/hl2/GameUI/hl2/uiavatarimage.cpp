@@ -4,10 +4,10 @@
 //
 //=====================================================================================//
 
-#include "UIGameData.h"
-#include "UIAvatarImage.h"
-#include "EngineInterface.h"
-#include "vgui/ISurface.h"
+#include "uigamedata.h"
+#include "uiavatarimage.h"
+#include "engineinterface.h"
+#include "vgui/isurface.h"
 
 #ifndef _X360
 #include "steam/steam_api.h"

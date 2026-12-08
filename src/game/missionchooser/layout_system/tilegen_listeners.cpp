@@ -5,8 +5,8 @@
 //
 //===============================================================================
 
-#include "MapLayout.h"
-#include "Room.h"
+#include "maplayout.h"
+#include "room.h"
 #include "tilegen_layout_system.h"
 #include "tilegen_listeners.h"
 

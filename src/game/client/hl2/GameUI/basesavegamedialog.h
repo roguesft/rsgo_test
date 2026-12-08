@@ -10,12 +10,12 @@
 #pragma once
 #endif
 
-#include "vgui_controls/Frame.h"
-#include "vgui/MouseCode.h"
-#include "KeyValues.h"
-#include "UtlVector.h"
+#include "vgui_controls/frame.h"
+#include "vgui/mousecode.h"
+#include "keyvalues.h"
+#include "utlvector.h"
 #include "hl2/basemodui.h"
-#include "hl2/VFlyoutMenu.h"
+#include "hl2/vflyoutmenu.h"
 #include "gameui_util.h"
 #include "hl2/vfooterpanel.h"
 

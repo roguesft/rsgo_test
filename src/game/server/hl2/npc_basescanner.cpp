@@ -10,7 +10,7 @@
 #include "weapon_physcannon.h"
 #include "hl2_player.h"
 #include "npc_scanner.h"
-#include "IEffects.h"
+#include "ieffects.h"
 #include "explode.h"
 #include "ai_route.h"
 

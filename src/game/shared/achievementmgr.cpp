@@ -10,9 +10,9 @@
 #endif
 #include "achievementmgr.h"
 #include "icommandline.h"
-#include "KeyValues.h"
+#include "keyvalues.h"
 #include "filesystem.h"
-#include "inputsystem/InputEnums.h"
+#include "inputsystem/inputenums.h"
 #include "usermessages.h"
 #include "fmtstr.h"
 #ifdef CLIENT_DLL
@@ -30,9 +30,9 @@
 #include "xbox/xbox_win32stubs.h"
 #endif
 #include "tier3/tier3.h"
-#include "vgui/ILocalize.h"
+#include "vgui/ilocalize.h"
 #ifdef _X360
-#include "GameUI/IGameUI.h"
+#include "gameui/igameui.h"
 #include "ixboxsystem.h"
 #include "ienginevgui.h"
 #endif  // _X360

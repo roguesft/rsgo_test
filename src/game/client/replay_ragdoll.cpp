@@ -10,7 +10,7 @@
 #include "replay_ragdoll.h"
 #include "tier1/mempool.h"
 #include "debugoverlay_shared.h"
-#include "FileSystem.h"
+#include "filesystem.h"
 
 //--------------------------------------------------------------------------------
 

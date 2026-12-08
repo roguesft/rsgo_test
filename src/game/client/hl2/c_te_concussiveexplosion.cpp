@@ -7,7 +7,7 @@
 #include "cbase.h"
 #include "c_te_particlesystem.h"
 #include "fx.h"
-#include "RagdollExplosionEnumerator.h"
+#include "ragdollexplosionenumerator.h"
 #include "tier1/keyvalues.h"
 #include "toolframework_client.h"
 

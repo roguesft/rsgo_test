@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "debugmrttexture_ps20.inc"
 #include "debugmrttexture_ps20b.inc"

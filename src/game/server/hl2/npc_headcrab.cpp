@@ -25,7 +25,7 @@
 #include "ai_interactions.h"
 #include "ndebugoverlay.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "movevars_shared.h"
 #include "world.h"
 #include "npc_bullseye.h"

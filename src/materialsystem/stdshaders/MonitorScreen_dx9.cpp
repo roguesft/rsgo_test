@@ -4,7 +4,7 @@
 //
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "unlittwotexture_vs20.inc"
 #include "monitorscreen_ps20.inc"
 #include "monitorscreen_ps20b.inc"

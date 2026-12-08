@@ -5,8 +5,8 @@
 //===============================================================================
 
 #include "utlvector.h"
-#include "RoomTemplate.h"
-#include "MapLayout.h"
+#include "roomtemplate.h"
+#include "maplayout.h"
 
 #include "tilegen_ranges.h"
 #include "tilegen_class_factories.h"

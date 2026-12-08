@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "cpp_shader_constant_register_map.h"
 
 #include "decalmodulate_vs20.inc"

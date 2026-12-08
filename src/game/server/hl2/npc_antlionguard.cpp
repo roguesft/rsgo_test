@@ -10,7 +10,7 @@
 #include "ai_memory.h"
 #include "ai_moveprobe.h"
 #include "npcevent.h"
-#include "IEffects.h"
+#include "ieffects.h"
 #include "ndebugoverlay.h"
 #include "soundent.h"
 #include "soundenvelope.h"
@@ -31,7 +31,7 @@
 #include "prop_combine_ball.h"
 #include "eventqueue.h"
 #include "te_effect_dispatch.h"
-#include "Sprite.h"
+#include "sprite.h"
 #include "particle_parse.h"
 #include "particle_system.h"
 

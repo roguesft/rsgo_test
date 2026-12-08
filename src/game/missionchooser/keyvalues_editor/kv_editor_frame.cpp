@@ -2,15 +2,15 @@
 #include "kv_editor_frame.h"
 #include "kv_editor_base_panel.h"
 #include "kv_fit_children_panel.h"
-#include "ScrollingWindow.h"
+#include "scrollingwindow.h"
 #include "filesystem.h"
-#include <vgui/ILocalize.h>
-#include <vgui_controls/MenuBar.h>
-#include <vgui_controls/MenuButton.h>
-#include <vgui_controls/Menu.h>
-#include "vgui/ISurface.h"
-#include <vgui_controls/FileOpenDialog.h>
-#include <vgui_controls/MessageBox.h>
+#include <vgui/ilocalize.h>
+#include <vgui_controls/menubar.h>
+#include <vgui_controls/menubutton.h>
+#include <vgui_controls/menu.h>
+#include "vgui/isurface.h"
+#include <vgui_controls/fileopendialog.h>
+#include <vgui_controls/messagebox.h>
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

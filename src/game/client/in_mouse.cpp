@@ -10,7 +10,7 @@
 #include <windows.h>
 #endif
 #ifdef OSX
-#include <Carbon/Carbon.h>
+#include <carbon/carbon.h>
 #endif
 #include "hud.h"
 #include "cdll_int.h"

@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "gamecontrols_vs20.inc"
 #include "gamecontrols_ps20.inc"
 

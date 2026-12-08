@@ -4,7 +4,7 @@
 #pragma once
 #endif
 
-#include "ThemesDialog.h"
+#include "themesdialog.h"
 
 namespace vgui {
 	class PanelListPanel;

@@ -1,9 +1,9 @@
 /* Sort.c -- Sort functions
 2014-04-05 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "Sort.h"
+#include "sort.h"
 
 #define HeapSortDown(p, k, size, temp) \
   { for (;;) { \

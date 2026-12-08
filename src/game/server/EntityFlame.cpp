@@ -10,7 +10,7 @@
 //===========================================================================//
 
 #include "cbase.h"
-#include "EntityFlame.h"
+#include "entityflame.h"
 #include "ai_basenpc.h"
 #ifdef INFESTED_DLL
 #include "asw_fire.h"

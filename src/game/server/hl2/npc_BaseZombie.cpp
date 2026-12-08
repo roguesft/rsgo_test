@@ -16,7 +16,7 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include "npc_BaseZombie.h"
+#include "npc_basezombie.h"
 #include "player.h"
 #include "game.h"
 #include "ai_network.h"
@@ -29,7 +29,7 @@
 #include "ai_memory.h"
 #include "ai_senses.h"
 #include "bitstring.h"
-#include "EntityFlame.h"
+#include "entityflame.h"
 #include "hl2_shareddefs.h"
 #include "npcevent.h"
 #include "activitylist.h"
@@ -41,7 +41,7 @@
 #include "rope_shared.h"
 #include "igamesystem.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "props.h"
 #include "hl2_gamerules.h"
 #include "weapon_physcannon.h"

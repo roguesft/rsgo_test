@@ -1,7 +1,7 @@
 /* LzmaEnc.c -- LZMA Encoder
 2014-12-29 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <string.h>
 
@@ -12,11 +12,11 @@
 #include <stdio.h>
 #endif
 
-#include "LzmaEnc.h"
+#include "lzmaenc.h"
 
-#include "LzFind.h"
+#include "lzfind.h"
 #ifndef _7ZIP_ST
-#include "LzFindMt.h"
+#include "lzfindmt.h"
 #endif
 
 #ifdef SHOW_STAT

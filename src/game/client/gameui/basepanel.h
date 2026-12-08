@@ -11,7 +11,7 @@
 #pragma once
 #endif
 
-#include "GameUI/basemodpanel.h"
+#include "gameui/basemodpanel.h"
 inline BaseModUI::CBaseModPanel * BasePanel() { return &BaseModUI::CBaseModPanel::GetSingleton(); }
 
 #endif // BASEPANEL_H

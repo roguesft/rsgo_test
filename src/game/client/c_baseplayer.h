@@ -23,8 +23,8 @@
 #include "hintsystem.h"
 #include "soundemittersystem/isoundemittersystembase.h"
 #include "c_env_fog_controller.h"
-#include "C_PostProcessController.h"
-#include "C_ColorCorrection.h"
+#include "c_postprocesscontroller.h"
+#include "c_colorcorrection.h"
 
 class C_BaseCombatWeapon;
 class C_BaseViewModel;

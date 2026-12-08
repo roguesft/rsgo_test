@@ -1,9 +1,9 @@
 /* LzmaDec.c -- LZMA Decoder
 2015-01-01 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "LzmaDec.h"
+#include "lzmadec.h"
 
 #include <string.h>
 

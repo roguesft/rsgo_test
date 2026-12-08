@@ -2,9 +2,9 @@
 2010-03-12 : Igor Pavlov : Public domain
 This code is based on PPMd var.H (2001): Dmitry Shkarin : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "Ppmd7.h"
+#include "ppmd7.h"
 
 #define kTopValue (1 << 24)
 

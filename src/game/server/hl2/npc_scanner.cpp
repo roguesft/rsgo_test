@@ -16,7 +16,7 @@
 #include "npc_citizen17.h"
 #include "gib.h"
 #include "spotlightend.h"
-#include "IEffects.h"
+#include "ieffects.h"
 #include "items.h"
 #include "ai_route.h"
 #include "player_pickup.h"

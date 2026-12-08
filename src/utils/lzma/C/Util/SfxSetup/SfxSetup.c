@@ -1,7 +1,7 @@
 /* SfxSetup.c - 7z SFX Setup
 2014-12-07 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #ifndef UNICODE
 #define UNICODE
@@ -16,10 +16,10 @@
 #endif
 
 #include "../../7z.h"
-#include "../../7zAlloc.h"
-#include "../../7zCrc.h"
-#include "../../7zFile.h"
-#include "../../CpuArch.h"
+#include "../../7zalloc.h"
+#include "../../7zcrc.h"
+#include "../../7zfile.h"
+#include "../../cpuarch.h"
 
 #define k_EXE_ExtIndex 2
 

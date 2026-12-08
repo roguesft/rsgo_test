@@ -24,11 +24,11 @@
 /* This is totally reverse-engineered code and may be wrong */
 
 #include "panorama/types.h"
-#include "panorama/CPanel2D.h"
-#include "panorama/IUIEvent.h"
-#include "panorama/IUIPanel.h"
+#include "panorama/cpanel2d.h"
+#include "panorama/iuievent.h"
+#include "panorama/iuipanel.h"
 #include "interfaces/interfaces.h"
-#include "panorama/PanoramaUIEngine.h"
+#include "panorama/panoramauiengine.h"
 #include <math.h>
 
 #include "tier0/platform.h"

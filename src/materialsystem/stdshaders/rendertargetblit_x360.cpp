@@ -4,7 +4,7 @@
 //
 //=============================================================================
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "rendertargetblit_vs20.inc"
 #include "rendertargetblit_ps20.inc"
 #include "rendertargetblit_ps20b.inc"

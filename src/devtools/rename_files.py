@@ -1,32 +1,44 @@
 
 import os
-import uuid
+import re
 
-def rename_files_to_lowercase():
-    for root, dirs, files in os.walk("."):
+def process_files(directory):
+    scanned = 0
+    updated = 0
+
+    pattern = re.compile(
+        rb'(#\s*include\s*[<"])([^>"]+)([>"])',
+        re.IGNORECASE
+    )
+
+    for root, dirs, files in os.walk(directory):
         for filename in files:
-            if filename == filename.lower():
-                continue
-
-            old_path = os.path.join(root, filename)
-            new_path = os.path.join(root, filename.lower())
-
-            temp_path = os.path.join(
-                root, f".rename_{uuid.uuid4().hex}"
-            )
+            filepath = os.path.join(root, filename)
+            scanned += 1
 
             try:
-                os.rename(old_path, temp_path)
-                os.rename(temp_path, new_path)
+                with open(filepath, "rb") as f:
+                    content = f.read()
 
-                print(f"Renamed: {filename} -> {filename.lower()}")
+                new_content = pattern.sub(
+                    lambda m: m.group(1) + m.group(2).lower() + m.group(3),
+                    content
+                )
+
+                if new_content != content:
+                    with open(filepath, "wb") as f:
+                        f.write(new_content)
+
+                    updated += 1
+                    print(f"Updated: {filepath}")
 
             except OSError as e:
-                print(f"Failed: {old_path}: {e}")
+                print(f"Skipped: {filepath}: {e}")
 
-                if os.path.exists(temp_path):
-                    os.rename(temp_path, old_path)
+    print("\nFinished!")
+    print(f"Files scanned: {scanned}")
+    print(f"Files updated: {updated}")
 
 
 if __name__ == "__main__":
-    rename_files_to_lowercase()
+    process_files(".")

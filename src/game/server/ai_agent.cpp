@@ -13,7 +13,7 @@
 #include "env_debughistory.h"
 #include "checksum_crc.h"
 
-#include "IEffects.h"
+#include "ieffects.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

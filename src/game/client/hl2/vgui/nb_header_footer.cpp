@@ -1,10 +1,10 @@
 #include "cbase.h"
 #include "nb_header_footer.h"
-#include "vgui_controls/Label.h"
-#include "vgui_controls/ImagePanel.h"
-#include <vgui/ISurface.h>
+#include "vgui_controls/label.h"
+#include "vgui_controls/imagepanel.h"
+#include <vgui/isurface.h>
 #include "vgui_hudvideo.h"
-#include "VGUIMatSurface/IMatSystemSurface.h"
+#include "vguimatsurface/imatsystemsurface.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

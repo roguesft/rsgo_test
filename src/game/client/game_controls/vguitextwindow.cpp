@@ -10,16 +10,16 @@
 #include <networkstringtabledefs.h>
 #include <cdll_client_int.h>
 
-#include <vgui/IScheme.h>
-#include <vgui/ILocalize.h>
-#include <vgui/ISurface.h>
-#include <FileSystem.h>
-#include <KeyValues.h>
+#include <vgui/ischeme.h>
+#include <vgui/ilocalize.h>
+#include <vgui/isurface.h>
+#include <filesystem.h>
+#include <keyvalues.h>
 #include <convar.h>
-#include <vgui_controls/ImageList.h>
+#include <vgui_controls/imagelist.h>
 
-#include <vgui_controls/TextEntry.h>
-#include <vgui_controls/Button.h>
+#include <vgui_controls/textentry.h>
+#include <vgui_controls/button.h>
 
 #include <game/client/iviewport.h>
 

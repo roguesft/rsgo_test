@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //=============================================================================
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "convar.h"
 #include "filmgrain_vs20.inc"
 #include "hsl_filmgrain_pass1_ps20.inc"

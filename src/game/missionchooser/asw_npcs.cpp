@@ -6,10 +6,10 @@
 
 #include "asw_npcs.h"
 #include "asw_mission_chooser.h"
-#include "TileSource/MapLayout.h"
-#include "TileSource/Room.h"
-#include "TileSource/RoomTemplate.h"
-#include "KeyValues.h"
+#include "tilesource/maplayout.h"
+#include "tilesource/room.h"
+#include "tilesource/roomtemplate.h"
+#include "keyvalues.h"
 #include "asw_spawn_selection.h"
 #include "layout_system/tilegen_layout_system.h"
 

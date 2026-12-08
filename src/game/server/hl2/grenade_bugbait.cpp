@@ -9,7 +9,7 @@
 #include "decals.h"
 #include "smoke_trail.h"
 #include "soundent.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "npc_bullseye.h"
 #include "entitylist.h"
 #include "antlion_maker.h"

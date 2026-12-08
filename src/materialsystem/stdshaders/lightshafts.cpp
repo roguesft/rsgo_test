@@ -1,6 +1,6 @@
 //========= Copyright © 1996-2008, Valve Corporation, All rights reserved. ============//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "lightshafts_helper.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

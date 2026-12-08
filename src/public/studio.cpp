@@ -2179,9 +2179,9 @@ int V_UCS2ToUTF8(const wchar_t* src, char* dest, int maxlen) { return maxlen; }
 int V_UnicodeToUTF8(const wchar_t* src, char* dest, int maxlen) { return maxlen; }
 int V_UTF8ToUnicode(const char* src, wchar_t* dest, int maxlen) { return maxlen; }
 
-#include "tier1/KeyValues.h"
+#include "tier1/keyvalues.h"
 #include "filesystem.h"
-#include <vstdlib/IKeyValuesSystem.h>
+#include <vstdlib/ikeyvaluessystem.h>
 #define INTERNALWRITE( pData, len ) InternalWrite( filesystem, f, pBuf, pData, len )
 #define KEYVALUES_TOKEN_SIZE	4096
 void KeyValues::SaveKeyToFile(KeyValues* dat, IBaseFileSystem* filesystem, FileHandle_t f, CUtlBuffer* pBuf, int indentLevel, bool sortKeys, bool bAllowEmptyString)

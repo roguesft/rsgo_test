@@ -1,14 +1,14 @@
 /* 7zArcIn.c -- 7z Input functions
 2014-06-16 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <string.h>
 
 #include "7z.h"
-#include "7zBuf.h"
-#include "7zCrc.h"
-#include "CpuArch.h"
+#include "7zbuf.h"
+#include "7zcrc.h"
+#include "cpuarch.h"
 
 #define MY_ALLOC(T, p, size, alloc) { if ((size) == 0) p = 0; else \
   if ((p = (T *)IAlloc_Alloc(alloc, (size) * sizeof(T))) == 0) return SZ_ERROR_MEM; }

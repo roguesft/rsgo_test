@@ -8,7 +8,7 @@
 #include "soundent.h"
 #include "game.h"
 #include "beam_shared.h"
-#include "Sprite.h"
+#include "sprite.h"
 #include "npcevent.h"
 #include "npc_stalker.h"
 #include "ai_hull.h"
@@ -36,7 +36,7 @@
 #include "animation.h"
 #include "scriptedtarget.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "world.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

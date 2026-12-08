@@ -5,7 +5,7 @@
 //=============================================================================
 
 #include "cbase.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "vectronic_player.h"
 #include "prop_vectronic_projectile.h"
 #include "prop_vecbox.h"

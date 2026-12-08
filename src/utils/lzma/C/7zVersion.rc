@@ -5,10 +5,10 @@
 #define MY_VFT_APP  0x00000001L
 #define MY_VFT_DLL  0x00000002L
 
-// #include <WinVer.h>
+// #include <winver.h>
 
 #ifndef MY_VERSION
-#include "7zVersion.h"
+#include "7zversion.h"
 #endif
 
 #define MY_VER MY_VER_MAJOR,MY_VER_MINOR,MY_VER_BUILD,0

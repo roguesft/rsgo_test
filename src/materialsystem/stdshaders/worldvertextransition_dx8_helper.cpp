@@ -5,8 +5,8 @@
 // $NoKeywords: $
 //=============================================================================
 
-#include "worldvertexTransition_DX8_helper.h"
-#include "BaseVSShader.h"
+#include "worldvertextransition_dx8_helper.h"
+#include "basevsshader.h"
 
 #include "worldvertextransition.inc"
 

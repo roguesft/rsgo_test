@@ -1,10 +1,10 @@
 #include "location_layout_panel.h"
-#include <vgui/ILocalize.h>
-#include "vgui/ISurface.h"
+#include <vgui/ilocalize.h>
+#include "vgui/isurface.h"
 #include "asw_mission_chooser.h"
-#include <vgui_controls/ImagePanel.h>
-#include <vgui_controls/Label.h>
-#include <vgui/IInput.h>
+#include <vgui_controls/imagepanel.h>
+#include <vgui_controls/label.h>
+#include <vgui/iinput.h>
 #include "asw_location_grid.h"
 #include "location_editor_frame.h"
 

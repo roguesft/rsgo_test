@@ -9,17 +9,17 @@
 #include <cdll_client_int.h>
 #include <globalvars_base.h>
 #include <cdll_util.h>
-#include <KeyValues.h>
+#include <keyvalues.h>
 
 #include "spectatorgui.h"
 
-#include <vgui/IScheme.h>
-#include <vgui/ILocalize.h>
-#include <vgui/ISurface.h>
-#include <vgui/IPanel.h>
-#include <vgui_controls/ImageList.h>
-#include <vgui_controls/MenuItem.h>
-#include <vgui_controls/TextImage.h>
+#include <vgui/ischeme.h>
+#include <vgui/ilocalize.h>
+#include <vgui/isurface.h>
+#include <vgui/ipanel.h>
+#include <vgui_controls/imagelist.h>
+#include <vgui_controls/menuitem.h>
+#include <vgui_controls/textimage.h>
 
 #include <stdio.h> // _snprintf define
 
@@ -30,11 +30,11 @@
 #include "replaycamera.h"
 #endif
 
-#include <vgui_controls/TextEntry.h>
-#include <vgui_controls/Panel.h>
-#include <vgui_controls/ImagePanel.h>
-#include <vgui_controls/Menu.h>
-#include "IGameUIFuncs.h" // for key bindings
+#include <vgui_controls/textentry.h>
+#include <vgui_controls/panel.h>
+#include <vgui_controls/imagepanel.h>
+#include <vgui_controls/menu.h>
+#include "igameuifuncs.h" // for key bindings
 #include <imapoverview.h>
 #include <shareddefs.h>
 #include <igameresources.h>

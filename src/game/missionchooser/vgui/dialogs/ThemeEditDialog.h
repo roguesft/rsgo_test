@@ -4,7 +4,7 @@
 #pragma once
 #endif
 
-#include <vgui_controls/Frame.h>
+#include <vgui_controls/frame.h>
 
 namespace vgui {
 	class PanelListPanel;

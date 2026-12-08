@@ -14,7 +14,7 @@
 #include "entitylist.h"
 #include "ndebugoverlay.h"
 #include "antlion_dust.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "globalstate.h"
 #include "movevars_shared.h"
 #include "te_effect_dispatch.h"

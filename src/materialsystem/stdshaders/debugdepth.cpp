@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "shaderlib/CShader.h"
+#include "shaderlib/cshader.h"
 #include "convar.h"
 #include "debugdrawdepth_vs20.inc"
 #include "debugdrawdepth_ps20.inc"

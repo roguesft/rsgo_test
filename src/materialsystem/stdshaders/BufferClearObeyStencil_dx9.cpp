@@ -4,7 +4,7 @@
 //
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "bufferclearobeystencil_vs20.inc"
 #include "bufferclearobeystencil_ps20.inc"

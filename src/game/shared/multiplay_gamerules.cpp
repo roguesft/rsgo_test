@@ -9,7 +9,7 @@
 #include "multiplay_gamerules.h"
 #include "viewport_panel_names.h"
 #include "gameeventdefs.h"
-#include <KeyValues.h>
+#include <keyvalues.h>
 #include "filesystem.h"
 #include "mp_shareddefs.h"
 
@@ -32,7 +32,7 @@
 #if defined( REPLAY_ENABLED )
 	#include "replaydirector.h"
 #endif
-	#include "AI_Criteria.h"
+	#include "ai_criteria.h"
 	#include "sceneentity.h"
 	#include "team.h"
 	#include "usermessages.h"

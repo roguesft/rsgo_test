@@ -16,7 +16,7 @@
 
 
 #include "shaderapi/commandbuffer.h"
-#include "shaderlib/BaseShader.h"
+#include "shaderlib/baseshader.h"
 #include "tier1/convar.h"
 
 

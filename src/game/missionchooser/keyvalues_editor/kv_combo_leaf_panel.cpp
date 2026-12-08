@@ -1,8 +1,8 @@
 #include "kv_combo_leaf_panel.h"
-#include <vgui_controls/TextEntry.h>
-#include <vgui_controls/Button.h>
-#include <vgui_controls/ComboBox.h>
-#include "KeyValues.h"
+#include <vgui_controls/textentry.h>
+#include <vgui_controls/button.h>
+#include <vgui_controls/combobox.h>
+#include "keyvalues.h"
 #include "kv_editor.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

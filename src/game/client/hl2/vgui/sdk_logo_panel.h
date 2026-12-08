@@ -5,8 +5,8 @@
 #pragma once
 #endif
 
-#include <vgui/VGUI.h>
-#include <vgui_controls/ImagePanel.h>
+#include <vgui/vgui.h>
+#include <vgui_controls/imagepanel.h>
 
 class ChatEchoPanel;
 

@@ -8,7 +8,7 @@
 #include "cbase.h"
 #include "mapoverview.h"
 #include <vgui/isurface.h>
-#include <vgui/ILocalize.h>
+#include <vgui/ilocalize.h>
 #include <filesystem.h>
 #include <keyvalues.h>
 #include <convar.h>
@@ -21,7 +21,7 @@
 #include "view.h"
 
 #include "clientmode.h"
-#include <vgui_controls/AnimationController.h>
+#include <vgui_controls/animationcontroller.h>
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

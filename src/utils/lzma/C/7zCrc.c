@@ -1,10 +1,10 @@
 /* 7zCrc.c -- CRC32 init
 2013-11-12 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "7zCrc.h"
-#include "CpuArch.h"
+#include "7zcrc.h"
+#include "cpuarch.h"
 
 #define kCrcPoly 0xEDB88320
 

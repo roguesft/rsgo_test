@@ -12,10 +12,10 @@
 #include <stdlib.h>
 #endif
 #include "tier0/memdbgon.h"
-#include "../../public/tier1/lzmaDecoder.h"
-#include "C/7zTypes.h"
-#include "C/LzmaEnc.h"
-#include "C/LzmaDec.h"
+#include "../../public/tier1/lzmadecoder.h"
+#include "c/7ztypes.h"
+#include "c/lzmaenc.h"
+#include "c/lzmadec.h"
 #include "tier0/dbg.h"
 
 // Allocator to pass to LZMA functions

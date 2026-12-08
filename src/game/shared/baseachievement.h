@@ -10,7 +10,7 @@
 #pragma once
 #endif
 
-#include "GameEventListener.h"
+#include "gameeventlistener.h"
 #if defined(HL2_DLL)
 #include "../../common/hl2orange.spa.h"
 #endif

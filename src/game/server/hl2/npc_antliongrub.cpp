@@ -6,8 +6,8 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include "Gib.h"
-#include "Sprite.h"
+#include "gib.h"
+#include "sprite.h"
 #include "te_effect_dispatch.h"
 #include "npc_antliongrub.h"
 #include "ai_utils.h"

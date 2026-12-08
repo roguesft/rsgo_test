@@ -1,4 +1,4 @@
-#include "UIGameData.h"
+#include "uigamedata.h"
 
 namespace BaseModUI
 {

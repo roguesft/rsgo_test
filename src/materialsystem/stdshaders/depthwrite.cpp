@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "convar.h"
 
 #include "depthwrite_ps20.inc"

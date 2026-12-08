@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "convar.h"
 #include "lightmappedgeneric_dx9_helper.h"
 #include "lightmappedpaint_dx9_helper.h"

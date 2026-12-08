@@ -7,7 +7,7 @@
 //=============================================================================//
 
 //Note: Not upgraded to vs/ps 2.0 fxc's because this shader is unused and there are no test cases to verify against.
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #if !defined( _X360 )
 #include "shadowmodel.inc"

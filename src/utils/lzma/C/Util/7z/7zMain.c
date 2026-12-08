@@ -1,17 +1,17 @@
 /* 7zMain.c - Test application for 7z Decoder
 2015-01-02 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <stdio.h>
 #include <string.h>
 
 #include "../../7z.h"
-#include "../../7zAlloc.h"
-#include "../../7zBuf.h"
-#include "../../7zCrc.h"
-#include "../../7zFile.h"
-#include "../../7zVersion.h"
+#include "../../7zalloc.h"
+#include "../../7zbuf.h"
+#include "../../7zcrc.h"
+#include "../../7zfile.h"
+#include "../../7zversion.h"
 
 #ifndef USE_WINDOWS_FILE
 /* for mkdir */

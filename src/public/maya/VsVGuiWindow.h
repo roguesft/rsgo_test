@@ -13,9 +13,9 @@
 
 
 #include "imayavgui.h"
-#include "vgui_controls/Frame.h"
-#include "tier1/UtlMap.h"
-#include "valveMaya.h"
+#include "vgui_controls/frame.h"
+#include "tier1/utlmap.h"
+#include "valvemaya.h"
 
 
 //-----------------------------------------------------------------------------

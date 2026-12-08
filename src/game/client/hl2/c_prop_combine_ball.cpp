@@ -6,7 +6,7 @@
 
 #include "cbase.h"
 #include "c_prop_combine_ball.h"
-#include "materialsystem/IMaterial.h"
+#include "materialsystem/imaterial.h"
 #include "model_types.h"
 #include "c_physicsprop.h"
 #include "c_te_effect_dispatch.h"

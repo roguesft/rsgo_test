@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "motion_blur_vs20.inc"
 #include "motion_blur_ps20.inc"
 #include "motion_blur_ps20b.inc"

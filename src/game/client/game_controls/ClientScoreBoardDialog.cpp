@@ -12,21 +12,21 @@
 #include <cdll_util.h>
 #include <globalvars_base.h>
 #include <igameresources.h>
-#include "IGameUIFuncs.h" // for key bindings
+#include "igameuifuncs.h" // for key bindings
 #include "inputsystem/iinputsystem.h"
 #include "clientscoreboarddialog.h"
 #include <voice_status.h>
 
-#include <vgui/IScheme.h>
-#include <vgui/ILocalize.h>
-#include <vgui/ISurface.h>
-#include <vgui/IVGui.h>
-#include <vstdlib/IKeyValuesSystem.h>
+#include <vgui/ischeme.h>
+#include <vgui/ilocalize.h>
+#include <vgui/isurface.h>
+#include <vgui/ivgui.h>
+#include <vstdlib/ikeyvaluessystem.h>
 
-#include <KeyValues.h>
-#include <vgui_controls/ImageList.h>
-#include <vgui_controls/Label.h>
-#include <vgui_controls/SectionedListPanel.h>
+#include <keyvalues.h>
+#include <vgui_controls/imagelist.h>
+#include <vgui_controls/label.h>
+#include <vgui_controls/sectionedlistpanel.h>
 
 #include <game/client/iviewport.h>
 #include <igameresources.h>

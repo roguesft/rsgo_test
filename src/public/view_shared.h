@@ -13,7 +13,7 @@
 
 #include "convar.h"
 #include "mathlib/vector.h"
-#include "materialsystem/MaterialSystemUtil.h"
+#include "materialsystem/materialsystemutil.h"
 
 
 //-----------------------------------------------------------------------------

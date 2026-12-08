@@ -1,10 +1,10 @@
 /* XzCrc64.c -- CRC64 calculation
 2011-06-28 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "XzCrc64.h"
-#include "CpuArch.h"
+#include "xzcrc64.h"
+#include "cpuarch.h"
 
 #define kCrc64Poly UINT64_CONST(0xC96C5795D7870F42)
 

@@ -15,7 +15,7 @@
 #include "tilegen_class_interfaces.h"
 #include "tilegen_class_factories.h"
 #include "tilegen_layout_system.h"
-#include "MapLayout.h" // for StringReplace_t
+#include "maplayout.h" // for StringReplace_t
 
 class CLevelTheme;
 

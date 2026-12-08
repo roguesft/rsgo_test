@@ -1,9 +1,9 @@
 /* 7zFile.c -- File IO
 2009-11-24 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "7zFile.h"
+#include "7zfile.h"
 
 #ifndef USE_WINDOWS_FILE
 

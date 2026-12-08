@@ -4,14 +4,14 @@
 #pragma once
 #endif
 
-#include <vgui_controls/Frame.h>
-#include <vgui_controls/ImageList.h>
-#include <vgui_controls/SectionedListPanel.h>
-#include <vgui_controls/PHandle.h>
-#include <FileSystem.h>
+#include <vgui_controls/frame.h>
+#include <vgui_controls/imagelist.h>
+#include <vgui_controls/sectionedlistpanel.h>
+#include <vgui_controls/phandle.h>
+#include <filesystem.h>
 #include "vgui/mousecode.h"
-#include "vgui/IScheme.h"
-#include "ConfigManager.h"
+#include "vgui/ischeme.h"
+#include "configmanager.h"
 #include "vstdlib/random.h"
 
 class CScrollingWindow;

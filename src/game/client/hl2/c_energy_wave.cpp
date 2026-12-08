@@ -11,10 +11,10 @@
 // $NoKeywords: $
 //=============================================================================//
 #include "cbase.h"
-#include "materialsystem/IMaterialSystem.h"
-#include "materialsystem/IMesh.h"
+#include "materialsystem/imaterialsystem.h"
+#include "materialsystem/imesh.h"
 #include "energy_wave_effect.h"
-#include "mathlib/VMatrix.h"
+#include "mathlib/vmatrix.h"
 #include "precache_register.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

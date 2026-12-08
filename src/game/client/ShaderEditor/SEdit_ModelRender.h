@@ -2,7 +2,7 @@
 #define SHEDITMRENDER_H
 
 #include "cbase.h"
-#include "ShaderEditor/ISEdit_ModelRender.h"
+#include "shadereditor/isedit_modelrender.h"
 
 #define SEDIT_USING_SWARM 1
 

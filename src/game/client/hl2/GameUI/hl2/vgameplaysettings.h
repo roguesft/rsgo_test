@@ -9,8 +9,8 @@
 
 
 #include "basemodui.h"
-#include "VFlyoutMenu.h"
-#include "OptionsSubAudio.h"
+#include "vflyoutmenu.h"
+#include "optionssubaudio.h"
 
 class CNB_Header_Footer;
 

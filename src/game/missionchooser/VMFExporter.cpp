@@ -1,11 +1,11 @@
-#include "VMFExporter.h"
-#include "KeyValues.h"
+#include "vmfexporter.h"
+#include "keyvalues.h"
 
-#include "TileSource/RoomTemplate.h"
-#include "TileSource/Room.h"
-#include "TileSource/LevelTheme.h"
-#include "TileSource/MapLayout.h"
-#include "TileGenDialog.h"
+#include "tilesource/roomtemplate.h"
+#include "tilesource/room.h"
+#include "tilesource/leveltheme.h"
+#include "tilesource/maplayout.h"
+#include "tilegendialog.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

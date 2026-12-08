@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "shatteredglass_ps20.inc"
 #include "shatteredglass_ps20b.inc"

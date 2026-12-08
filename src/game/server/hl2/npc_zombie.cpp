@@ -9,13 +9,13 @@
 #include "doors.h"
 
 #include "simtimer.h"
-#include "npc_BaseZombie.h"
+#include "npc_basezombie.h"
 #include "ai_hull.h"
 #include "ai_navigator.h"
 #include "ai_memory.h"
 #include "gib.h"
 #include "soundenvelope.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "ammodef.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

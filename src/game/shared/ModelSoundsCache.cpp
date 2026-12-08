@@ -5,7 +5,7 @@
 //=============================================================================
 
 #include "cbase.h"
-#include "ModelSoundsCache.h"
+#include "modelsoundscache.h"
 #include "studio.h"
 #include "eventlist.h"
 #include "scriptevent.h"

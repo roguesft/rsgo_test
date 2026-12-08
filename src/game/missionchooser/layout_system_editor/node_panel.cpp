@@ -4,11 +4,11 @@
 //
 //===============================================================================
 
-#include "vgui_controls/Panel.h"
-#include "vgui_controls/Label.h"
-#include "vgui_controls/Button.h"
-#include "vgui_controls/TextEntry.h"
-#include "KeyValues.h"
+#include "vgui_controls/panel.h"
+#include "vgui_controls/label.h"
+#include "vgui_controls/button.h"
+#include "vgui_controls/textentry.h"
+#include "keyvalues.h"
 #include "layout_system_editor/layout_system_kv_editor.h"
 #include "layout_system_editor/rule_instance_node_panel.h"
 #include "layout_system_editor/state_node_panel.h"

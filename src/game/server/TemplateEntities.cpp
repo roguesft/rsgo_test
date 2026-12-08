@@ -20,7 +20,7 @@
 #include "mapentities_shared.h"
 #include "point_template.h"
 #include "eventqueue.h"
-#include "TemplateEntities.h"
+#include "templateentities.h"
 #include "utldict.h"
 #include "entitydefs.h"
 

@@ -4,7 +4,7 @@
 //
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "debugdrawenvmapmask_vs20.inc"
 #include "debugdrawenvmapmask_ps20.inc"
 #include "debugdrawenvmapmask_ps20b.inc"

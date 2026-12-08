@@ -4,13 +4,13 @@
 //
 //=====================================================================================//
 
-#include "VGenericWaitScreen.h"
-#include "EngineInterface.h"
-#include "tier1/KeyValues.h"
+#include "vgenericwaitscreen.h"
+#include "engineinterface.h"
+#include "tier1/keyvalues.h"
 
-#include "vgui_controls/Label.h"
-#include "vgui_controls/Button.h"
-#include "vgui_controls/ImagePanel.h"
+#include "vgui_controls/label.h"
+#include "vgui_controls/button.h"
+#include "vgui_controls/imagepanel.h"
 
 #include "vfooterpanel.h"
 

@@ -11,7 +11,7 @@
 #pragma once
 #endif
 
-#include <vgui/IInput.h>
+#include <vgui/iinput.h>
 
 namespace vgui
 {

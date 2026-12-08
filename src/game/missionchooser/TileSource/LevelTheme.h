@@ -4,8 +4,8 @@
 #pragma once
 #endif
 
-#include "Utlvector.h"
-#include "tier1/UtlSortVector.h"
+#include "utlvector.h"
+#include "tier1/utlsortvector.h"
 
 class CRoomTemplate;
 

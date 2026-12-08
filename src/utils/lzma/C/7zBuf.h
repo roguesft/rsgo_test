@@ -4,7 +4,7 @@
 #ifndef __7Z_BUF_H
 #define __7Z_BUF_H
 
-#include "7zTypes.h"
+#include "7ztypes.h"
 
 EXTERN_C_BEGIN
 

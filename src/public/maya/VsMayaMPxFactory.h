@@ -11,21 +11,21 @@
 #pragma once
 #endif
 
-#include <maya/MPxCommand.h>
-#include <maya/MPxDeformerNode.h>
-#include <maya/MPxDragAndDropBehavior.h>
-#include <maya/MPxFileTranslator.h>
-#include <maya/MPxLocatorNode.h>
-#include <maya/MPxNode.h>
-#include <maya/MPxSurfaceShape.h>
-#include <maya/MPxSurfaceShapeUI.h>
-#include <maya/MPxToolCommand.h>
-#include <maya/MPxTransform.h>
-#include <maya/MPxTransformationMatrix.h>
-#include <maya/MSyntax.h>
+#include <maya/mpxcommand.h>
+#include <maya/mpxdeformernode.h>
+#include <maya/mpxdraganddropbehavior.h>
+#include <maya/mpxfiletranslator.h>
+#include <maya/mpxlocatornode.h>
+#include <maya/mpxnode.h>
+#include <maya/mpxsurfaceshape.h>
+#include <maya/mpxsurfaceshapeui.h>
+#include <maya/mpxtoolcommand.h>
+#include <maya/mpxtransform.h>
+#include <maya/mpxtransformationmatrix.h>
+#include <maya/msyntax.h>
 
 #if MAYA_API_VERSION >= 200800
-#include <maya/MPxImageFile.h>
+#include <maya/mpximagefile.h>
 #endif //MAYA_API_VERSION >= 200800
 
 //-----------------------------------------------------------------------------

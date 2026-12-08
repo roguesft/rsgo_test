@@ -4,10 +4,10 @@
 #pragma once
 #endif
 
-#include "Utlvector.h"
-#include "UtlSortvector.h"
-#include "ChunkFile.h"
-#include "RoomTemplate.h"
+#include "utlvector.h"
+#include "utlsortvector.h"
+#include "chunkfile.h"
+#include "roomtemplate.h"
 #include "tilegen_core.h"
 #include "missionchooser/iasw_spawn_selection.h"
 

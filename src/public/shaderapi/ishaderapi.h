@@ -15,7 +15,7 @@
 
 #include "mathlib/vector4d.h"
 #include "shaderapi/ishaderdynamic.h"
-#include "shaderapi/IShaderDevice.h"
+#include "shaderapi/ishaderdevice.h"
 #include "materialsystem/deformations.h"
 
 

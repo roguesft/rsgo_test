@@ -41,7 +41,7 @@ bool VGui_InitMatSysInterfacesList( const char *moduleName, CreateInterfaceFn *f
 // the appropriate header file for each is listed above the item
 //-----------------------------------------------------------------------------
 
-// #include <materialsystem/IMaterialSystem.h>
+// #include <materialsystem/imaterialsystem.h>
 IMaterialSystem *MaterialSystem();
 
 // #include <datacache/imdlcache.h>
@@ -53,7 +53,7 @@ IMatSystemSurface *MatSystemSurface();
 // #include <istudiorender.h"
 IStudioRender *StudioRender();
 
-// #include <materialsystem/IMaterialSystemHardwareConfig.h>
+// #include <materialsystem/imaterialsystemhardwareconfig.h>
 IMaterialSystemHardwareConfig *MaterialSystemHardwareConfig();
 
 } // end namespace vgui

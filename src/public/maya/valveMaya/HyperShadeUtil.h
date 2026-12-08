@@ -6,11 +6,11 @@
 
 
 // Maya includes
-#include <maya/MObject.h>
+#include <maya/mobject.h>
 
 
 // Valve includes
-#include "valveMaya/Undo.h"
+#include "valvemaya/undo.h"
 
 
 //-----------------------------------------------------------------------------

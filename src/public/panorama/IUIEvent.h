@@ -28,7 +28,7 @@
 
 #pragma once
 
-#include "IUIPanel.h"
+#include "iuipanel.h"
 namespace panorama
 {
     class IUIEvent

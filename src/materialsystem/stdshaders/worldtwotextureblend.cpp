@@ -6,9 +6,9 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
-#include "ConVar.h"
+#include "convar.h"
 
 #ifndef _X360
 #include "lightmappedgeneric_vs30.inc"

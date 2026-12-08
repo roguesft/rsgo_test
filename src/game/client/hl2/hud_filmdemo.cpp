@@ -10,11 +10,11 @@
 #include "hud.h"
 #include "hudelement.h"
 #include "clientmode.h"
-#include <vgui_controls/Panel.h>
-#include <vgui/IScheme.h>
+#include <vgui_controls/panel.h>
+#include <vgui/ischeme.h>
 #include <vgui/isurface.h>
-#include <vgui/ILocalize.h>
-#include <vgui_controls/AnimationController.h>
+#include <vgui/ilocalize.h>
+#include <vgui_controls/animationcontroller.h>
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

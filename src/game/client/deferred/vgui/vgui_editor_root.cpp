@@ -5,11 +5,11 @@
 
 #include "ienginevgui.h"
 #include "collisionutils.h"
-#include <vgui/IVGui.h>
-#include <vgui/IInput.h>
-#include <vgui/ISurface.h>
+#include <vgui/ivgui.h>
+#include <vgui/iinput.h>
+#include <vgui/isurface.h>
 
-#include <vgui_controls/RadioButton.h>
+#include <vgui_controls/radiobutton.h>
 
 using namespace vgui;
 

@@ -12,10 +12,10 @@
 #pragma once
 #endif
 
-#include <vgui/VGUI.h>
-#include <vgui/MouseCode.h>
-#include <vgui/KeyCode.h>
-#include <vgui/IImage.h>
+#include <vgui/vgui.h>
+#include <vgui/mousecode.h>
+#include <vgui/keycode.h>
+#include <vgui/iimage.h>
 
 namespace vgui
 {

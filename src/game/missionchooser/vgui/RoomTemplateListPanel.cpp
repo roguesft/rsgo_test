@@ -1,16 +1,16 @@
-#include <vgui/IVGui.h>
-#include <vgui/IInput.h>
-#include "vgui_controls/Controls.h"
-#include <vgui/IScheme.h>
-#include <vgui_controls/ImagePanel.h>
-#include <vgui_controls/Button.h>
-#include <KeyValues.h>
+#include <vgui/ivgui.h>
+#include <vgui/iinput.h>
+#include "vgui_controls/controls.h"
+#include <vgui/ischeme.h>
+#include <vgui_controls/imagepanel.h>
+#include <vgui_controls/button.h>
+#include <keyvalues.h>
 
-#include "TileGenDialog.h"
-#include "RoomTemplateListPanel.h"
-#include "RoomTemplatePanel.h"
-#include "TileSource/RoomTemplate.h"
-#include "TileSource/LevelTheme.h"
+#include "tilegendialog.h"
+#include "roomtemplatelistpanel.h"
+#include "roomtemplatepanel.h"
+#include "tilesource/roomtemplate.h"
+#include "tilesource/leveltheme.h"
 #include "vgui/missionchooser_tgaimagepanel.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

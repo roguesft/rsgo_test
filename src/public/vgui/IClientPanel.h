@@ -12,8 +12,8 @@
 #pragma once
 #endif
 
-#include <vgui/VGUI.h>
-#include <vgui/MouseCode.h>
+#include <vgui/vgui.h>
+#include <vgui/mousecode.h>
 
 #ifdef GetClassName
 #undef GetClassName

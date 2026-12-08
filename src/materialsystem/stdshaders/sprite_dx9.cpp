@@ -6,7 +6,7 @@
 //
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include <string.h>
 #include "const.h"
 

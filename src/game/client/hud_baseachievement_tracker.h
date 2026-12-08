@@ -5,7 +5,7 @@
 #endif
 
 #include "hudelement.h"
-#include <vgui_controls/EditablePanel.h>
+#include <vgui_controls/editablepanel.h>
 
 class IAchievement;
 namespace vgui

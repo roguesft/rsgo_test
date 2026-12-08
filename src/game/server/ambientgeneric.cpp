@@ -7,7 +7,7 @@
 
 #include "cbase.h"
 #include "ambientgeneric.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 
 #ifdef PORTAL
 #include "portal_gamerules.h"

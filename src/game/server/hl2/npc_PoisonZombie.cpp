@@ -21,8 +21,8 @@
 #include "entitylist.h"
 #include "ai_task.h"
 #include "activitylist.h"
-#include "engine/IEngineSound.h"
-#include "npc_BaseZombie.h"
+#include "engine/ienginesound.h"
+#include "npc_basezombie.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

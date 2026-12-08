@@ -4,9 +4,9 @@
 //
 //=============================================================================
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "tier1/convar.h"
-#include "mathlib/VMatrix.h"
+#include "mathlib/vmatrix.h"
 #include "eyes_dx8_dx9_helper.h"
 #include "cpp_shader_constant_register_map.h"
 

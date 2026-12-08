@@ -1,7 +1,7 @@
 #include "asw_key_values_database.h"
 #include "asw_system.h"
-#include "KeyValues.h"
-#include "vgui/ILocalize.h"
+#include "keyvalues.h"
+#include "vgui/ilocalize.h"
 #include "tier3/tier3.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

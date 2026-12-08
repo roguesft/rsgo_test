@@ -2359,14 +2359,14 @@ void CResponseSystem::DumpDictionary( const char *pszName )
 void CResponseSystem::BuildDispatchTables()
 {
 	m_RootCommandHashes.Insert( RR_HASH( "#include" ) );
-	m_RootCommandHashes.Insert( RR_HASH( "response" ) );
+	m_rootcommandhashes.insert( rr_hash( "response" ) );
 	m_RootCommandHashes.Insert( RR_HASH( "enumeration" ) );
 	m_RootCommandHashes.Insert( RR_HASH( "criterion" ) );
 	m_RootCommandHashes.Insert( RR_HASH( "criteria" ) );
 	m_RootCommandHashes.Insert( RR_HASH( "rule" ) );
 
-	m_FileDispatch.Insert( RR_HASH( "#include" ), &CResponseSystem::ParseInclude );
-	m_FileDispatch.Insert( RR_HASH( "response" ), &CResponseSystem::ParseResponse );
+	m_FileDispatch.Insert( RR_HASH( "#include" ), &cresponsesystem::parseinclude );
+	m_filedispatch.insert( rr_hash( "response" ), &CResponseSystem::ParseResponse );
 	m_FileDispatch.Insert( RR_HASH( "criterion" ), &CResponseSystem::ParseCriterion );
 	m_FileDispatch.Insert( RR_HASH( "criteria" ), &CResponseSystem::ParseCriterion );
 	m_FileDispatch.Insert( RR_HASH( "rule" ), &CResponseSystem::ParseRule );

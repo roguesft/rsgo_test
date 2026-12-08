@@ -1,7 +1,7 @@
 /* 7zDec.c -- Decoding from 7z folder
 2014-06-16 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <string.h>
 
@@ -9,13 +9,13 @@
 
 #include "7z.h"
 
-#include "Bcj2.h"
-#include "Bra.h"
-#include "CpuArch.h"
-#include "LzmaDec.h"
-#include "Lzma2Dec.h"
+#include "bcj2.h"
+#include "bra.h"
+#include "cpuarch.h"
+#include "lzmadec.h"
+#include "lzma2dec.h"
 #ifdef _7ZIP_PPMD_SUPPPORT
-#include "Ppmd7.h"
+#include "ppmd7.h"
 #endif
 
 #define k_Copy 0

@@ -7,8 +7,8 @@
 #ifndef __BASEMODFRAME_H__
 #define __BASEMODFRAME_H__
 
-#include "vgui_controls/Panel.h"
-#include "vgui_controls/Frame.h"
+#include "vgui_controls/panel.h"
+#include "vgui_controls/frame.h"
 #include "tier1/utllinkedlist.h"
 
 #include "basemodpanel.h"

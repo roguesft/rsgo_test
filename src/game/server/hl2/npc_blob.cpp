@@ -14,7 +14,7 @@
 #include "entitylist.h"
 #include "activitylist.h"
 #include "ai_basenpc.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "vstdlib/jobthread.h"
 #include "saverestore_utlvector.h"
 #include "eventqueue.h"

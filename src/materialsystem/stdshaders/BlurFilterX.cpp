@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "blurfilter_vs20.inc"
 #include "blurfilter_ps20.inc"
 #include "blurfilter_ps20b.inc"

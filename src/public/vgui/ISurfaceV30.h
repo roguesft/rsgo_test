@@ -17,14 +17,14 @@
 #pragma once
 #endif
 
-#include <vgui/VGUI.h>
-#include <vgui/IHTML.h> // CreateHTML, PaintHTML 
+#include <vgui/vgui.h>
+#include <vgui/ihtml.h> // CreateHTML, PaintHTML 
 #include "interface.h"
-#include "IVguiMatInfo.h"
+#include "ivguimatinfo.h"
 
-#include "appframework/IAppSystem.h"
-#include "bitmap/ImageFormat.h"
-#include "Vector2D.h"  // must be before the namespace line
+#include "appframework/iappsystem.h"
+#include "bitmap/imageformat.h"
+#include "vector2d.h"  // must be before the namespace line
 
 #ifdef CreateFont
 #undef CreateFont

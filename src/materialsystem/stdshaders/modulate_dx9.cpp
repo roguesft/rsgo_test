@@ -4,7 +4,7 @@
 //
 //=====================================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "convar.h"
 
 #include "unlitgeneric_vs20.inc"

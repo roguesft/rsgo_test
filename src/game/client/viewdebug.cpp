@@ -17,9 +17,9 @@
 #include "foundryhelpers_client.h"
 
 #ifdef PORTAL
-//#include "C_Portal_Player.h"
+//#include "c_portal_player.h"
 #include "portal_render_targets.h"
-#include "PortalRender.h"
+#include "portalrender.h"
 #endif
 
 // NOTE: This has to be the last file included!

@@ -1,14 +1,14 @@
 /* Alloc.c -- Memory allocation functions
 2013-11-12 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #ifdef _WIN32
 #include <windows.h>
 #endif
 #include <stdlib.h>
 
-#include "Alloc.h"
+#include "alloc.h"
 
 /* #define _SZ_ALLOC_DEBUG */
 

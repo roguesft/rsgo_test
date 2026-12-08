@@ -12,7 +12,7 @@
 #endif
 
 #include "tier1/utlobjectreference.h"
-#include "materialsystem/MaterialSystemUtil.h"
+#include "materialsystem/materialsystemutil.h"
 #include "tier1/utlvector.h"
 
 class CUtlBuffer;

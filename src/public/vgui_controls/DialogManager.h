@@ -12,9 +12,9 @@
 #pragma once
 #endif
 
-#include <UtlLinkedList.h>
-#include <KeyValues.h>
-#include <vgui_controls/PHandle.h>
+#include <utllinkedlist.h>
+#include <keyvalues.h>
+#include <vgui_controls/phandle.h>
 
 namespace vgui
 {

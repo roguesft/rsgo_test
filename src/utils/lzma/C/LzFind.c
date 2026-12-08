@@ -1,12 +1,12 @@
 /* LzFind.c -- Match finder for LZ algorithms
 2009-04-22 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <string.h>
 
-#include "LzFind.h"
-#include "LzHash.h"
+#include "lzfind.h"
+#include "lzhash.h"
 
 #define kEmptyHashValue 0
 #define kMaxValForNormalize ((UInt32)0xFFFFFFFF)

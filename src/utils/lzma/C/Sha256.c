@@ -2,10 +2,10 @@
 2010-06-11 : Igor Pavlov : Public domain
 This code is based on public domain code from Wei Dai's Crypto++ library. */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "RotateDefs.h"
-#include "Sha256.h"
+#include "rotatedefs.h"
+#include "sha256.h"
 
 /* define it for speed optimization */
 /* #define _SHA256_UNROLL */

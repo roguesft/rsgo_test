@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "shaderlib/commandbuilder.h"
 #include "multiblend_dx9_helper.h"
 #include "..\shaderapidx9\locald3dtypes.h"												   

@@ -1,7 +1,7 @@
 /* XzDec.c -- Xz Decode
 2014-12-30 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 /* #define XZ_DUMP */
 
@@ -12,19 +12,19 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "7zCrc.h"
-#include "Alloc.h"
-#include "Bra.h"
-#include "CpuArch.h"
-#include "Delta.h"
-#include "Lzma2Dec.h"
+#include "7zcrc.h"
+#include "alloc.h"
+#include "bra.h"
+#include "cpuarch.h"
+#include "delta.h"
+#include "lzma2dec.h"
 
 #ifdef USE_SUBBLOCK
-#include "Bcj3Dec.c"
-#include "SbDec.c"
+#include "bcj3dec.c"
+#include "sbdec.c"
 #endif
 
-#include "Xz.h"
+#include "xz.h"
 
 #define XZ_CHECK_SIZE_MAX 64
 

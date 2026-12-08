@@ -11,7 +11,7 @@
 #include "ammodef.h"
 #include "globalstate.h"
 #include "soundent.h"
-#include "BasePropDoor.h"
+#include "basepropdoor.h"
 #include "weapon_rpg.h"
 #include "hl2_player.h"
 #include "items.h"
@@ -32,7 +32,7 @@
 #include "ai_interactions.h"
 #include "ai_looktarget.h"
 #include "sceneentity.h"
-#include "tier0/ICommandLine.h"
+#include "tier0/icommandline.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

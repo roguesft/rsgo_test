@@ -11,15 +11,15 @@
 #include "hud_numericdisplay.h"
 #include "iclientmode.h"
 #include "c_basehlplayer.h"
-#include "vguimatsurface/IMatSystemSurface.h"
-#include "materialsystem/IMaterial.h"
-#include "materialsystem/IMesh.h"
+#include "vguimatsurface/imatsystemsurface.h"
+#include "materialsystem/imaterial.h"
+#include "materialsystem/imesh.h"
 #include "materialsystem/imaterialvar.h"
 
-#include <vgui/IScheme.h>
-#include <vgui/ISurface.h>
-#include <KeyValues.h>
-#include <vgui_controls/AnimationController.h>
+#include <vgui/ischeme.h>
+#include <vgui/isurface.h>
+#include <keyvalues.h>
+#include <vgui_controls/animationcontroller.h>
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

@@ -25,7 +25,7 @@
 #include "ndebugoverlay.h"
 #include "soundent.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "movevars_shared.h"
 #include "npc_crow.h"
 #include "ai_moveprobe.h"

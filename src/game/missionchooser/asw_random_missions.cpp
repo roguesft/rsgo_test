@@ -1,9 +1,9 @@
 #include "asw_random_missions.h"
-#include "MapLayout.h"
-#include "LevelTheme.h"
-#include "TileGenDialog.h"
+#include "maplayout.h"
+#include "leveltheme.h"
+#include "tilegendialog.h"
 #include "filesystem.h"
-#include "Room.h"
+#include "room.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

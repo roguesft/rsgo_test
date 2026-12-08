@@ -1,9 +1,9 @@
 /* AesOpt.c -- Intel's AES
 2013-11-12 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "CpuArch.h"
+#include "cpuarch.h"
 
 #ifdef MY_CPU_X86_OR_AMD64
 #if _MSC_VER >= 1500

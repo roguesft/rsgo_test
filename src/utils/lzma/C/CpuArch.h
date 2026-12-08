@@ -4,7 +4,7 @@
 #ifndef __CPU_ARCH_H
 #define __CPU_ARCH_H
 
-#include "7zTypes.h"
+#include "7ztypes.h"
 
 EXTERN_C_BEGIN
 

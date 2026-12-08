@@ -1,18 +1,18 @@
-#include <vgui/IVGui.h>
-#include <vgui/IInput.h>
-#include "vgui_controls/Controls.h"
-#include <vgui/IScheme.h>
-#include <vgui_controls/Scrollbar.h>
-#include "vgui/ISurface.h"
-#include "vgui/KeyCode.h"
+#include <vgui/ivgui.h>
+#include <vgui/iinput.h>
+#include "vgui_controls/controls.h"
+#include <vgui/ischeme.h>
+#include <vgui_controls/scrollbar.h>
+#include "vgui/isurface.h"
+#include "vgui/keycode.h"
 #include "vgui/missionchooser_tgaimagepanel.h"
 #include "vgui/npc_spawns_panel.h"
-#include "MapLayoutPanel.h"
-#include "TileGenDialog.h"
-#include "TileSource/RoomTemplate.h"
-#include "TileSource/Room.h"
-#include "TileSource/MapLayout.h"
-#include "PlacedRoomTemplatePanel.h"
+#include "maplayoutpanel.h"
+#include "tilegendialog.h"
+#include "tilesource/roomtemplate.h"
+#include "tilesource/room.h"
+#include "tilesource/maplayout.h"
+#include "placedroomtemplatepanel.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

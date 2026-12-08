@@ -1,9 +1,9 @@
 /* CpuArch.c -- CPU specific code
 2012-05-29: Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "CpuArch.h"
+#include "cpuarch.h"
 
 #ifdef MY_CPU_X86_OR_AMD64
 

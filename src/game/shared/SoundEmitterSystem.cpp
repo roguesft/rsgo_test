@@ -6,9 +6,9 @@
 
 #include "cbase.h"
 #include <ctype.h>
-#include <KeyValues.h>
-#include "engine/IEngineSound.h"
-#include "SoundEmitterSystem/isoundemittersystembase.h"
+#include <keyvalues.h>
+#include "engine/ienginesound.h"
+#include "soundemittersystem/isoundemittersystembase.h"
 #include "igamesystem.h"
 #include "soundchars.h"
 #include "filesystem.h"
@@ -21,8 +21,8 @@
 #include "sceneentity.h"
 #include "closedcaptions.h"
 #else
-#include <vgui_controls/Controls.h>
-#include <vgui/IVgui.h>
+#include <vgui_controls/controls.h>
+#include <vgui/ivgui.h>
 #include "hud_closecaption.h"
 #ifdef GAMEUI_UISYSTEM2_ENABLED
 #include "gameui.h"

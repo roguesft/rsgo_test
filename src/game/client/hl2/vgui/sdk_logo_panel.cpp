@@ -1,7 +1,7 @@
 #include "cbase.h"
 #include "sdk_logo_panel.h"
-#include "vgui/ISurface.h"
-#include "vgui_controls/AnimationController.h"
+#include "vgui/isurface.h"
+#include "vgui_controls/animationcontroller.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

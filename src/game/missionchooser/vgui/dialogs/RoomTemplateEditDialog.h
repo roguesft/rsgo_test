@@ -4,8 +4,8 @@
 #pragma once
 #endif
 
-#include <vgui_controls/Frame.h>
-#include "RoomTemplate.h"
+#include <vgui_controls/frame.h>
+#include "roomtemplate.h"
 
 namespace vgui {
 	class PanelListPanel;

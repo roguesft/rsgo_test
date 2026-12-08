@@ -4,7 +4,7 @@
 //
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "common_hlsl_cpp_consts.h"
 #include "convar.h"
 

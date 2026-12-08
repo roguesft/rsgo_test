@@ -4,7 +4,7 @@
 #include "missionchooser/iasw_random_missions.h"
 #include "filesystem.h"
 #include "threadtools.h"
-#include "KeyValues.h"
+#include "keyvalues.h"
 #include "asw_mission_chooser.h"
 #ifdef SUPPORT_VBSP_2
 #include "vbsp2lib/serializesimplebspfile.h"
@@ -13,11 +13,11 @@
 #endif
 #include "vstdlib/random.h"
 #include "tilegen_core.h"
-#include "MapLayout.h"
+#include "maplayout.h"
 #include "layout_system/tilegen_layout_system.h"
-#include "LevelTheme.h"
-#include "VMFExporter.h"
-#include "Room.h"
+#include "leveltheme.h"
+#include "vmfexporter.h"
+#include "room.h"
 #include "cdll_int.h"
 
 // includes needed for the creating of a new process and handling its output

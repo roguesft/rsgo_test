@@ -8,7 +8,7 @@
 #include "iviewrender_beams.h"
 #include "beam_shared.h"
 #include "c_weapon__stubs.h"
-#include "materialsystem/IMaterial.h"
+#include "materialsystem/imaterial.h"
 
 #include "beamdraw.h"
 

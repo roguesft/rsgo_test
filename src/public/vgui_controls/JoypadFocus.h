@@ -4,8 +4,8 @@
 #pragma once
 #endif
 
-#include <vgui_controls/Panel.h>
-#include <vgui_controls/PHandle.h>
+#include <vgui_controls/panel.h>
+#include <vgui_controls/phandle.h>
 
 // This class provides a way of using VGUI panels with a joypad.  Instead of specific joypad responses being coded
 //  into every control and panel, this class allows the joypad to manipulate any set of panels that respond to

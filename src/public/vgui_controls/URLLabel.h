@@ -12,8 +12,8 @@
 #pragma once
 #endif
 
-#include <vgui/VGUI.h>
-#include <vgui_controls/Label.h>
+#include <vgui/vgui.h>
+#include <vgui_controls/label.h>
 
 namespace vgui
 {

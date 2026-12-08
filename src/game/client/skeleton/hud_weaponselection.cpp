@@ -1,6 +1,6 @@
 #include "cbase.h"
 #include "weapon_selection.h"
-#include "vgui_controls/Panel.h"
+#include "vgui_controls/panel.h"
 #include "iclientmode.h"
 
 class CHudWeaponSelection : public CBaseHudWeaponSelection, public vgui::Panel

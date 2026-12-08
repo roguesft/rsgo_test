@@ -14,7 +14,7 @@
 #include "physics.h"
 #include "game.h"
 #include "player_resource.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "tier0/vprof.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

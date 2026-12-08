@@ -1,9 +1,9 @@
 /* 7zBuf.c -- Byte Buffer
 2013-01-21 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "7zBuf.h"
+#include "7zbuf.h"
 
 void Buf_Init(CBuf *p)
 {

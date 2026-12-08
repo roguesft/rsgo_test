@@ -16,7 +16,7 @@
 #endif
 
 #include "interface.h"
-#include <materialsystem/IShader.h>
+#include <materialsystem/ishader.h>
 
 //-----------------------------------------------------------------------------
 // Forward declarations

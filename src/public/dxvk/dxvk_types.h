@@ -3,5 +3,5 @@
 #pragma once
 
 #ifdef USE_DXVK
-#include "D3D9/d3d9types.h"
+#include "d3d9/d3d9types.h"
 #endif

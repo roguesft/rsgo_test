@@ -1,9 +1,9 @@
 #include "asw_location_grid.h"
-#include "KeyValues.h"
+#include "keyvalues.h"
 #include "filesystem.h"
 #include "asw_mission_chooser.h"
 #include "asw_key_values_database.h"
-#include "ConVar.h"
+#include "convar.h"
 #include "utlbuffer.h"
 #include "layout_system/tilegen_mission_preprocessor.h"
 

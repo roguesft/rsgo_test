@@ -17,9 +17,9 @@
 #include "c_ai_basenpc.h"
 
 // For material proxy
-#include "ProxyEntity.h"
-#include "materialsystem/IMaterial.h"
-#include "materialsystem/IMaterialVar.h"
+#include "proxyentity.h"
+#include "materialsystem/imaterial.h"
+#include "materialsystem/imaterialvar.h"
 
 #define NUM_INTERIOR_PARTICLES	8
 

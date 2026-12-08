@@ -6,40 +6,40 @@
 
 #include "basemodpanel.h"
 #include "basemodframe.h"
-#include "UIGameData.h"
+#include "uigamedata.h"
 
 #include <ctype.h>
 
 
-#include "./GameUI/IGameUI.h"
+#include "./gameui/igameui.h"
 #include "ienginevgui.h"
 #include "icommandline.h"
-#include "vgui/ISurface.h"
-#include "EngineInterface.h"
+#include "vgui/isurface.h"
+#include "engineinterface.h"
 #include "tier0/dbg.h"
 #include "ixboxsystem.h"
-#include "GameUI_Interface.h"
-#include "game/client/IGameClientExports.h"
+#include "gameui_interface.h"
+#include "game/client/igameclientexports.h"
 #include "fmtstr.h"
 #include "vstdlib/random.h"
 #include "utlbuffer.h"
-#include "filesystem/IXboxInstaller.h"
+#include "filesystem/ixboxinstaller.h"
 #include "tier1/tokenset.h"
-#include "FileSystem.h"
-#include "filesystem/IXboxInstaller.h"
+#include "filesystem.h"
+#include "filesystem/ixboxinstaller.h"
 
 #include <time.h>
 
 // BaseModUI High-level windows
 
-#include "VGenericConfirmation.h"
-#include "VGenericWaitScreen.h"
-#include "VInGameMainMenu.h"
-#include "VMainMenu.h"
-#include "VFooterPanel.h"
-#include "VAttractScreen.h"
+#include "vgenericconfirmation.h"
+#include "vgenericwaitscreen.h"
+#include "vingamemainmenu.h"
+#include "vmainmenu.h"
+#include "vfooterpanel.h"
+#include "vattractscreen.h"
 // vgui controls
-#include "vgui/ILocalize.h"
+#include "vgui/ilocalize.h"
 
 
 

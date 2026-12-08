@@ -15,7 +15,7 @@
 
 #include "tier0/platform.h"
 #include "appframework/iappsystem.h"
-#include "vgui_controls/Frame.h"
+#include "vgui_controls/frame.h"
 
 
 //-----------------------------------------------------------------------------

@@ -10,10 +10,10 @@
 #include <tier2/interval.h>
 
 /*
-#include "AI_Criteria.h"
+#include "ai_criteria.h"
 #include "ai_speech.h"
-#include <KeyValues.h>
-#include "engine/IEngineSound.h"
+#include <keyvalues.h>
+#include "engine/ienginesound.h"
 */
 
 // memdbgon must be the last include file in a .cpp file!!!

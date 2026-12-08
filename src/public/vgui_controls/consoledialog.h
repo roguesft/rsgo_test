@@ -11,10 +11,10 @@
 #pragma once
 #endif
 
-#include <Color.h>
-#include "tier1/UtlVector.h"
-#include "vgui_controls/EditablePanel.h"
-#include "vgui_controls/Frame.h"
+#include <color.h>
+#include "tier1/utlvector.h"
+#include "vgui_controls/editablepanel.h"
+#include "vgui_controls/frame.h"
 #include "icvar.h"
 
 class ConCommandBase;

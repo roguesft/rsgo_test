@@ -10,8 +10,8 @@
 #pragma once
 #endif
 
-#include "UtlCachedFileData.h"
-#include "SoundEmitterSystem/isoundemittersystembase.h"
+#include "utlcachedfiledata.h"
+#include "soundemittersystem/isoundemittersystembase.h"
 
 #define MODELSOUNDSCACHE_VERSION		5
 

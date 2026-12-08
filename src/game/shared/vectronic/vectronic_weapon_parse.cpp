@@ -5,7 +5,7 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include <KeyValues.h>
+#include <keyvalues.h>
 #include "vectronic_weapon_parse.h"
 #include "ammodef.h"
 

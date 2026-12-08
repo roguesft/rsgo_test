@@ -14,9 +14,9 @@
 
 #include "cbase.h"
 #include "clientmode_shared.h"
-#include <vgui_controls/EditablePanel.h>
-#include <vgui/Cursor.h>
-#include "GameUI/igameui.h"
+#include <vgui_controls/editablepanel.h>
+#include <vgui/cursor.h>
+#include "gameui/igameui.h"
 
 class CHudViewport;
 

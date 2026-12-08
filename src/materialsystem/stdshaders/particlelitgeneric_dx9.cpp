@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "particlelitgeneric_dx9_helper.h"
 
 // NOTE: This has to be the last file included!

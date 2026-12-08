@@ -21,7 +21,7 @@
 #include "utlvector.h"
 #include "materialsystem/imaterialvar.h"
 #include "materialsystem/imaterial.h"
-#include "BaseShader.h"
+#include "baseshader.h"
 
 #include "materialsystem/itexture.h"
 
@@ -29,7 +29,7 @@
 #include "materialsystem/imesh.h"
 #include "materialsystem/imaterialsystemhardwareconfig.h"
 #include "materialsystem/materialsystem_config.h"
-#include "shaderlib/ShaderDLL.h"
+#include "shaderlib/shaderdll.h"
 
 // make "local variable is initialized but not referenced" warnings errors for combo checking macros
 #pragma warning ( error : 4189 )

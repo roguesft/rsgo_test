@@ -16,7 +16,7 @@
 #include "const.h"
 #include "iserverentity.h"
 #include "globalvars_base.h"
-#include "engine/ICollideable.h"
+#include "engine/icollideable.h"
 #include "iservernetworkable.h"
 #include "bitvec.h"
 #include "tier1/convar.h"

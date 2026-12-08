@@ -5,7 +5,7 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include <KeyValues.h>
+#include <keyvalues.h>
 #include "sdk_weapon_parse.h"
 #include "ammodef.h"
 

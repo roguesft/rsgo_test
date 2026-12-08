@@ -17,19 +17,19 @@
 
 #include "iclientmode.h"
 
-#include <KeyValues.h>
-#include <vgui/ISurface.h>
-#include <vgui/ISystem.h>
-#include <vgui_controls/AnimationController.h>
+#include <keyvalues.h>
+#include <vgui/isurface.h>
+#include <vgui/isystem.h>
+#include <vgui_controls/animationcontroller.h>
 
-#include <vgui/ILocalize.h>
+#include <vgui/ilocalize.h>
 
 using namespace vgui;
 
 #include "hudelement.h"
 #include "hud_numericdisplay.h"
 
-#include "ConVar.h"
+#include "convar.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

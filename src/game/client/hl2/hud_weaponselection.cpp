@@ -10,14 +10,14 @@
 #include "history_resource.h"
 #include "input.h"
 
-#include <KeyValues.h>
-#include <vgui/IScheme.h>
-#include <vgui/ISurface.h>
-#include <vgui/ISystem.h>
-#include <vgui_controls/AnimationController.h>
-#include <vgui_controls/Panel.h>
+#include <keyvalues.h>
+#include <vgui/ischeme.h>
+#include <vgui/isurface.h>
+#include <vgui/isystem.h>
+#include <vgui_controls/animationcontroller.h>
+#include <vgui_controls/panel.h>
 
-#include "vgui/ILocalize.h"
+#include "vgui/ilocalize.h"
  
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

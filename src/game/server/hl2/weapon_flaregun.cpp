@@ -11,8 +11,8 @@
 #include "basehlcombatweapon.h"
 #include "decals.h"
 #include "soundenvelope.h"
-#include "IEffects.h"
-#include "engine/IEngineSound.h"
+#include "ieffects.h"
+#include "engine/ienginesound.h"
 #include "weapon_flaregun.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

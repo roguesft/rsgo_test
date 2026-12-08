@@ -1,11 +1,11 @@
 /* LzFindMt.c -- multithreaded Match finder for LZ algorithms
 2014-12-29 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "LzHash.h"
+#include "lzhash.h"
 
-#include "LzFindMt.h"
+#include "lzfindmt.h"
 
 void MtSync_Construct(CMtSync *p)
 {

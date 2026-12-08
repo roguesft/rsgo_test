@@ -9,11 +9,11 @@
 
 #include "basemodui.h"
 
-#include "vgui_controls/Frame.h"
-#include "UtlVector.h"
+#include "vgui_controls/frame.h"
+#include "utlvector.h"
 #include "vfooterpanel.h"
 #include "basemodui.h"
-#include "VFlyoutMenu.h"
+#include "vflyoutmenu.h"
 
 
 class CGameChapterPanel;

@@ -12,11 +12,11 @@
 #pragma once
 #endif
 
-#include <UtlVector.h>
-#include <UtlLinkedList.h>
-#include <vgui/VGUI.h>
-#include <vgui_controls/Panel.h>
-#include <vgui_controls/PHandle.h>
+#include <utlvector.h>
+#include <utllinkedlist.h>
+#include <vgui/vgui.h>
+#include <vgui_controls/panel.h>
+#include <vgui_controls/phandle.h>
 
 namespace vgui
 {

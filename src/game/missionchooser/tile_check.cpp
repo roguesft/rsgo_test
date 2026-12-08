@@ -1,12 +1,12 @@
 #include "tile_check.h"
-#include "RoomTemplate.h"
-#include "LevelTheme.h"
-#include "TileGenDialog.h"
+#include "roomtemplate.h"
+#include "leveltheme.h"
+#include "tilegendialog.h"
 #include "filesystem.h"
-#include "vgui_controls/Label.h"
-#include "vgui_controls/RichText.h"
-#include "vgui_controls/ProgressBar.h"
-#include <vgui/IVGui.h>
+#include "vgui_controls/label.h"
+#include "vgui_controls/richtext.h"
+#include "vgui_controls/progressbar.h"
+#include <vgui/ivgui.h>
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

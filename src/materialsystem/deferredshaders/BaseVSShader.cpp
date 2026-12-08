@@ -10,7 +10,7 @@
 #include "mathlib/vmatrix.h"
 #include "mathlib/bumpvects.h"
 #include "cpp_shader_constant_register_map.h"
-#include "ConVar.h"
+#include "convar.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

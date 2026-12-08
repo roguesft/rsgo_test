@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "cloak_blended_pass_helper.h"
 #include "cpp_shader_constant_register_map.h"
 

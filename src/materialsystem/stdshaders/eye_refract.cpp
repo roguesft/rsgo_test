@@ -1,6 +1,6 @@
 //========= Copyright © 1996-2006, Valve Corporation, All rights reserved. ============//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "eye_refract_helper.h"
 #include "cloak_blended_pass_helper.h"
 #include "emissive_scroll_blended_pass_helper.h"

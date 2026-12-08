@@ -1,9 +1,9 @@
 /* 7zCrcOpt.c -- CRC32 calculation
 2013-11-12 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "CpuArch.h"
+#include "cpuarch.h"
 
 #define CRC_UPDATE_BYTE_2(crc, b) (table[((crc) ^ (b)) & 0xFF] ^ ((crc) >> 8))
 

@@ -1,23 +1,23 @@
-#include <vgui/IVGui.h>
-#include <vgui/IInput.h>
-#include "vgui_controls/Controls.h"
-#include <vgui/IScheme.h>
-#include <vgui_controls/ImagePanel.h>
-#include <vgui_controls/Label.h>
-#include <vgui_controls/Menu.h>
-#include <vgui_controls/MessageBox.h>
-#include "vgui/KeyCode.h"
-#include <KeyValues.h>
-#include "vgui_controls/AnimationController.h"
+#include <vgui/ivgui.h>
+#include <vgui/iinput.h>
+#include "vgui_controls/controls.h"
+#include <vgui/ischeme.h>
+#include <vgui_controls/imagepanel.h>
+#include <vgui_controls/label.h>
+#include <vgui_controls/menu.h>
+#include <vgui_controls/messagebox.h>
+#include "vgui/keycode.h"
+#include <keyvalues.h>
+#include "vgui_controls/animationcontroller.h"
 
-#include "TileGenDialog.h"
-#include "PlacedRoomTemplatePanel.h"
-#include "MapLayoutPanel.h"
-#include "RoomTemplateEditDialog.h"
-#include "TileSource/RoomTemplate.h"
-#include "TileSource/Room.h"
-#include "TileSource/LevelTheme.h"
-#include "TileSource/MapLayout.h"
+#include "tilegendialog.h"
+#include "placedroomtemplatepanel.h"
+#include "maplayoutpanel.h"
+#include "roomtemplateeditdialog.h"
+#include "tilesource/roomtemplate.h"
+#include "tilesource/room.h"
+#include "tilesource/leveltheme.h"
+#include "tilesource/maplayout.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

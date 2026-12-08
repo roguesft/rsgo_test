@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "convar.h"
 #include "portalstaticoverlay_vs20.inc"
 #include "portalstaticoverlay_ps20.inc"

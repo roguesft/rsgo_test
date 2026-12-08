@@ -14,7 +14,7 @@
 #include <stdio.h>
 #endif
 
-#include "7zTypes.h"
+#include "7ztypes.h"
 
 EXTERN_C_BEGIN
 

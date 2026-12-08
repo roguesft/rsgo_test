@@ -35,12 +35,12 @@ extern ConVar deferred_radiosity_debug;
 
 #define PATHLOCATION_PROJECTABLE_SCRIPTS "scripts/vguiprojected"
 
-#include "../../materialsystem/deferredshaders/IDeferredExt.h"
+#include "../../materialsystem/deferredshaders/ideferredext.h"
 
 #include "deferred/deferred_rt.h"
-#include "deferred/IDefCookie.h"
-#include "deferred/DefCookieTexture.h"
-#include "deferred/DefCookieProjectable.h"
+#include "deferred/idefcookie.h"
+#include "deferred/defcookietexture.h"
+#include "deferred/defcookieprojectable.h"
 #include "deferred/def_light_t.h"
 #include "deferred/cascade_t.h"
 

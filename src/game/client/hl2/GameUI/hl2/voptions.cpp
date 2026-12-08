@@ -4,11 +4,11 @@
 //
 //=====================================================================================//
 
-#include "VOptions.h"
-#include "VFooterPanel.h"
-#include "VHybridButton.h"
+#include "voptions.h"
+#include "vfooterpanel.h"
+#include "vhybridbutton.h"
 
-#include "vgui_controls/Button.h"
+#include "vgui_controls/button.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

@@ -20,12 +20,12 @@
 #include "ai_basenpc.h"
 #include "npc_bullseye.h"
 #include "filters.h"
-#include "SpriteTrail.h"
+#include "spritetrail.h"
 #include "decals.h"
 #include "hl2_player.h"
 #include "eventqueue.h"
 #include "physics_collisionevent.h"
-#include "GameStats.h"
+#include "gamestats.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

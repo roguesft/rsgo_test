@@ -4,7 +4,7 @@
 //
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "convar.h"
 
 #include "overlay_fit_vs11.inc"

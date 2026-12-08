@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "screenspaceeffect_vs20.inc"
 #include "hsv_ps20.inc"
 #include "hsv_ps20b.inc"

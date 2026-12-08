@@ -5,25 +5,25 @@
 //=============================================================================//
 
 
-#include "vSaveGameDialog.h"
-#include "FileSystem.h"
+#include "vsavegamedialog.h"
+#include "filesystem.h"
 #include "savegame_version.h"
-#include "vgui_controls/PanelListPanel.h"
-#include "vgui_controls/Label.h"
-#include "vgui_controls/ImagePanel.h"
-#include "vgui_controls/Button.h"
+#include "vgui_controls/panellistpanel.h"
+#include "vgui_controls/label.h"
+#include "vgui_controls/imagepanel.h"
+#include "vgui_controls/button.h"
 #include "vgui_controls/tgaimagepanel.h"
 #include "tier1/utlbuffer.h"
 #include "tier2/resourceprecacher.h"
 #include <stdio.h>
 #include <stdlib.h>
-#include "FileSystem.h"
+#include "filesystem.h"
 #include "basemodui.h"
-#include "MouseMessageForwardingPanel.h"
+#include "mousemessageforwardingpanel.h"
 #include "nb_header_footer.h"
 #include "nb_button.h"
 
-#include "vGenericConfirmation.h"
+#include "vgenericconfirmation.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

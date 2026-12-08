@@ -7,13 +7,13 @@
 #ifndef _BASEMODFACTORYBASEPANEL_H__
 #define _BASEMODFACTORYBASEPANEL_H__
 
-#include "vgui_controls/Panel.h"
-#include "vgui_controls/Frame.h"
-#include "vgui_controls/Button.h"
+#include "vgui_controls/panel.h"
+#include "vgui_controls/frame.h"
+#include "vgui_controls/button.h"
 #include "tier1/utllinkedlist.h"
-#include "../../gameui/OptionsDialog.h"
-#include "../../gameui/OptionsSubKeyboard.h"
-#include "../../gameui/OptionsSubMouse.h"
+#include "../../gameui/optionsdialog.h"
+#include "../../gameui/optionssubkeyboard.h"
+#include "../../gameui/optionssubmouse.h"
 #include "optionsmousedialog.h"
 
 #include "avi/ibik.h"

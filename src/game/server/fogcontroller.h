@@ -12,7 +12,7 @@
 
 #include "playernet_vars.h"
 #include "igamesystem.h"
-#include "GameEventListener.h"
+#include "gameeventlistener.h"
 
 bool GetWorldFogParams( CBaseCombatCharacter *character, fogparams_t &fog );
 

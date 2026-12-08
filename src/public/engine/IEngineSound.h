@@ -18,7 +18,7 @@
 #include "soundflags.h"
 #include "irecipientfilter.h"
 #include "utlvector.h"
-#include "engine/SndInfo.h"
+#include "engine/sndinfo.h"
 
 //-----------------------------------------------------------------------------
 // forward declaration

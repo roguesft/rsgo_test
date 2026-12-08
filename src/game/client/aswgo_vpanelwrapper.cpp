@@ -11,24 +11,24 @@
 #include <utlvector.h>
 #include <vstdlib/ikeyvaluessystem.h>
 
-#include <vgui/IBorder.h>
-#include <vgui/IInput.h>
-#include <vgui/IPanel.h>
-#include <vgui/IScheme.h>
-#include <vgui/ISurface.h>
-#include <vgui/ISystem.h>
-#include <vgui/ILocalize.h>
-#include <vgui/IVGui.h>
+#include <vgui/iborder.h>
+#include <vgui/iinput.h>
+#include <vgui/ipanel.h>
+#include <vgui/ischeme.h>
+#include <vgui/isurface.h>
+#include <vgui/isystem.h>
+#include <vgui/ilocalize.h>
+#include <vgui/ivgui.h>
 #include <keyvalues.h>
-#include <vgui/MouseCode.h>
+#include <vgui/mousecode.h>
 
-#include <vgui_controls/Panel.h>
-#include <vgui_controls/BuildGroup.h>
-#include <vgui_controls/Tooltip.h>
-#include <vgui_controls/PHandle.h>
-#include <vgui_controls/Controls.h>
-#include "vgui_controls/Menu.h"
-#include "vgui_controls/MenuItem.h"
+#include <vgui_controls/panel.h>
+#include <vgui_controls/buildgroup.h>
+#include <vgui_controls/tooltip.h>
+#include <vgui_controls/phandle.h>
+#include <vgui_controls/controls.h>
+#include "vgui_controls/menu.h"
+#include "vgui_controls/menuitem.h"
 
 #include "utldict.h"
 #include "utlbuffer.h"

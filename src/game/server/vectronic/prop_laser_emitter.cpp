@@ -5,7 +5,7 @@
 //=============================================================================
 
 #include "cbase.h"
-#include "EnvLaser.h"
+#include "envlaser.h"
 #include "beam_shared.h"
 #include "particle_parse.h"
 #include "particle_system.h"

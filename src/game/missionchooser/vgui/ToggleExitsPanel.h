@@ -4,9 +4,9 @@
 #pragma once
 #endif
 
-#include <vgui_controls/Panel.h>
-#include "RoomTemplate.h"
-#include "vgui/RoomTemplatePanel.h"
+#include <vgui_controls/panel.h>
+#include "roomtemplate.h"
+#include "vgui/roomtemplatepanel.h"
 
 class CToggleExitButton;
 

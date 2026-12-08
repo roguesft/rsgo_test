@@ -6,7 +6,7 @@
 //===========================================================================//
 
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "waterdudv_vs11.inc"
 

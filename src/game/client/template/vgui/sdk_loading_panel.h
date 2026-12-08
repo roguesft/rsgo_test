@@ -11,7 +11,7 @@
 #pragma once
 #endif
 
-#include "GameEventListener.h"
+#include "gameeventlistener.h"
 
 class LocationDetailsPanel;
 namespace vgui

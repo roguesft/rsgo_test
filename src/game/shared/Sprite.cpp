@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //=============================================================================//
 #include "cbase.h"
-#include "Sprite.h"
+#include "sprite.h"
 #include "model_types.h"
 #include "engine/ivmodelinfo.h"
 #include "tier0/vprof.h"

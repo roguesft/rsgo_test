@@ -6,12 +6,12 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include "EnvMessage.h"
-#include "engine/IEngineSound.h"
-#include "KeyValues.h"
+#include "envmessage.h"
+#include "engine/ienginesound.h"
+#include "keyvalues.h"
 #include "filesystem.h"
-#include "Color.h"
-#include "GameStats.h"
+#include "color.h"
+#include "gamestats.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

@@ -1,22 +1,22 @@
 /* XzEnc.c -- Xz Encode
 2014-12-30 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <stdlib.h>
 #include <string.h>
 
-#include "7zCrc.h"
-#include "Alloc.h"
-#include "Bra.h"
-#include "CpuArch.h"
+#include "7zcrc.h"
+#include "alloc.h"
+#include "bra.h"
+#include "cpuarch.h"
 #ifdef USE_SUBBLOCK
-#include "Bcj3Enc.c"
-#include "SbFind.c"
-#include "SbEnc.c"
+#include "bcj3enc.c"
+#include "sbfind.c"
+#include "sbenc.c"
 #endif
 
-#include "XzEnc.h"
+#include "xzenc.h"
 
 static void *SzBigAlloc(void *p, size_t size) { p = p; return BigAlloc(size); }
 static void SzBigFree(void *p, void *address) { p = p; BigFree(address); }

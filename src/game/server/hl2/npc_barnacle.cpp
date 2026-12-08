@@ -25,7 +25,7 @@
 #include "collisionutils.h"
 #include "combine_mine.h"
 #include "explode.h"
-#include "npc_BaseZombie.h"
+#include "npc_basezombie.h"
 #include "modelentities.h"
 
 #if HL2_EPISODIC

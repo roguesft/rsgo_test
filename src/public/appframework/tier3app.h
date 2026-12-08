@@ -21,7 +21,7 @@
 
 #include "appframework/tier2app.h"
 #include "tier3/tier3.h"
-#include "vgui_controls/Controls.h"
+#include "vgui_controls/controls.h"
 
 
 //-----------------------------------------------------------------------------

@@ -6,7 +6,7 @@
 #ifndef VRAD
 #include "cbase.h"
 #else
-#include <KeyValues.h>
+#include <keyvalues.h>
 #endif
 #include "tier0/dbg.h"
 #include "filesystem_init.h"

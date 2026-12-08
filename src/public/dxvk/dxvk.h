@@ -3,7 +3,7 @@
 #include "appframework/iappsystem.h"
 
 #ifdef USE_DXVK
-#include "D3D9/d3d9.h"
+#include "d3d9/d3d9.h"
 #endif
 
 #include "utlmemory.h"

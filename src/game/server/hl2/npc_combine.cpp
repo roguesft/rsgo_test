@@ -22,12 +22,12 @@
 #include "basecombatweapon.h"
 #include "basegrenade_shared.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "globals.h"
 #include "grenade_frag.h"
 #include "ndebugoverlay.h"
 #include "weapon_physcannon.h"
-#include "SoundEmitterSystem/isoundemittersystembase.h"
+#include "soundemittersystem/isoundemittersystembase.h"
 #include "npc_headcrab.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

@@ -1,11 +1,11 @@
 
 #include "cbase.h"
 #include "deferred/deferred_shared_common.h"
-#include "CollisionUtils.h"
+#include "collisionutils.h"
 
 #include "viewrender.h"
 #include "view_shared.h"
-#include "engine/IVDebugOverlay.h"
+#include "engine/ivdebugoverlay.h"
 #include "tier0/fasttimer.h"
 #include "tier1/callqueue.h"
 

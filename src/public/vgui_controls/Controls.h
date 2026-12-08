@@ -12,13 +12,13 @@
 #pragma once
 #endif
 
-#include <vgui/VGUI.h>
-#include <vgui/IPanel.h>
-#include <vstdlib/IKeyValuesSystem.h>
+#include <vgui/vgui.h>
+#include <vgui/ipanel.h>
+#include <vstdlib/ikeyvaluessystem.h>
 
 #include "tier1/interface.h"
-#include "vgui/MouseCode.h"
-#include "vgui/KeyCode.h"
+#include "vgui/mousecode.h"
+#include "vgui/keycode.h"
 #include "tier3/tier3.h"
 
 
@@ -46,37 +46,37 @@ class IVGui;
 // the appropriate header file for each is listed above the item
 //-----------------------------------------------------------------------------
 
-// #include <vgui/IInput.h>
+// #include <vgui/iinput.h>
 inline vgui::IInput *input()
 {
 	return g_pVGuiInput;
 }
 
-// #include <vgui/IScheme.h>
+// #include <vgui/ischeme.h>
 inline vgui::ISchemeManager *scheme()
 {
 	return g_pVGuiSchemeManager;
 }
 
-// #include <vgui/ISurface.h>
+// #include <vgui/isurface.h>
 inline vgui::ISurface *surface()
 {
 	return g_pVGuiSurface;
 }
 
-// #include <vgui/ISystem.h>
+// #include <vgui/isystem.h>
 inline vgui::ISystem *system()
 {
 	return g_pVGuiSystem;
 }
 
-// #include <vgui/IVGui.h>
+// #include <vgui/ivgui.h>
 inline vgui::IVGui *ivgui()
 {
 	return g_pVGui;
 }
 
-// #include <vgui/IPanel.h>
+// #include <vgui/ipanel.h>
 inline vgui::IPanel *ipanel()
 {
 	return g_pVGuiPanel;

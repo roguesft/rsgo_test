@@ -18,12 +18,12 @@
 #include "tier1/strtools.h"
 #include "npcevent.h"
 #include "isaverestore.h"
-#include "KeyValues.h"
+#include "keyvalues.h"
 #include "tier0/vprof.h"
-#include "EntityFlame.h"
-#include "EntityDissolve.h"
+#include "entityflame.h"
+#include "entitydissolve.h"
 #if defined( INFESTED_DLL )
-#include "EntityFreezing.h"
+#include "entityfreezing.h"
 #endif
 #include "ai_basenpc.h"
 #include "physics_prop_ragdoll.h"

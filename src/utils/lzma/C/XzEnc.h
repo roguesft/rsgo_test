@@ -4,9 +4,9 @@
 #ifndef __XZ_ENC_H
 #define __XZ_ENC_H
 
-#include "Lzma2Enc.h"
+#include "lzma2enc.h"
 
-#include "Xz.h"
+#include "xz.h"
 
 EXTERN_C_BEGIN
 

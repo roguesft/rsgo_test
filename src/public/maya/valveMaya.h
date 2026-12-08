@@ -13,19 +13,19 @@
 
 // Maya Includes
 
-#include <maya/MAngle.h>
-#include <maya/MDagModifier.h>
-#include <maya/MEulerRotation.h>
-#include <maya/MFloatVector.h>
-#include <maya/MGlobal.h>
-#include <maya/MIOStream.h>
-#include <maya/MMatrix.h>
-#include <maya/MObject.h>
-#include <maya/MQuaternion.h>
-#include <maya/MSyntax.h>
-#include <maya/MString.h>
-#include <maya/MDagPath.h>
-#include <maya/MVector.h>
+#include <maya/mangle.h>
+#include <maya/mdagmodifier.h>
+#include <maya/meulerrotation.h>
+#include <maya/mfloatvector.h>
+#include <maya/mglobal.h>
+#include <maya/miostream.h>
+#include <maya/mmatrix.h>
+#include <maya/mobject.h>
+#include <maya/mquaternion.h>
+#include <maya/msyntax.h>
+#include <maya/mstring.h>
+#include <maya/mdagpath.h>
+#include <maya/mvector.h>
 
 // Valve Includes
 
@@ -36,7 +36,7 @@
 #include "tier1/interface.h"
 #include "mathlib/mathlib.h"
 
-#include "ValveMaya/Undo.h"
+#include "valvemaya/undo.h"
 
 //-----------------------------------------------------------------------------
 // Forward declarations

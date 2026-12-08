@@ -4,10 +4,10 @@
 //
 //===============================================================================
 
-#include "KeyValues.h"
-#include "vgui_controls/Button.h"
-#include "vgui_controls/PanelListPanel.h"
-#include "vgui_controls/Tooltip.h"
+#include "keyvalues.h"
+#include "vgui_controls/button.h"
+#include "vgui_controls/panellistpanel.h"
+#include "vgui_controls/tooltip.h"
 #include "layout_system/tilegen_mission_preprocessor.h"
 #include "layout_system/tilegen_rule.h"
 #include "layout_system_editor/layout_system_kv_editor.h"

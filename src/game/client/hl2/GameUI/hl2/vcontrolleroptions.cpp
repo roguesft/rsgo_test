@@ -4,16 +4,16 @@
 //
 //=====================================================================================//
 
-#include "VControllerOptions.h"
-#include "VFooterPanel.h"
-#include "VSliderControl.h"
-#include "VDropDownMenu.h"
-#include "VFlyoutMenu.h"
-#include "VHybridButton.h"
-#include "VGenericConfirmation.h"
-#include "EngineInterface.h"
+#include "vcontrolleroptions.h"
+#include "vfooterpanel.h"
+#include "vslidercontrol.h"
+#include "vdropdownmenu.h"
+#include "vflyoutmenu.h"
+#include "vhybridbutton.h"
+#include "vgenericconfirmation.h"
+#include "engineinterface.h"
 #include "gameui_util.h"
-#include "vgui/ILocalize.h"
+#include "vgui/ilocalize.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

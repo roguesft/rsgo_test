@@ -4,7 +4,7 @@
 #ifndef __LZ_FIND_H
 #define __LZ_FIND_H
 
-#include "7zTypes.h"
+#include "7ztypes.h"
 
 EXTERN_C_BEGIN
 

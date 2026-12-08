@@ -15,7 +15,7 @@
 
 #include "shaderlib/cshader.h"
 #include "shaderlib/baseshader.h"
-#include "ConVar.h"
+#include "convar.h"
 #include <renderparm.h>
 
 #ifdef _X360

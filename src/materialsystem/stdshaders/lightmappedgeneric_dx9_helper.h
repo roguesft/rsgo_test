@@ -9,7 +9,7 @@
 #define LIGHTMAPPEDGENERIC_DX9_HELPER_H
 
 #include <string.h>
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "shaderlib/commandbuilder.h"
 
 

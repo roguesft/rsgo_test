@@ -27,7 +27,7 @@
 #include "responserules/response_host_interface.h"
 #include "../../responserules/runtime/response_types_internal.h"
 
-#include "scenefilecache/ISceneFileCache.h"
+#include "scenefilecache/iscenefilecache.h"
 
 #ifdef GAME_DLL
 #include "sceneentity.h"

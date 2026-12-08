@@ -22,22 +22,22 @@
 #include "multiplayeradvanceddialog.h"
 #include <stdio.h>
 
-#include <vgui_controls/Button.h>
-#include <vgui_controls/CheckButton.h>
+#include <vgui_controls/button.h>
+#include <vgui_controls/checkbutton.h>
 #include "tier1/keyvalues.h"
-#include <vgui_controls/Label.h>
-#include <vgui/ISystem.h>
-#include <vgui/ISurface.h>
-#include <vgui/Cursor.h>
-#include <vgui_controls/RadioButton.h>
-#include <vgui_controls/ComboBox.h>
-#include <vgui_controls/ImagePanel.h>
-#include <vgui_controls/FileOpenDialog.h>
-#include <vgui_controls/MessageBox.h>
-#include <vgui/IVGui.h>
-#include <vgui/ILocalize.h>
-#include <vgui/IPanel.h>
-#include <vgui_controls/MessageBox.h>
+#include <vgui_controls/label.h>
+#include <vgui/isystem.h>
+#include <vgui/isurface.h>
+#include <vgui/cursor.h>
+#include <vgui_controls/radiobutton.h>
+#include <vgui_controls/combobox.h>
+#include <vgui_controls/imagepanel.h>
+#include <vgui_controls/fileopendialog.h>
+#include <vgui_controls/messagebox.h>
+#include <vgui/ivgui.h>
+#include <vgui/ilocalize.h>
+#include <vgui/ipanel.h>
+#include <vgui_controls/messagebox.h>
 
 #include "cvartextentry.h"
 #include "cvartogglecheckbutton.h"

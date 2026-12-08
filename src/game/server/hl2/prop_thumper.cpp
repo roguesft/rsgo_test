@@ -9,7 +9,7 @@
 #include "npcevent.h"
 #include "rotorwash.h"
 #include "soundenvelope.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "npc_antlion.h"
 #include "te_effect_dispatch.h"
 

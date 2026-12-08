@@ -9,8 +9,8 @@
 #pragma once
 
 #include "interface.h"
-#include "AddOnTypes.h"
-#include <vgui_controls/Panel.h>
+#include "addontypes.h"
+#include <vgui_controls/panel.h>
 
 class CUtlMsgBuffer;
 

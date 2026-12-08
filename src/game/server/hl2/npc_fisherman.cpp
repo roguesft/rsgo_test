@@ -28,7 +28,7 @@
 #include "entitylist.h"
 #include "activitylist.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "sceneentity.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

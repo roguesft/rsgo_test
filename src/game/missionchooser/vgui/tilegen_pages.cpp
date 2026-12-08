@@ -2,18 +2,18 @@
 #include "kv_editor.h"
 #include "layout_system/tilegen_mission_preprocessor.h"
 #include "layout_system_editor/layout_system_kv_editor.h"
-#include "MapLayoutPanel.h"
-#include "ScrollingWindow.h"
-#include <vgui_controls/PanelListPanel.h>
-#include <vgui_controls/Button.h>
-#include <vgui_controls/TreeView.h>
+#include "maplayoutpanel.h"
+#include "scrollingwindow.h"
+#include <vgui_controls/panellistpanel.h>
+#include <vgui_controls/button.h>
+#include <vgui_controls/treeview.h>
 #include "asw_mission_chooser.h"
 #include "asw_key_values_database.h"
 #include "filesystem.h"
 #include "asw_system.h"
-#include "TileGenDialog.h"
-#include <vgui_controls/FileOpenDialog.h>
-#include <vgui_controls/MessageBox.h>
+#include "tilegendialog.h"
+#include <vgui_controls/fileopendialog.h>
+#include <vgui_controls/messagebox.h>
 #include "p4lib/ip4.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

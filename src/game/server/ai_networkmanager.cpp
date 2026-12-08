@@ -8,7 +8,7 @@
 #include "cbase.h"
 #include "fmtstr.h"
 #include "filesystem.h"
-#include "filesystem/IQueuedLoader.h"
+#include "filesystem/iqueuedloader.h"
 #include "utlbuffer.h"
 #include "utlrbtree.h"
 #include "editor_sendcommand.h"

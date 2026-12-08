@@ -10,15 +10,15 @@
 #pragma once
 #endif
 
-#include "vgui_controls/Frame.h"
-#include "vgui/MouseCode.h"
-#include "KeyValues.h"
-#include "UtlVector.h"
+#include "vgui_controls/frame.h"
+#include "vgui/mousecode.h"
+#include "keyvalues.h"
+#include "utlvector.h"
 #include "basemodui.h"
-#include "VFlyoutMenu.h"
+#include "vflyoutmenu.h"
 #include "gameui_util.h"
 #include "vfooterpanel.h"
-#include "vSaveGameDialog.h"
+#include "vsavegamedialog.h"
 
 #define SAVEGAME_MAPNAME_LEN 32
 #define SAVEGAME_COMMENT_LEN 80

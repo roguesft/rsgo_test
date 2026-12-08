@@ -15,7 +15,7 @@
 #include "nav_node.h"
 #include "nav_pathfind.h"
 #include "viewport_panel_names.h"
-//#include "terror/TerrorShared.h"
+//#include "terror/terrorshared.h"
 #include "fmtstr.h"
 
 

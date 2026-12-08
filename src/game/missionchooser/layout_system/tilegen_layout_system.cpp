@@ -4,8 +4,8 @@
 //
 //===============================================================================
 
-#include "MapLayout.h"
-#include "Room.h"
+#include "maplayout.h"
+#include "room.h"
 #include "tilegen_class_factories.h"
 #include "tilegen_mission_preprocessor.h"
 #include "tilegen_listeners.h"

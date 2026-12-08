@@ -26,13 +26,13 @@
 #include "ai_basenpc.h"
 #include "ai_senses.h"
 #include "ai_memory.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "ammodef.h"
-#include "Sprite.h"
+#include "sprite.h"
 #include "hl2/hl2_player.h"
 #include "soundenvelope.h"
 #include "explode.h"
-#include "IEffects.h"
+#include "ieffects.h"
 #include "animation.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

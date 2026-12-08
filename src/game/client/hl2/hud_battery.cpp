@@ -17,8 +17,8 @@
 #include "hud_numericdisplay.h"
 #include "iclientmode.h"
 
-#include "vgui_controls/AnimationController.h"
-#include "vgui/ILocalize.h"
+#include "vgui_controls/animationcontroller.h"
+#include "vgui/ilocalize.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

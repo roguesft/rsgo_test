@@ -1,14 +1,14 @@
-#include "Room.h"
-#include "ChunkFile.h"
-#include "MapLayout.h"
-#include "RoomTemplate.h"
-#include "LevelTheme.h"
-#include "KeyValues.h"
+#include "room.h"
+#include "chunkfile.h"
+#include "maplayout.h"
+#include "roomtemplate.h"
+#include "leveltheme.h"
+#include "keyvalues.h"
 
-#include <vgui/IVGui.h>
-#include "vgui_controls/Controls.h"
-#include <vgui_controls/Panel.h>
-#include "TileGenDialog.h"
+#include <vgui/ivgui.h>
+#include "vgui_controls/controls.h"
+#include <vgui_controls/panel.h>
+#include "tilegendialog.h"
 #include "layout_system\tilegen_ranges.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

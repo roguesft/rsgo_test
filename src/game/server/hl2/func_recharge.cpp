@@ -16,7 +16,7 @@
 #include "cbase.h"
 #include "gamerules.h"
 #include "player.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "in_buttons.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

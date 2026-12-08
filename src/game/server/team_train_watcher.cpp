@@ -12,7 +12,7 @@
 #include "teamplayroundbased_gamerules.h"
 #include "team_control_point.h"
 #include "team_control_point_master.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "soundenvelope.h"
 #include "mp_shareddefs.h"
 

@@ -8,7 +8,7 @@
 #include "c_ai_basenpc.h"
 #include "iviewrender_beams.h"
 #include "beam_shared.h"
-#include "materialsystem/IMaterial.h"
+#include "materialsystem/imaterial.h"
 #include "model_types.h"
 
 #include "beamdraw.h"

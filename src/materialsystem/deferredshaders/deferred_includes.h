@@ -4,12 +4,12 @@
 #include "deferred_global_common.h"
 
 #include "commandbuilder.h"
-#include "IDeferredExt.h"
+#include "ideferredext.h"
 
 #include "basevsshader.h"
 #include "cpp_shader_constant_register_map.h"
-#include "mathlib/VMatrix.h"
-#include "ConVar.h"
+#include "mathlib/vmatrix.h"
+#include "convar.h"
 
 #include "lighting_helper.h"
 

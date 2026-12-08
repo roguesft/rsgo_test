@@ -4,7 +4,7 @@
 #ifndef __LZMA_ENC_H
 #define __LZMA_ENC_H
 
-#include "7zTypes.h"
+#include "7ztypes.h"
 
 EXTERN_C_BEGIN
 

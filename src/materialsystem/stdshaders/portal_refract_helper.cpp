@@ -1,6 +1,6 @@
 //========= Copyright © 1996-2006, Valve Corporation, All rights reserved. ============//
-#include "BaseVSShader.h"
-#include "mathlib/VMatrix.h"
+#include "basevsshader.h"
+#include "mathlib/vmatrix.h"
 #include "portal_refract_helper.h"
 #include "convar.h"
 

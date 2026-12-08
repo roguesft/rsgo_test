@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //=====================================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "convar.h"
 #include "multiblend_dx9_helper.h"
 

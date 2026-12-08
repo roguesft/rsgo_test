@@ -12,7 +12,7 @@
 #endif
 
 
-#include "vgui_controls/Panel.h"
+#include "vgui_controls/panel.h"
 #include "datacache/imdlcache.h"
 #include "materialsystem/materialsystemutil.h"
 #include "matsys_controls/potterywheelpanel.h"

@@ -10,7 +10,7 @@
 #include "gamerules.h"
 #include "grenade_frag.h"
 #include "npcevent.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "items.h"
 #include "in_buttons.h"
 #include "soundent.h"

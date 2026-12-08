@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "treeleaf_ps20.inc"
 #include "treeleaf_ps20b.inc"

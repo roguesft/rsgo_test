@@ -16,7 +16,7 @@
 
 
 
-#include "tier1/lzmaDecoder.h"
+#include "tier1/lzmadecoder.h"
 
 
 

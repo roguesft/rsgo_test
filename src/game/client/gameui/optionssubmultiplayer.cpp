@@ -11,41 +11,41 @@
 #include <windows.h> // SRC only!!
 #endif
 
-#include "OptionsSubMultiplayer.h"
-#include "MultiplayerAdvancedDialog.h"
+#include "optionssubmultiplayer.h"
+#include "multiplayeradvanceddialog.h"
 #include <stdio.h>
 
-#include <vgui_controls/Button.h>
-#include <vgui_controls/CheckButton.h>
-#include "tier1/KeyValues.h"
-#include <vgui_controls/Label.h>
-#include <vgui/ISystem.h>
-#include <vgui/ISurface.h>
-#include <vgui/Cursor.h>
-#include <vgui_controls/RadioButton.h>
-#include <vgui_controls/ComboBox.h>
-#include <vgui_controls/ImagePanel.h>
-#include <vgui_controls/FileOpenDialog.h>
-#include <vgui_controls/MessageBox.h>
-#include <vgui/IVgui.h>
-#include <vgui/ILocalize.h>
-#include <vgui/IPanel.h>
-#include <vgui_controls/MessageBox.h>
+#include <vgui_controls/button.h>
+#include <vgui_controls/checkbutton.h>
+#include "tier1/keyvalues.h"
+#include <vgui_controls/label.h>
+#include <vgui/isystem.h>
+#include <vgui/isurface.h>
+#include <vgui/cursor.h>
+#include <vgui_controls/radiobutton.h>
+#include <vgui_controls/combobox.h>
+#include <vgui_controls/imagepanel.h>
+#include <vgui_controls/fileopendialog.h>
+#include <vgui_controls/messagebox.h>
+#include <vgui/ivgui.h>
+#include <vgui/ilocalize.h>
+#include <vgui/ipanel.h>
+#include <vgui_controls/messagebox.h>
 
-#include "CvarTextEntry.h"
-#include "CvarToggleCheckButton.h"
-#include "CvarSlider.h"
-#include "LabeledCommandComboBox.h"
-#include "FileSystem.h"
-#include "EngineInterface.h"
-#include "BitmapImagePanel.h"
-#include "UtlBuffer.h"
-#include "ModInfo.h"
+#include "cvartextentry.h"
+#include "cvartogglecheckbutton.h"
+#include "cvarslider.h"
+#include "labeledcommandcombobox.h"
+#include "filesystem.h"
+#include "engineinterface.h"
+#include "bitmapimagepanel.h"
+#include "utlbuffer.h"
+#include "modinfo.h"
 #include "tier1/convar.h"
 
 
-#include "materialsystem/IMaterial.h"
-#include "materialsystem/IMesh.h"
+#include "materialsystem/imaterial.h"
+#include "materialsystem/imesh.h"
 #include "materialsystem/imaterialvar.h"
 
 // use the JPEGLIB_USE_STDIO define so that we can read in jpeg's from outside the game directory tree.  For Spray Import.

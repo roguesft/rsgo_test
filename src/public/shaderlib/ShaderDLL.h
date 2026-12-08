@@ -13,7 +13,7 @@
 #pragma once
 #endif
 
-#include <materialsystem/IShader.h>
+#include <materialsystem/ishader.h>
 
 //-----------------------------------------------------------------------------
 // forward declarations

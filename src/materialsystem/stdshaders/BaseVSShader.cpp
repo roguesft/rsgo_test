@@ -11,7 +11,7 @@
 #include "basevsshader.h"
 #include "mathlib/vmatrix.h"
 #include "mathlib/bumpvects.h"
-#include "ConVar.h"
+#include "convar.h"
 #include "tier0/icommandline.h"
 
 #ifdef HDR

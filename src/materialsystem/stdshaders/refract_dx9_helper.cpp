@@ -5,7 +5,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "refract_dx9_helper.h"
 #include "convar.h"
 #include "refract_vs20.inc"

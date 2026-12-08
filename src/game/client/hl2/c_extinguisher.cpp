@@ -11,7 +11,7 @@
 #include "decals.h"
 #include "beamdraw.h"
 #include "hud.h"
-#include "ClientEffectPrecacheSystem.h"
+#include "clienteffectprecachesystem.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

@@ -2,7 +2,7 @@
 #include "cbase.h"
 #include "deferred/vgui/vgui_deferred.h"
 
-#include "vgui/ISurface.h"
+#include "vgui/isurface.h"
 #include "particles/particles.h"
 
 

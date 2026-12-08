@@ -4,11 +4,11 @@
 //
 //===========================================================================//
 
-#include "shaderlib/BaseShader.h"
-#include "shaderlib/ShaderDLL.h"
+#include "shaderlib/baseshader.h"
+#include "shaderlib/shaderdll.h"
 #include "tier0/dbg.h"
-#include "shaderDLL_Global.h"
-#include "../IShaderSystem.h"
+#include "shaderdll_global.h"
+#include "../ishadersystem.h"
 #include "materialsystem/imaterial.h"
 #include "materialsystem/itexture.h"
 #include "materialsystem/ishaderapi.h"

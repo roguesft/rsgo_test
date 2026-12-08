@@ -10,7 +10,7 @@
 #pragma once
 #endif
 
-#include "sharedInterface.h"
+#include "sharedinterface.h"
 #include "vphysics_interface.h"
 #include "predictable_entity.h"
 #include "soundflags.h"

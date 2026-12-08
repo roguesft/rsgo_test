@@ -1,17 +1,17 @@
 /* LzmaUtil.c -- Test application for LZMA compression
 2014-12-31 : Igor Pavlov : Public domain */
 
-#include "../../Precomp.h"
+#include "../../precomp.h"
 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
-#include "../../Alloc.h"
-#include "../../7zFile.h"
-#include "../../7zVersion.h"
-#include "../../LzmaDec.h"
-#include "../../LzmaEnc.h"
+#include "../../alloc.h"
+#include "../../7zfile.h"
+#include "../../7zversion.h"
+#include "../../lzmadec.h"
+#include "../../lzmaenc.h"
 
 const char *kCantReadMessage = "Can not read input file";
 const char *kCantWriteMessage = "Can not write output file";

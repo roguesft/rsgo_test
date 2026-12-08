@@ -27,7 +27,7 @@
 #include "lumpfiles.h"
 #include "vtf/vtf.h"
 #include <lzma.h>
-#include "tier1/lzmaDecoder.h"
+#include "tier1/lzmadecoder.h"
 #include "collisionutils.h"
 
 //=============================================================================

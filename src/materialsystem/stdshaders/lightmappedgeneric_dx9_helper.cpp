@@ -7,7 +7,7 @@
 //=============================================================================
 
 #include "lightmappedgeneric_dx9_helper.h"
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "shaderlib/commandbuilder.h"
 #include "convar.h"
 #include "lightmappedgeneric_ps20.inc"

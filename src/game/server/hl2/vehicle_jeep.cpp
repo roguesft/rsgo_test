@@ -6,10 +6,10 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "in_buttons.h"
 #include "ammodef.h"
-#include "IEffects.h"
+#include "ieffects.h"
 #include "beam_shared.h"
 #include "weapon_gauss.h"
 #include "soundenvelope.h"

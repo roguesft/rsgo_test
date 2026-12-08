@@ -6,7 +6,7 @@
 //===========================================================================//
 
 #include "cbase.h"
-#include "ServerNetworkProperty.h"
+#include "servernetworkproperty.h"
 #include "tier0/dbg.h"
 #include "gameinterface.h"
 

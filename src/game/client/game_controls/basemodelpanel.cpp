@@ -5,16 +5,16 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include <KeyValues.h>
-#include <vgui/ISurface.h>
-#include <vgui/ISystem.h>
-#include <vgui/IScheme.h>
-#include <vgui_controls/AnimationController.h>
-#include <vgui_controls/EditablePanel.h>
-#include <vgui_controls/ImagePanel.h>
-#include <vgui/ISurface.h>
-#include <vgui/IImage.h>
-#include <vgui_controls/Label.h>
+#include <keyvalues.h>
+#include <vgui/isurface.h>
+#include <vgui/isystem.h>
+#include <vgui/ischeme.h>
+#include <vgui_controls/animationcontroller.h>
+#include <vgui_controls/editablepanel.h>
+#include <vgui_controls/imagepanel.h>
+#include <vgui/isurface.h>
+#include <vgui/iimage.h>
+#include <vgui_controls/label.h>
 
 #include "materialsystem/imaterialsystem.h"
 #include "engine/ivmodelinfo.h"

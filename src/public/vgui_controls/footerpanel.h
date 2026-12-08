@@ -6,7 +6,7 @@
 #endif
 
 
-#include "vgui_controls/EditablePanel.h"
+#include "vgui_controls/editablepanel.h"
 
 namespace vgui
 {

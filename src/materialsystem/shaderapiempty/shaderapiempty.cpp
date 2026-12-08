@@ -14,7 +14,7 @@
 #include "ishaderutil.h"
 #include "ishadershadow.h"
 #include "ishaderapi.h"
-#include "IHardwareConfigInternal.h"
+#include "ihardwareconfiginternal.h"
 #include "tier0/dbg.h"
 
 //-----------------------------------------------------------------------------

@@ -5,14 +5,14 @@
 //=============================================================================//
 
 #include "cbase.h"
-#include "SpriteTrail.h"
+#include "spritetrail.h"
 
 #ifdef CLIENT_DLL
 
 #include "clientsideeffects.h"
-#include "materialsystem/IMaterialSystem.h"
-#include "materialsystem/IMesh.h"
-#include "mathlib/VMatrix.h"
+#include "materialsystem/imaterialsystem.h"
+#include "materialsystem/imesh.h"
+#include "mathlib/vmatrix.h"
 #include "view.h"
 #include "beamdraw.h"
 #include "enginesprite.h"

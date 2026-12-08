@@ -2,7 +2,7 @@
 #include "tier1/strtools.h"
 #include "tier1/utlvector.h"
 #include "asw_mission_chooser_source_local.h"
-#include "KeyValues.h"
+#include "keyvalues.h"
 #include "filesystem.h"
 #include "convar.h"
 #include "asw_system.h"

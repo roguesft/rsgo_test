@@ -14,10 +14,10 @@
 
 #include "iclientmode.h"
 
-#include <KeyValues.h>
-#include <vgui/ISurface.h>
-#include <vgui/ISystem.h>
-#include <vgui_controls/AnimationController.h>
+#include <keyvalues.h>
+#include <vgui/isurface.h>
+#include <vgui/isystem.h>
+#include <vgui_controls/animationcontroller.h>
 
 using namespace vgui;
 
@@ -27,7 +27,7 @@ using namespace vgui;
 #include "c_vectronic_player.h"
 #include "c_weapon_vecgun.h"
 
-#include "ConVar.h"
+#include "convar.h"
 
 // Our sharedefs.
 #include "vectronic_shareddefs.h"

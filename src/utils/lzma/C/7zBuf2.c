@@ -1,11 +1,11 @@
 /* 7zBuf2.c -- Byte Buffer
 2013-11-12 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <string.h>
 
-#include "7zBuf.h"
+#include "7zbuf.h"
 
 void DynBuf_Construct(CDynBuf *p)
 {

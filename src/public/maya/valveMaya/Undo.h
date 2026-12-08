@@ -61,17 +61,17 @@
 
 
 // Maya includes
-#include <maya/MArgDatabase.h>
-#include <maya/MArgList.h>
-#include <maya/MDagModifier.h>
-#include <maya/MDagPath.h>
-#include <maya/MObject.h>
-#include <maya/MPlug.h>
-#include <maya/MSelectionList.h>
-#include <maya/MStatus.h>
-#include <maya/MString.h>
-#include <maya/MSyntax.h>
-#include <maya/MTransformationMatrix.h>
+#include <maya/margdatabase.h>
+#include <maya/marglist.h>
+#include <maya/mdagmodifier.h>
+#include <maya/mdagpath.h>
+#include <maya/mobject.h>
+#include <maya/mplug.h>
+#include <maya/mselectionlist.h>
+#include <maya/mstatus.h>
+#include <maya/mstring.h>
+#include <maya/msyntax.h>
+#include <maya/mtransformationmatrix.h>
 
 
 // Valve includes

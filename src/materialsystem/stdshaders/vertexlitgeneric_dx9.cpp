@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //=====================================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "vertexlitgeneric_dx9_helper.h"
 #include "emissive_scroll_blended_pass_helper.h"
 #include "cloak_blended_pass_helper.h"

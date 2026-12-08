@@ -12,9 +12,9 @@
 #pragma once
 #endif
 
-#include <vgui/VGUI.h>
-#include <vgui/ILocalize.h>
-#include <vgui_controls/Image.h>
+#include <vgui/vgui.h>
+#include <vgui/ilocalize.h>
+#include <vgui_controls/image.h>
 
 #include <utlvector.h>
 

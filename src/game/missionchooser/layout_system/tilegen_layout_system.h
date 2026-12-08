@@ -15,7 +15,7 @@
 #include "vstdlib/random.h"
 #include "tilegen_class_interfaces.h"
 #include "tilegen_expressions.h"
-#include "RoomTemplate.h"
+#include "roomtemplate.h"
 
 class CMapLayout;
 class CTilegenState;

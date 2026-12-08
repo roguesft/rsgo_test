@@ -18,21 +18,21 @@
 #include "voice_status.h"
 #include "glow_overlay.h"
 #include "materialsystem/imesh.h"
-#include "materialsystem/ITexture.h"
-#include "materialsystem/IMaterial.h"
-#include "materialsystem/IMaterialVar.h"
+#include "materialsystem/itexture.h"
+#include "materialsystem/imaterial.h"
+#include "materialsystem/imaterialvar.h"
 #include "materialsystem/imaterialsystem.h"
-#include "DetailObjectSystem.h"
+#include "detailobjectsystem.h"
 #include "tier0/vprof.h"
 #include "tier1/mempool.h"
 #include "vstdlib/jobthread.h"
 #include "datacache/imdlcache.h"
-#include "engine/IEngineTrace.h"
+#include "engine/ienginetrace.h"
 #include "engine/ivmodelinfo.h"
 #include "tier0/icommandline.h"
 #include "view_scene.h"
 #include "particles_ez.h"
-#include "engine/IStaticPropMgr.h"
+#include "engine/istaticpropmgr.h"
 #include "engine/ivdebugoverlay.h"
 #include "c_pixel_visibility.h"
 #include "precache_register.h"
@@ -42,13 +42,13 @@
 #include "materialsystem/imaterialsystemhardwareconfig.h"
 #include "vgui_int.h"
 #include "ienginevgui.h"
-#include "ScreenSpaceEffects.h"
+#include "screenspaceeffects.h"
 #include "toolframework_client.h"
 #include "c_func_reflective_glass.h"
 #include "keyvalues.h"
 #include "renderparm.h"
 #include "modelrendersystem.h"
-#include "vgui/ISurface.h"
+#include "vgui/isurface.h"
 #ifdef DEFERRED
 #include "deferred/cdeferred_manager_client.h"
 #endif
@@ -56,13 +56,13 @@
 #define PARTICLE_USAGE_DEMO									// uncomment to get particle bar thing
 
 #ifdef SHADEREDITOR
-#include "ShaderEditor/shadereditorsystem.h"
+#include "shadereditor/shadereditorsystem.h"
 #endif
 
 #ifdef PORTAL
-//#include "C_Portal_Player.h"
+//#include "c_portal_player.h"
 #include "portal_render_targets.h"
-#include "PortalRender.h"
+#include "portalrender.h"
 #endif
 
 #if defined( HL2_CLIENT_DLL ) || defined( INFESTED_DLL )

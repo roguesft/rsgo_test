@@ -8,9 +8,9 @@
 #include "cbase.h"
 #include "vcollide_parse.h"
 #include "filesystem.h"
-#include "engine/IStaticPropMgr.h"
+#include "engine/istaticpropmgr.h"
 #include "solidsetdefaults.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "vphysics_sound.h"
 #include "movevars_shared.h"
 #include "engine/ivmodelinfo.h"
@@ -24,7 +24,7 @@
 #include "positionwatcher.h"
 #include "vphysics/constraints.h"
 #include "tier0/miniprofiler.h"
-#include "engine/IVDebugOverlay.h"
+#include "engine/ivdebugoverlay.h"
 #ifdef IVP_MINIPROFILER
 #include "../ivp/ivp_utility/ivu_miniprofiler.h"
 #else

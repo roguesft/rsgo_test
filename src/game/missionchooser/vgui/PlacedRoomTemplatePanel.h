@@ -4,7 +4,7 @@
 #pragma once
 #endif
 
-#include "RoomTemplatePanel.h"
+#include "roomtemplatepanel.h"
 
 class CRoom;
 

@@ -1,9 +1,9 @@
 /* Bcj2.c -- Converter for x86 code (BCJ2)
 2008-10-04 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "Bcj2.h"
+#include "bcj2.h"
 
 #ifdef _LZMA_PROB32
 #define CProb UInt32

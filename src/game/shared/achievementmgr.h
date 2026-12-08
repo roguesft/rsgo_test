@@ -11,7 +11,7 @@
 #endif
 #include "matchmaking/imatchframework.h"
 #include "baseachievement.h"
-#include "GameEventListener.h"
+#include "gameeventlistener.h"
 #include "iachievementmgr.h"
 #include "utlmap.h"
 #include "steam/steam_api.h"

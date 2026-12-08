@@ -4,7 +4,7 @@
 //
 //==================================================================================================
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "object_motion_blur_vs20.inc"
 #include "object_motion_blur_ps20.inc"
 #include "object_motion_blur_ps20b.inc"

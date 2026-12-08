@@ -3,7 +3,7 @@
 #else
 #define LittleLong( val ) ( val )
 #endif
-#include "tier1/lzmaDecoder.h"
+#include "tier1/lzmadecoder.h"
 
 //-----------------------------------------------------------------------------
 // Returns true if buffer is compressed.

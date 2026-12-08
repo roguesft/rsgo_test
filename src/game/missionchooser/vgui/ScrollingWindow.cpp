@@ -1,11 +1,11 @@
-#include <vgui/IVGui.h>
-#include <vgui/IInput.h>
-#include "vgui_controls/Controls.h"
-#include <vgui/IScheme.h>
-#include <vgui_controls/Scrollbar.h>
-#include <vgui_controls/ScrollbarSlider.h>
+#include <vgui/ivgui.h>
+#include <vgui/iinput.h>
+#include "vgui_controls/controls.h"
+#include <vgui/ischeme.h>
+#include <vgui_controls/scrollbar.h>
+#include <vgui_controls/scrollbarslider.h>
 
-#include "ScrollingWindow.h"
+#include "scrollingwindow.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

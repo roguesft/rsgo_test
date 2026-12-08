@@ -12,7 +12,7 @@
 #include "player.h"
 #include "rope.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "explode.h"
 #include "util.h"
 #include "in_buttons.h"

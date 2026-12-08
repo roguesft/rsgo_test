@@ -1,12 +1,12 @@
 /* Xz.c - Xz
 2009-04-15 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
-#include "7zCrc.h"
-#include "CpuArch.h"
-#include "Xz.h"
-#include "XzCrc64.h"
+#include "7zcrc.h"
+#include "cpuarch.h"
+#include "xz.h"
+#include "xzcrc64.h"
 
 Byte XZ_SIG[XZ_SIG_SIZE] = { 0xFD, '7', 'z', 'X', 'Z', 0 };
 Byte XZ_FOOTER_SIG[XZ_FOOTER_SIG_SIZE] = { 'Y', 'Z' };

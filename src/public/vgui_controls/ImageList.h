@@ -13,8 +13,8 @@
 #endif
 
 #include <utlvector.h>
-#include <vgui/VGUI.h>
-#include <vgui/IImage.h>
+#include <vgui/vgui.h>
+#include <vgui/iimage.h>
 
 namespace vgui
 {

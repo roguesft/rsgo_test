@@ -12,16 +12,16 @@
 #pragma once
 #endif
 
-#include "vgui/VGUI.h"
-#include "vgui/IHTML.h" // CreateHTML, PaintHTML 
+#include "vgui/vgui.h"
+#include "vgui/ihtml.h" // CreateHTML, PaintHTML 
 #include "tier1/interface.h"
 #include "bitmap/imageformat.h"
 
-#include "appframework/IAppSystem.h"
+#include "appframework/iappsystem.h"
 #include "mathlib/vector2d.h"  // must be before the namespace line
 #include "vgui/ischemesurface.h"
 
-#include "IVguiMatInfo.h"
+#include "ivguimatinfo.h"
 
 
 #ifdef PlaySound

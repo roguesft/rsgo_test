@@ -4,7 +4,7 @@
 //
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "flesh_helper.h"
 #include "cpp_shader_constant_register_map.h"
 

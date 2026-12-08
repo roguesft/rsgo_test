@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "eyes_dx8_dx9_helper.h"
 #include "cloak_blended_pass_helper.h"
 

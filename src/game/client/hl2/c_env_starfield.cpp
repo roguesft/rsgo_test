@@ -5,8 +5,8 @@
 // $NoKeywords: $
 //=============================================================================//
 #include "cbase.h"
-#include "engine/IEngineTrace.h"
-#include "FX_Sparks.h"
+#include "engine/ienginetrace.h"
+#include "fx_sparks.h"
 #include "particles_ez.h"
 #include "view.h"
 

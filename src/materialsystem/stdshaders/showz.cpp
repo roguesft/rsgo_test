@@ -8,7 +8,7 @@
 //===========================================================================//
 
 #include "convar.h"
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "showz_vs11.inc"
 #include "showz_ps20.inc"

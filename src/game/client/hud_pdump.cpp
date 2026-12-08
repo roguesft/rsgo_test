@@ -8,8 +8,8 @@
 #include "hud_pdump.h"
 #include "iclientmode.h"
 #include "predictioncopy.h"
-#include "vgui/ISurface.h"
-#include "vgui/ILocalize.h"
+#include "vgui/isurface.h"
+#include "vgui/ilocalize.h"
 #include "vgui_int.h"
 #include "in_buttons.h"
 

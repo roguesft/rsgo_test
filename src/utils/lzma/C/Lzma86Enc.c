@@ -3,11 +3,11 @@
 
 #include <string.h>
 
-#include "Lzma86.h"
+#include "lzma86.h"
 
-#include "Alloc.h"
-#include "Bra.h"
-#include "LzmaEnc.h"
+#include "alloc.h"
+#include "bra.h"
+#include "lzmaenc.h"
 
 #define SZE_OUT_OVERFLOW SZE_DATA_ERROR
 

@@ -1,8 +1,8 @@
-#include "LevelTheme.h"
-#include "KeyValues.h"
-#include "RoomTemplate.h"
+#include "leveltheme.h"
+#include "keyvalues.h"
+#include "roomtemplate.h"
 #include "filesystem.h"
-#include "TagList.h"
+#include "taglist.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

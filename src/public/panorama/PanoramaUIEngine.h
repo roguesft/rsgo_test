@@ -28,10 +28,10 @@
 #pragma once
 
 #include "./types.h"
-#include "../appframework/IAppSystem.h"
-#include "IUIPanel.h"
-#include "IUIEvent.h"
-#include "CPanel2D.h"
+#include "../appframework/iappsystem.h"
+#include "iuipanel.h"
+#include "iuievent.h"
+#include "cpanel2d.h"
 
 
 // Xref "english" to first function, then vtable. (StartupSubsystems)

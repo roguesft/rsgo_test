@@ -8,8 +8,8 @@
 #include "basevsshader.h"
 
 #include "screenspaceeffect_vs20.inc"
-#include "Engine_Post_ps20.inc"
-#include "Engine_Post_ps20b.inc"
+#include "engine_post_ps20.inc"
+#include "engine_post_ps20b.inc"
 
 #include "..\materialsystem_global.h"
 

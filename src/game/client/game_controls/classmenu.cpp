@@ -13,19 +13,19 @@
 
 #include "classmenu.h"
 
-#include <vgui/IScheme.h>
-#include <vgui/ILocalize.h>
-#include <vgui/ISurface.h>
-#include <KeyValues.h>
-#include <vgui_controls/ImageList.h>
-#include <FileSystem.h>
+#include <vgui/ischeme.h>
+#include <vgui/ilocalize.h>
+#include <vgui/isurface.h>
+#include <keyvalues.h>
+#include <vgui_controls/imagelist.h>
+#include <filesystem.h>
 
-#include <vgui_controls/TextEntry.h>
-#include <vgui_controls/Button.h>
-#include <vgui_controls/Panel.h>
+#include <vgui_controls/textentry.h>
+#include <vgui_controls/button.h>
+#include <vgui_controls/panel.h>
 
 #include "cdll_util.h"
-#include "IGameUIFuncs.h" // for key bindings
+#include "igameuifuncs.h" // for key bindings
 #ifndef _XBOX
 extern IGameUIFuncs *gameuifuncs; // for key binding details
 #endif

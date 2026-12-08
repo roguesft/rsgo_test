@@ -6,7 +6,7 @@
 
 #include "cbase.h"
 #include "soundenvelope.h"
-#include "Sprite.h"
+#include "sprite.h"
 #include "entitylist.h"
 #include "ai_basenpc.h"
 #include "soundent.h"

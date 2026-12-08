@@ -1,5 +1,5 @@
 #include "cbase.h"
-#include "../EventLog.h"
+#include "../eventlog.h"
 
 CEventLog g_EventLog;
 

@@ -4,14 +4,14 @@
 //
 //=====================================================================================//
 
-#include "VAttractScreen.h"
-#include "EngineInterface.h"
+#include "vattractscreen.h"
+#include "engineinterface.h"
 #include "inputsystem/iinputsystem.h"
-#include "vgui_controls/Label.h"
+#include "vgui_controls/label.h"
 #include "vgui_controls/imagepanel.h"
-#include "VGenericConfirmation.h"
-#include "VFooterPanel.h"
-#include "vgui/ISurface.h"
+#include "vgenericconfirmation.h"
+#include "vfooterpanel.h"
+#include "vgui/isurface.h"
 #include "gameui_util.h"
 #include "tier0/icommandline.h"
 #ifdef _X360

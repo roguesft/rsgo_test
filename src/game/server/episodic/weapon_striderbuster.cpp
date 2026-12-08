@@ -17,7 +17,7 @@
 #include "sprite.h"
 #include "citadel_effects_shared.h"
 #include "soundent.h"
-#include "SpriteTrail.h"
+#include "spritetrail.h"
 #include "te_effect_dispatch.h"
 #include "beam_shared.h"
 #include "npc_strider.h"

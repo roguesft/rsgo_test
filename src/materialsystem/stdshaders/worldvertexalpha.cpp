@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 
 #include "worldvertexalpha_ps20.inc"
 #include "worldvertexalpha_ps20b.inc"

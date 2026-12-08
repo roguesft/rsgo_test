@@ -5,7 +5,7 @@
 #error must include deferred_shared_common.h instead
 #endif
 
-#include "deferred/CDefLightGlobal.h"
+#include "deferred/cdeflightglobal.h"
 
 #include "deferred/cdeferred_manager_server.h"
 

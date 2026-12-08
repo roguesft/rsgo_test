@@ -3,10 +3,10 @@
 Igor Pavlov
 Public domain */
 
-#include "LzmaEnc.h"
-#include "LzmaDec.h"
-#include "Alloc.h"
-#include "LzmaLib.h"
+#include "lzmaenc.h"
+#include "lzmadec.h"
+#include "alloc.h"
+#include "lzmalib.h"
 
 static void *SzAlloc(void *p, size_t size) { p = p; return MyAlloc(size); }
 static void SzFree(void *p, void *address) { p = p; MyFree(address); }

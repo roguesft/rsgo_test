@@ -4,36 +4,36 @@
 //
 //=====================================================================================//
 
-#include "VMainMenu.h"
-#include "EngineInterface.h"
-#include "VFooterPanel.h"
-#include "VHybridButton.h"
-#include "VFlyoutMenu.h"
-#include "vGenericConfirmation.h"
+#include "vmainmenu.h"
+#include "engineinterface.h"
+#include "vfooterpanel.h"
+#include "vhybridbutton.h"
+#include "vflyoutmenu.h"
+#include "vgenericconfirmation.h"
 #include "basemodpanel.h"
-#include "UIGameData.h"
+#include "uigamedata.h"
 
-#include "VGuiSystemModuleLoader.h"
-#include "VAttractScreen.h"
+#include "vguisystemmoduleloader.h"
+#include "vattractscreen.h"
 #include "gamemodes.h"
 
-#include "vgui/ILocalize.h"
-#include "vgui_controls/Label.h"
-#include "vgui_controls/Button.h"
-#include "vgui_controls/Tooltip.h"
-#include "vgui_controls/ImagePanel.h"
-#include "vgui_controls/Image.h"
+#include "vgui/ilocalize.h"
+#include "vgui_controls/label.h"
+#include "vgui_controls/button.h"
+#include "vgui_controls/tooltip.h"
+#include "vgui_controls/imagepanel.h"
+#include "vgui_controls/image.h"
 
 #include "steam/isteamremotestorage.h"
 #include "materialsystem/materialsystem_config.h"
 
 #include "ienginevgui.h"
 #include "basepanel.h"
-#include "vgui/ISurface.h"
+#include "vgui/isurface.h"
 #include "tier0/icommandline.h"
 #include "fmtstr.h"
 
-#include "ModInfo.h" //for gameinfo game title [str]
+#include "modinfo.h" //for gameinfo game title [str]
 
 //#include "matchmaking/swarm/imatchext_swarm.h" // todo: no matchmaking in SP? [str]
 

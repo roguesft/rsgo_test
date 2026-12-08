@@ -13,21 +13,21 @@
 #endif
 
 #include "tier1/utlflags.h"
-#include "vgui/VGUI.h"
-#include "vgui/Dar.h"
-#include "vgui_controls/MessageMap.h"
+#include "vgui/vgui.h"
+#include "vgui/dar.h"
+#include "vgui_controls/messagemap.h"
 #if defined( VGUI_USEKEYBINDINGMAPS )
-#include "vgui_controls/KeyBindingMap.h"
+#include "vgui_controls/keybindingmap.h"
 #endif
-#include "vgui/IClientPanel.h"
-#include "vgui/IScheme.h"
-#include "vgui_controls/Controls.h"
-#include "vgui_controls/PHandle.h"
-#include "vgui_controls/PanelAnimationVar.h"
-#include "Color.h"
-#include "vstdlib/IKeyValuesSystem.h"
+#include "vgui/iclientpanel.h"
+#include "vgui/ischeme.h"
+#include "vgui_controls/controls.h"
+#include "vgui_controls/phandle.h"
+#include "vgui_controls/panelanimationvar.h"
+#include "color.h"
+#include "vstdlib/ikeyvaluessystem.h"
 #include "tier1/utlsymbol.h"
-#include "vgui_controls/BuildGroup.h"
+#include "vgui_controls/buildgroup.h"
 #include "dmxloader/dmxelement.h"
 
 // undefine windows function macros that overlap 

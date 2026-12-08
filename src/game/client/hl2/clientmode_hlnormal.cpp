@@ -7,15 +7,15 @@
 #include "clientmode_hlnormal.h"
 #include "vgui_int.h"
 #include "hud.h"
-#include <vgui/IInput.h>
-#include <vgui/IPanel.h>
-#include <vgui/ISurface.h>
-#include <vgui_controls/AnimationController.h>
+#include <vgui/iinput.h>
+#include <vgui/ipanel.h>
+#include <vgui/isurface.h>
+#include <vgui_controls/animationcontroller.h>
 #include "iinput.h"
 #include "vgui_int.h"
 #include "ienginevgui.h"
 #include "cdll_client_int.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 
 #include "ivmodemanager.h"
 #include "panelmetaclassmgr.h"

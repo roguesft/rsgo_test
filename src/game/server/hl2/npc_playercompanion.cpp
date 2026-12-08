@@ -14,7 +14,7 @@
 #include "globalstate.h"
 #include "npcevent.h"
 #include "props.h"
-#include "BasePropDoor.h"
+#include "basepropdoor.h"
 
 #include "ai_hint.h"
 #include "ai_localnavigator.h"
@@ -29,7 +29,7 @@
 #include "filesystem.h"
 #include "collisionutils.h"
 #include "grenade_frag.h"
-#include <KeyValues.h>
+#include <keyvalues.h>
 #include "physics_npc_solver.h"
 
 ConVar ai_debug_readiness("ai_debug_readiness", "0" );

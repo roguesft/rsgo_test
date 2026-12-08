@@ -113,7 +113,7 @@
 #endif
 
 #include <time.h>
-#include "zip/XZip.h"
+#include "zip/xzip.h"
 
 #ifdef POSIX
 #include <sys/mman.h>

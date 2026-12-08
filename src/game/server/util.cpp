@@ -16,7 +16,7 @@
 #include "entitylist.h"
 #include "bspfile.h"
 #include "mathlib/mathlib.h"
-#include "IEffects.h"
+#include "ieffects.h"
 #include "vstdlib/random.h"
 #include "soundflags.h"
 #include "ispatialpartition.h"
@@ -37,8 +37,8 @@
 #include "util.h"
 
 #ifdef PORTAL
-#include "PortalSimulation.h"
-//#include "Portal_PhysicsEnvironmentMgr.h"
+#include "portalsimulation.h"
+//#include "portal_physicsenvironmentmgr.h"
 #endif
 
 // memdbgon must be the last include file in a .cpp file!!!

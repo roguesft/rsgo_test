@@ -11,9 +11,9 @@
 #pragma once
 #endif
 
-#include "vgui_controls/Frame.h"
-#include "vgui_controls/Panel.h"
-#include "vgui/MouseCode.h"
+#include "vgui_controls/frame.h"
+#include "vgui_controls/panel.h"
+#include "vgui/mousecode.h"
 #include "layout_system/tilegen_rule.h"
 #include "node_panel.h"
 

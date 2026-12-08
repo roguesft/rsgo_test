@@ -6,7 +6,7 @@
 
 #include "cbase.h"
 #include "toolframework/itoolentity.h"
-#include "tier1/KeyValues.h"
+#include "tier1/keyvalues.h"
 #include "sprite.h"
 #include "enginesprite.h"
 #include "beamdraw.h"
@@ -17,7 +17,7 @@
 #include "model_types.h"
 
 #ifdef PORTAL
-#include "PortalRender.h"
+#include "portalrender.h"
 #endif
 
 // NOTE: This has to be the last file included!

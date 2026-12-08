@@ -11,7 +11,7 @@
 #include "player.h"
 #include "gamerules.h"
 #include "ammodef.h"
-//#include "matRHib/matRHib.h"
+//#include "matrhib/matrhib.h"
 #include "in_buttons.h"
 #include "soundent.h"
 #include "animation.h"

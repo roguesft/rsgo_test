@@ -9,7 +9,7 @@
 #include "cbase.h"
 #include "vgui_imagehealthpanel.h"
 #include "commanderoverlay.h"
-#include <KeyValues.h>
+#include <keyvalues.h>
 #include "mapdata.h"
 
 // NOTE: This has to be the last file included!

@@ -1,17 +1,17 @@
 /* Lzma2Enc.c -- LZMA2 Encoder
 2012-06-19 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 /* #include <stdio.h> */
 #include <string.h>
 
 /* #define _7ZIP_ST */
 
-#include "Lzma2Enc.h"
+#include "lzma2enc.h"
 
 #ifndef _7ZIP_ST
-#include "MtCoder.h"
+#include "mtcoder.h"
 #else
 #define NUM_MT_CODER_THREADS_MAX 1
 #endif

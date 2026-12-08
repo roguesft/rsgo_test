@@ -8,9 +8,9 @@
 #include "materialsystem/imaterialsystem.h"
 #include "materialsystem/imaterialsystemhardwareconfig.h"
 #include "materialsystem/imesh.h"
-#include "vgui/IVGui.h"
+#include "vgui/ivgui.h"
 #include "tier1/keyvalues.h"
-#include "vgui_controls/Frame.h"
+#include "vgui_controls/frame.h"
 #include "tier1/convar.h"
 #include "tier0/dbg.h"
 #include "istudiorender.h"
@@ -19,7 +19,7 @@
 #include "vcollide_parse.h"
 #include "bone_setup.h"
 #include "renderparm.h"
-#include <vgui_controls/AnimationController.h>
+#include <vgui_controls/animationcontroller.h>
 #include "vphysics_interface.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

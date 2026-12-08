@@ -112,7 +112,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "zip/XUnzip.h"
+#include "zip/xunzip.h"
 
 #if defined(POSIX)
 #define _tcslen strlen

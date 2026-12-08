@@ -5,7 +5,7 @@
 //=============================================================================
 
 #include "cbase.h"
-#include "SceneCache.h"
+#include "scenecache.h"
 #include "choreoscene.h"
 #include "choreoevent.h"
 

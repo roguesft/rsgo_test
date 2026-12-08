@@ -9,8 +9,8 @@
 
 #include "cbase.h"
 #include "client_factorylist.h"
-#include "ShaderEditor/IVShaderEditor.h"
-#include "ShaderEditor/SEdit_ModelRender.h"
+#include "shadereditor/ivshadereditor.h"
+#include "shadereditor/sedit_modelrender.h"
 #include "ivrenderview.h"
 #include "iviewrender.h"
 #include "viewrender.h"

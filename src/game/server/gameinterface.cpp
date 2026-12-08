@@ -33,7 +33,7 @@
 #include "init_factory.h"
 #include "vstdlib/random.h"
 #include "env_wind_shared.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "ispatialpartition.h"
 #include "textstatsmgr.h"
 #include "bitbuf.h"
@@ -42,14 +42,14 @@
 #include "achievement_saverestore.h"
 #include "tier0/vprof.h"
 #include "effect_dispatch_data.h"
-#include "engine/IStaticPropMgr.h"
-#include "TemplateEntities.h"
+#include "engine/istaticpropmgr.h"
+#include "templateentities.h"
 #include "ai_speech.h"
 #include "soundenvelope.h"
 #include "usermessages.h"
 #include "physics.h"
 #include "igameevents.h"
-#include "EventLog.h"
+#include "eventlog.h"
 #include "datacache/idatacache.h"
 #include "engine/ivdebugoverlay.h"
 #include "shareddefs.h"
@@ -61,9 +61,9 @@
 #if defined( REPLAY_ENABLED )
 #include "replaydirector.h"
 #endif
-#include "SoundEmitterSystem/isoundemittersystembase.h"
+#include "soundemittersystem/isoundemittersystembase.h"
 #include "nav_mesh.h"
-#include "AI_ResponseSystem.h"
+#include "ai_responsesystem.h"
 #include "saverestore_stringtable.h"
 #include "util.h"
 #include "tier0/icommandline.h"
@@ -76,17 +76,17 @@
 #ifdef _WIN32
 #include "ienginevgui.h"
 #include "vgui_gamedll_int.h"
-#include "vgui_controls/AnimationController.h"
+#include "vgui_controls/animationcontroller.h"
 #endif
 
 #include "ragdoll_shared.h"
 #include "toolframework/iserverenginetools.h"
 #include "sceneentity.h"
-#include "appframework/IAppSystemGroup.h"
-#include "scenefilecache/ISceneFileCache.h"
+#include "appframework/iappsystemgroup.h"
+#include "scenefilecache/iscenefilecache.h"
 #include "tier2/tier2.h"
 #include "particles/particles.h"
-#include "GameStats.h"
+#include "gamestats.h"
 #include "ixboxsystem.h"
 #include "matchmaking/imatchframework.h"
 #include "querycache.h"
@@ -124,7 +124,7 @@
 #endif
 
 #ifdef _WIN32
-#include "IGameUIFuncs.h"
+#include "igameuifuncs.h"
 #endif
 
 extern IToolFrameworkServer *g_pToolFrameworkServer;

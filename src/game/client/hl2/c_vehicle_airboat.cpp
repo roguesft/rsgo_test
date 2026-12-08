@@ -15,7 +15,7 @@
 #include "flashlighteffect.h"
 #include "movevars_shared.h"
 #include "ammodef.h"
-#include "SpriteTrail.h"
+#include "spritetrail.h"
 #include "beamdraw.h"
 #include "enginesprite.h"
 #include "fx_quad.h"

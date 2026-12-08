@@ -8,8 +8,8 @@
 #include "cbase.h"
 #include "basegrenade_shared.h"
 #include "grenade_frag.h"
-#include "Sprite.h"
-#include "SpriteTrail.h"
+#include "sprite.h"
+#include "spritetrail.h"
 #include "soundent.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

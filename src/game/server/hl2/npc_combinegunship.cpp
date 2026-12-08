@@ -26,9 +26,9 @@
 #include "decals.h"
 #include "explode.h" // temp (sjb)
 #include "smoke_trail.h" // temp (sjb)
-#include "IEffects.h"
+#include "ieffects.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "ar2_explosion.h"
 #include "te_effect_dispatch.h"
 #include "rope.h"

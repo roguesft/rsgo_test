@@ -9,7 +9,7 @@
 
 #if !defined( NO_ENTITY_PREDICTION )
 
-#include "IGameSystem.h"
+#include "igamesystem.h"
 #include <typeinfo>
 #include "cdll_int.h"
 

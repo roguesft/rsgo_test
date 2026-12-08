@@ -11,8 +11,8 @@
 #include "iclientmode.h"
 #include "view.h"
 #include "vgui_controls/controls.h"
-#include "vgui/ISurface.h"
-#include "IVRenderView.h"
+#include "vgui/isurface.h"
+#include "ivrenderview.h"
 
 #ifdef PORTAL
 #include "c_portal_player.h"

@@ -144,9 +144,9 @@ const char *GetLightParamName( LIGHT_PARAM_ID id );
 
 #include "networkstringtabledefs.h"
 
-#include "deferred/CDefLight.h"
-#include "deferred/CDefLightContainer.h"
-#include "deferred/CDefLightGlobal.h"
+#include "deferred/cdeflight.h"
+#include "deferred/cdeflightcontainer.h"
+#include "deferred/cdeflightglobal.h"
 #include "deferred/ssemath_ext.h"
 
 #ifdef GAME_DLL

@@ -1,9 +1,9 @@
-#include <vgui/IVGui.h>
-#include "vgui/ISurface.h"
-#include "ToggleExitsPanel.h"
-#include "RoomTemplate.h"
-#include "TileGenDialog.h"
-#include "RoomTemplateEditDialog.h"
+#include <vgui/ivgui.h>
+#include "vgui/isurface.h"
+#include "toggleexitspanel.h"
+#include "roomtemplate.h"
+#include "tilegendialog.h"
+#include "roomtemplateeditdialog.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

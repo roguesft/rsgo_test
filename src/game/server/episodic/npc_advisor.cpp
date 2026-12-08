@@ -23,7 +23,7 @@
 #include "saverestore_utlvector.h"
 #include "soundent.h"
 #include "vstdlib/random.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "movevars_shared.h"
 #include "particle_parse.h"
 #include "weapon_physcannon.h"

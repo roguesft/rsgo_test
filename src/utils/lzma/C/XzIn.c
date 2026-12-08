@@ -1,13 +1,13 @@
 /* XzIn.c - Xz input
 2014-12-30 : Igor Pavlov : Public domain */
 
-#include "Precomp.h"
+#include "precomp.h"
 
 #include <string.h>
 
-#include "7zCrc.h"
-#include "CpuArch.h"
-#include "Xz.h"
+#include "7zcrc.h"
+#include "cpuarch.h"
+#include "xz.h"
 
 SRes Xz_ReadHeader(CXzStreamFlags *p, ISeqInStream *inStream)
 {

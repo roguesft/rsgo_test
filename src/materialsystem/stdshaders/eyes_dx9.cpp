@@ -6,7 +6,7 @@
 // $NoKeywords: $
 //=============================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "eyes_dx8_dx9_helper.h"
 
 // memdbgon must be the last include file in a .cpp file!!!

@@ -4,8 +4,8 @@
 //
 //===============================================================================
 
-#include "KeyValues.h"
-#include "vgui_controls/Button.h"
+#include "keyvalues.h"
+#include "vgui_controls/button.h"
 #include "layout_system_editor/state_node_panel.h"
 #include "layout_system_editor/rule_instance_node_panel.h"
 #include "layout_system_editor/mission_panel.h"

@@ -4,7 +4,7 @@
 //
 //===========================================================================//
 
-#include "BaseVSShader.h"
+#include "basevsshader.h"
 #include "depth_of_field_vs20.inc"
 #include "depth_of_field_ps20b.inc"
 #include "convar.h"

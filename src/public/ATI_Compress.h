@@ -34,7 +34,7 @@ typedef unsigned char ATI_TC_BYTE;
 #endif
 
 #ifdef ATI_COMPRESS_INTERNAL_BUILD
-#include "ATI_Compress_Internal.h"
+#include "ati_compress_internal.h"
 #else // ATI_COMPRESS_INTERNAL_BUILD
 
 typedef enum

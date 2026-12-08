@@ -1,11 +1,11 @@
 /* Lzma86Dec.c -- LZMA + x86 (BCJ) Filter Decoder
 2009-08-14 : Igor Pavlov : Public domain */
 
-#include "Lzma86.h"
+#include "lzma86.h"
 
-#include "Alloc.h"
-#include "Bra.h"
-#include "LzmaDec.h"
+#include "alloc.h"
+#include "bra.h"
+#include "lzmadec.h"
 
 static void *SzAlloc(void *p, size_t size) { p = p; return MyAlloc(size); }
 static void SzFree(void *p, void *address) { p = p; MyFree(address); }

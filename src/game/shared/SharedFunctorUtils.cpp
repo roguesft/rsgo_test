@@ -3,12 +3,12 @@
 // Copyright 2006 Turtle Rock Studios, Inc.
 
 #include "cbase.h"
-#include "SharedFunctorUtils.h"
+#include "sharedfunctorutils.h"
 #include "collisionutils.h"
 // #ifdef CLIENT_DLL
-// 	#include "ClientTerrorPlayer.h"
+// 	#include "clientterrorplayer.h"
 // #else
-// 	#include "TerrorPlayer.h"
+// 	#include "terrorplayer.h"
 // #endif
 
 // memdbgon must be the last include file in a .cpp file!!!

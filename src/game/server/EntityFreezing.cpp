@@ -11,7 +11,7 @@
 
 #include "cbase.h"
 
-#include "EntityFreezing.h"
+#include "entityfreezing.h"
 #include "baseanimating.h"
 #include "ai_basenpc.h"
 #include "dt_utlvector_send.h"

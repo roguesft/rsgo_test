@@ -6,7 +6,7 @@
 //=============================================================================//
 
 // Nasty headers!
-#include "MySqlDatabase.h"
+#include "mysqldatabase.h"
 #include "tier1/strtools.h"
 #include "vmpi.h"
 #include "vmpi_dispatch.h"

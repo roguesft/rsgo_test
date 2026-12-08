@@ -6,8 +6,8 @@
 // $NoKeywords: $
 //===========================================================================//
 
-#include "BaseVSShader.h"
-#include "shaderlib/CShader.h"
+#include "basevsshader.h"
+#include "shaderlib/cshader.h"
 
 #include "eyeglint_vs20.inc"
 #include "eyeglint_ps20.inc"

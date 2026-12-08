@@ -5,8 +5,8 @@
 //
 //===============================================================================
 
-#include "KeyValues.h"
-#include "ScrollingWindow.h"
+#include "keyvalues.h"
+#include "scrollingwindow.h"
 #include "layout_system/tilegen_mission_preprocessor.h"
 #include "layout_system_editor/mission_panel.h"
 #include "layout_system_editor/layout_system_kv_editor.h"

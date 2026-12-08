@@ -5,7 +5,7 @@
 //=============================================================================
 
 #include "cbase.h"
-#include "c_AI_BaseNPC.h"
+#include "c_ai_basenpc.h"
 #include "dlight.h"
 #include "iefx.h"
 

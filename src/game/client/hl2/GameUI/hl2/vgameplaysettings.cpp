@@ -4,20 +4,20 @@
 //
 //=====================================================================================//
 
-#include "VGameplaySettings.h"
-#include "VFooterPanel.h"
-#include "VDropDownMenu.h"
-#include "VSliderControl.h"
-#include "VHybridButton.h"
-#include "EngineInterface.h"
+#include "vgameplaysettings.h"
+#include "vfooterpanel.h"
+#include "vdropdownmenu.h"
+#include "vslidercontrol.h"
+#include "vhybridbutton.h"
+#include "engineinterface.h"
 #include "gameui_util.h"
-#include "vgui/ISurface.h"
-#include "VGenericConfirmation.h"
+#include "vgui/isurface.h"
+#include "vgenericconfirmation.h"
 #include "ivoicetweak.h"
 #include "materialsystem/materialsystem_config.h"
 #include "cdll_util.h"
 #include "nb_header_footer.h"
-#include "vgui_controls/ImagePanel.h"
+#include "vgui_controls/imagepanel.h"
 
 
 // memdbgon must be the last include file in a .cpp file!!!

@@ -7,12 +7,12 @@
 
 #include "cbase.h"
 #include "basehlcombatweapon.h"
-#include "engine/IEngineSound.h"
+#include "engine/ienginesound.h"
 #include "npcevent.h"
 #include "in_buttons.h"
 #include "antlion_maker.h"
 #include "grenade_bugbait.h"
-#include "GameStats.h"
+#include "gamestats.h"
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include "tier0/memdbgon.h"

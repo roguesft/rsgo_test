@@ -4,7 +4,7 @@
 #include "cbase.h"
 
 #ifdef CLIENT_DLL
-#include "../../materialsystem/deferredshaders/IDeferredExt.h"
+#include "../../materialsystem/deferredshaders/ideferredext.h"
 #else
 struct lightData_Global_t;
 #endif

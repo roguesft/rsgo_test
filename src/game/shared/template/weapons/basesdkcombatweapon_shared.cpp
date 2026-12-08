@@ -16,8 +16,8 @@
 #if defined( CLIENT_DLL )
 
 	#include "c_baseentity.h"
-	#include "vgui/ISurface.h"
-	#include "vgui_controls/Controls.h"
+	#include "vgui/isurface.h"
+	#include "vgui_controls/controls.h"
 	//#include "c_sdk_player_sp.h"
 	#include "hud_crosshair.h"
 

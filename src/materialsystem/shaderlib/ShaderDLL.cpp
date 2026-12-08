@@ -4,13 +4,13 @@
 //
 //===========================================================================//
 
-#include "shaderlib/ShaderDLL.h"
-#include "materialsystem/IShader.h"
+#include "shaderlib/shaderdll.h"
+#include "materialsystem/ishader.h"
 #include "tier1/utlvector.h"
 #include "tier0/dbg.h"
 #include "materialsystem/imaterialsystemhardwareconfig.h"
 #include "materialsystem/materialsystem_config.h"
-#include "IShaderSystem.h"
+#include "ishadersystem.h"
 #include "materialsystem/ishaderapi.h"
 #include "shaderlib_cvar.h"
 #include "mathlib/mathlib.h"

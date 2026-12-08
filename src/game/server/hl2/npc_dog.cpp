@@ -16,7 +16,7 @@
 #include "npc_rollermine.h"
 #include "saverestore_utlvector.h"
 #include "physics_bone_follower.h"
-#include "Sprite.h"
+#include "sprite.h"
 #include "ai_behavior_follow.h"
 #include "collisionutils.h"
 

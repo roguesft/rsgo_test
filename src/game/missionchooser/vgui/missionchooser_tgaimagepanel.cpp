@@ -1,7 +1,7 @@
 #include "missionchooser_tgaimagepanel.h"
-#include "vgui/ISurface.h"
-#include "bitmap/TGALoader.h"
-#include "TileGenDialog.h"
+#include "vgui/isurface.h"
+#include "bitmap/tgaloader.h"
+#include "tilegendialog.h"
 
 using namespace vgui;
 
