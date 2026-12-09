@@ -59,7 +59,7 @@ public:
         if (!factory)
             return false;
 
-        panoramadll = static_cast<IPanoramaUIEngine*>(factory("PanoramaUIEngine001", nullptr));
+        panoramadll = static_cast<IPanoramaUIEngine*>(factory(PANORAMAUI_ENGINE_INTERFACE_VERSION, nullptr));
 
         if (!panoramadll)
             return false;
@@ -116,7 +116,9 @@ private:
     CSysModule* module;
 };
 
-EXPOSE_SINGLE_INTERFACE(CPanoramaUIEngine, IPanoramaUIEngine, PANORAMAUI_ENGINE_INTERFACE_VERSION);
+CPanoramaUIEngine s_PanoramaUIEngine;
+CPanoramaUIEngine *g_pPanoramaUIEngineImpl = &s_PanoramaUIEngine;
+EXPOSE_SINGLE_INTERFACE_GLOBALVAR( CPanoramaUIEngine, IPanoramaUIEngine, PANORAMAUI_ENGINE_INTERFACE_VERSION, s_PanoramaUIEngine )
 
 #if __GNUC__ > 5
 
