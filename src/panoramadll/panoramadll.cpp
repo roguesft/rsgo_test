@@ -99,7 +99,15 @@ public:
     }
 
     // Here's where the app systems get to learn about each other
-    virtual bool Connect( CreateInterfaceFn factory ) { return panoramadll->Connect(factory); }
+    virtual bool Connect( CreateInterfaceFn factory )
+    {
+        if(!InitializePanorama())
+        {
+            return false;
+        }
+        return panoramadll->Connect(factory);
+
+    }
     virtual void Disconnect() { panoramadll->Disconnect(); }
 
     // Here's where systems can access other interfaces implemented by this object
@@ -107,7 +115,14 @@ public:
     virtual void *QueryInterface( const char *pInterfaceName ) { return panoramadll->QueryInterface(pInterfaceName); }
 
     // Init, shutdown
-    virtual InitReturnVal_t Init() { return panoramadll->Init(); }
+    virtual InitReturnVal_t Init()
+    {
+        if(!InitializePanorama())
+        {
+            return false;
+        }
+        return panoramadll->Init();
+    }
     virtual void Shutdown() { panoramadll->Shutdown(); }
 
     virtual const AppSystemInfo_t* GetDependencies() { return s_pDependencies; }
