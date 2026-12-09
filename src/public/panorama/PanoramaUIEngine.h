@@ -32,7 +32,16 @@
 #include "iuipanel.h"
 #include "iuievent.h"
 #include "cpanel2d.h"
+#include "shaderapi/ishaderdevice.h"
+#include "inputsystem/inputenums.h"
+#include "inputsystem/buttoncode.h"
 
+// TODO: Decompile me!
+class IShaderDeviceDependentObject
+{
+};
+
+class IDirect3DDevice9; // ToGL implements this
 
 // Xref "english" to first function, then vtable. (StartupSubsystems)
 namespace panorama
@@ -239,6 +248,12 @@ public:
     virtual void SetupUIEngine(void) = 0;
     virtual void ShutdownUIEngine(void) = 0;
     virtual panorama::UIEngine* AccessUIEngine(void) = 0;
-    virtual void HandleInputEvent() = 0;
+    virtual void HandleInputEvent(const InputEvent_t &par1, const CUtlVector<panorama::IUIWindow *> &par2, bool par3 ) = 0;
+    virtual void SetIMEAllowed( bool bAllowed ) = 0;
+    virtual int DeleteClosedWindows() = 0;
+    virtual IDirect3DDevice9* GetD3Device() = 0;
+    virtual void SetD3Device( IDirect3DDevice9* device ) = 0;
+    virtual void AddDeviceDependentObject( IShaderDeviceDependentObject *pObject ) = 0;
+    virtual void RemoveDeviceDependentObject( IShaderDeviceDependentObject *pObject ) = 0;
 };
 #endif

@@ -92,10 +92,43 @@ public:
         return uiengine;
     }
 
-    void HandleInputEvent()
+    void HandleInputEvent(const InputEvent_t &par1, const CUtlVector<panorama::IUIWindow *> &par2, bool par3)
     {
         if (panoramadll)
-            panoramadll->HandleInputEvent();
+            panoramadll->HandleInputEvent(par1, par2, par3);
+    }
+
+    void SetIMEAllowed( bool bAllowed )
+    {
+        if (panoramadll)
+            panoramadll->SetIMEAllowed(bAllowed);
+    }
+    int DeleteClosedWindows()
+    {
+        if (panoramadll)
+            return panoramadll->DeleteClosedWindows();
+        return NULL;
+    }
+    IDirect3DDevice9* GetD3Device()
+    {
+        if (panoramadll)
+            return panoramadll->GetD3Device();
+        return NULL;
+    }
+    void SetD3Device( IDirect3DDevice9* device )
+    {
+        if (panoramadll)
+            panoramadll->SetD3Device(device);
+    }
+    void AddDeviceDependentObject( IShaderDeviceDependentObject *pObject )
+    {
+        if (panoramadll)
+            panoramadll->AddDeviceDependentObject(pObject);
+    }
+    void RemoveDeviceDependentObject( IShaderDeviceDependentObject *pObject )
+    {
+        if (panoramadll)
+            panoramadll->RemoveDeviceDependentObject(pObject);
     }
 
     // Here's where the app systems get to learn about each other
