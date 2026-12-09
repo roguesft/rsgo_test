@@ -578,11 +578,9 @@ void CInput::AccumulateMouse( int nSlot )
 
 		// force the mouse to the center, so there's room to move
 		ResetMouse();
-	// Mohamed: from SDK2013
-	// Mohamed (TODO): Backport GetMouseDelta from the SDK
 #elif defined( POSIX ) // was USE_SDL
 		int dx, dy;
-		//engine->GetMouseDelta( dx, dy );
+		engine->GetMouseDelta( dx, dy ); // rogue - from SDK2013
 		user.m_flAccumulatedMouseXMovement += dx;
 		user.m_flAccumulatedMouseYMovement += dy;
 #else
