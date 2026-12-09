@@ -779,7 +779,7 @@ public:
 	virtual void			ReplayUI_SendMessage( KeyValues *pMsg ) {}
 
 	// Get the client replay factory
-	virtual IReplayFactory *GetReplayFactory();
+	virtual void* GetReplayFactory();
 
 	// Clear out the local player's replay pointer so it doesn't get deleted
 	virtual void			ClearLocalPlayerReplayPtr();
@@ -885,7 +885,7 @@ public:
 
 	virtual void OnTickPre( int tickcount ) OVERRIDE {}
 
-	virtual char const * GetRichPresenceStatusString() { return "ASW:GO modification"; }
+	virtual char const * GetRichPresenceStatusString() { return "Mirrors"; }
 
 	virtual int GetInEyeEntity() const;
 	virtual void OnHltvFixupOperatorStatus( const CSVCMsg_HltvFixupOperatorStatus &msg ) OVERRIDE {}
@@ -2996,7 +2996,7 @@ bool CHLClient::CacheReplayRagdolls(const char* pFilename, int nStartTick)
 #endif
 }
 
-IReplayFactory *CHLClient::GetReplayFactory()
+void *CHLClient::GetReplayFactory()
 {
 	return NULL;
 }
