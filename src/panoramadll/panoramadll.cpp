@@ -103,28 +103,30 @@ public:
         if (panoramadll)
             panoramadll->SetIMEAllowed(bAllowed);
     }
+
     int DeleteClosedWindows()
     {
         if (panoramadll)
             return panoramadll->DeleteClosedWindows();
         return NULL;
     }
+
     IDirect3DDevice9* GetD3Device()
     {
-        if (panoramadll)
-            return panoramadll->GetD3Device();
-        return NULL;
+        return m_pD3DDevice;
     }
+
     void SetD3Device( IDirect3DDevice9* device )
     {
-        if (panoramadll)
-            panoramadll->SetD3Device(device);
+        m_pD3DDevice = device;
     }
+
     void AddDeviceDependentObject( IShaderDeviceDependentObject *pObject )
     {
         if (panoramadll)
             panoramadll->AddDeviceDependentObject(pObject);
     }
+
     void RemoveDeviceDependentObject( IShaderDeviceDependentObject *pObject )
     {
         if (panoramadll)
@@ -168,6 +170,7 @@ public:
 
 private:
     CSysModule* module;
+    IDirect3DDevice9* m_pD3DDevice;
 };
 
 CPanoramaUIEngine s_PanoramaUIEngine;
