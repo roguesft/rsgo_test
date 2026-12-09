@@ -119,7 +119,7 @@ public:
     {
         if(!InitializePanorama())
         {
-            return false;
+            return NULL;
         }
         return panoramadll->Init();
     }
