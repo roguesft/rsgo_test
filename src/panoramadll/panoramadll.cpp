@@ -38,6 +38,12 @@ using namespace panorama;
 IPanoramaUIEngine* panoramadll = nullptr;
 panorama::UIEngine* uiengine = nullptr;
 
+AppSystemInfo_t s_pDependencies[] =
+{
+    { "panorama_text_pango", "PanoramaTextServices001" },
+    { NULL, NULL } // required to terminate list
+};
+
 class CPanoramaUIEngine : public IPanoramaUIEngine
 {
 public:
@@ -93,18 +99,18 @@ public:
     }
 
     // Here's where the app systems get to learn about each other
-    virtual bool Connect( CreateInterfaceFn factory ) { return true; }
-    virtual void Disconnect() {}
+    virtual bool Connect( CreateInterfaceFn factory ) { return panoramadll->Connect(factory); }
+    virtual void Disconnect() { panoramadll->Disconnect(); }
 
     // Here's where systems can access other interfaces implemented by this object
     // Returns NULL if it doesn't implement the requested interface
-    virtual void *QueryInterface( const char *pInterfaceName ) { return NULL; }
+    virtual void *QueryInterface( const char *pInterfaceName ) { return panoramadll->QueryInterface(pInterfaceName); }
 
     // Init, shutdown
-    virtual InitReturnVal_t Init() { return INIT_OK; }
-    virtual void Shutdown() {}
+    virtual InitReturnVal_t Init() { return panoramadll->Init(); }
+    virtual void Shutdown() { panoramadll->Shutdown(); }
 
-    virtual const AppSystemInfo_t* GetDependencies() { return NULL; }
+    virtual const AppSystemInfo_t* GetDependencies() { return s_pDependencies; }
     virtual AppSystemTier_t GetTier() { return APP_SYSTEM_TIER_OTHER; }
 
     virtual void Reconnect( CreateInterfaceFn factory, const char *pInterfaceName )
