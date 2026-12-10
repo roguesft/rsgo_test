@@ -25,7 +25,6 @@
 #include "tier1/bitbuf.h"
 #include "iclient.h"
 #include "steam/isteamremotestorage.h"
-#define PRINTF_FORMAT_STRING
 
 //-----------------------------------------------------------------------------
 // forward declarations
@@ -62,8 +61,9 @@ class CGamestatsData;
 class CSteamID;
 class ISPSharedMemory;
 class CGamestatsData;
-class CEngineGotvSyncPacket;	// forward declare protobuf message here
+class CEngineGotvSyncPacket;
 
+// we don't have a protobuf implementation
 namespace google
 {
 	namespace protobuf
@@ -297,11 +297,11 @@ public:
 	// Execute any commands currently in the command parser immediately (instead of once per frame)
 	virtual void		ServerExecute( void ) = 0;
 	// Issue the specified command to the specified client (mimics that client typing the command at the console).
-	virtual void		ClientCommand( edict_t *pEdict, PRINTF_FORMAT_STRING const char *szFmt, ... ) FMTFUNCTION( 3, 4 ) = 0;
+	virtual void		ClientCommand( edict_t *pEdict, const char *szFmt, ... ) FMTFUNCTION( 3, 4 ) = 0;
 
 	// Set the lightstyle to the specified value and network the change to any connected clients.  Note that val must not
 	//  change place in memory (use MAKE_STRING) for anything that's not compiled into your mod.
-	virtual void		LightStyle( int style, PRINTF_FORMAT_STRING const char *val ) = 0;
+	virtual void		LightStyle( int style, const char *val ) = 0;
 
 	// Project a static decal onto the specified entity / model (for level placed decals in the .bsp)
 	virtual void		StaticDecal( const Vector &originInEntitySpace, int decalIndex, int entityIndex, int modelIndex, bool lowpriority ) = 0;
@@ -311,11 +311,13 @@ public:
 
 	// Begin a message from a server side entity to its client side counterpart (func_breakable glass, e.g.)
 	virtual bf_write	*EntityMessageBegin( int ent_index, ServerClass * ent_class, bool reliable ) = 0;
+
+	// Begin a usermessage from the server to the client .dll
+	virtual void		UserMessageBegin( IRecipientFilter &filter, int msg_type, const ::google::protobuf::Message &msg ) = 0;
+
 	// Finish the Entity or UserMessage and dispatch to network layer
 	virtual void		MessageEnd( void ) = 0;
 
-	// Send a protobuf based user message
-	virtual void		SendUserMessage( IRecipientFilter& filter, int message, const ::google::protobuf::Message &msg ) = 0;
 
 	// Print szMsg to the client console.
 	virtual void		ClientPrintf( edict_t *pEdict, const char *szMsg ) = 0;
@@ -528,7 +530,7 @@ public:
 	virtual bool IsCreatingReslist() = 0;
 	virtual bool IsCreatingXboxReslist() = 0;
 	virtual bool IsDedicatedServerForXbox() = 0;
-	virtual bool IsDedicatedServerForPS3( void ) = 0;
+	virtual bool IsDedicatedServerForPS3( ) = 0;
 
 	virtual void Pause( bool bPause, bool bForce = false ) = 0;
 
@@ -550,16 +552,23 @@ public:
 	// Update the 360 pacifier/spinner
 	virtual void RefreshScreenIfNecessary() = 0;
 
+	// enable for everyone, as these in p2 match in csgo
+// #ifdef EMULSION_DLL
 	// Tells the engine to allocate paint surfaces
 	virtual bool HasPaintmap() = 0;
+	virtual bool SpherePaintSurface(const model_t* model, const Vector& pos, unsigned char color, float rad, float harndess) = 0;
 
-	// Returns true if the surface paint colors changed
-	virtual bool SpherePaintSurface( const model_t *pModel, const Vector& vPosition, BYTE color, float flSphereRadius, float flPaintCoatPercent ) = 0;
-
-	virtual void SphereTracePaintSurface( const model_t *pModel, const Vector& vPosition, const Vector& vContactNormal, float flSphereRadius, CUtlVector<BYTE>& surfColor ) = 0;
+	virtual void SphereTracePaintSurface(const model_t* model, const Vector& pos, const Vector& norm, float rad, CUtlVector<unsigned char>& color) = 0;
 	virtual void RemoveAllPaint() = 0;
-	virtual void PaintAllSurfaces( BYTE color ) = 0;
-	virtual void RemovePaint( const model_t* pModel ) = 0;
+	virtual void PaintAllSurfaces(unsigned char color) = 0;
+	virtual void RemovePaint(const model_t* model) = 0;
+// #else
+ 	// Tells the engine to allocate paint surfaces
+// 	virtual bool HasPaintMap() = 0;
+// 	virtual void PaintSurface( const model_t *model, const Vector& position, const Color& color, float radius ) = 0;
+// 	virtual void TracePaintSurface( const model_t *model, const Vector& position, float radius, CUtlVector<Color>& surfColor ) = 0;
+// 	virtual void RemoveAllPaint() = 0;
+// #endif
 
 	// Send a client command keyvalues
 	// keyvalues are deleted inside the function
@@ -571,48 +580,32 @@ public:
 
 	virtual void SetNoClipEnabled( bool bEnabled ) = 0;
 
-	virtual void GetPaintmapDataRLE( CUtlVector<uint32> &data ) = 0;
-	virtual void LoadPaintmapDataRLE( const CUtlVector< uint32 > &data ) = 0;
+	virtual void GetPaintmapDataRLE( CUtlVector<unsigned int>&mapdata ) = 0;
+	virtual void LoadPaintmapDataRLE( const CUtlVector<unsigned int>&mapdata ) = 0;
 	virtual void SendPaintmapDataToClient( edict_t *pPlayerEdict ) = 0;
 
-	// Gets the accumulated latency for the sounds related to choreos.
+	// these are in csgosdk only
+	// some stuff was taken from NezuLoader
 	virtual float GetLatencyForChoreoSounds() = 0;
-
-	virtual CrossPlayPlatform_t GetClientCrossPlayPlatform( int ent_num ) = 0;
-
-	// Create the instance baseline for a serverclass if it doesn't exist in the engine's list already
-	virtual void EnsureInstanceBaseline( int ent_num ) = 0;
-
-	// Sets server reservation payload
-	virtual bool ReserveServerForQueuedGame( char const *szReservationPayload ) = 0;
-
-	// Get the TV information
-	virtual bool GetEngineHltvInfo( CEngineHltvInfo_t &info ) = 0;
-
-	// Add HLTV proxy whitelist to bypass password and Steam Auth checks upon connection, as CIDR a.b.c.d/numbits
-	virtual void AddHltvRelayProxyWhitelist( uint32 a, uint32 b, uint32 c, uint32 d, uint32 numbits ) = 0;
-
-	// Server version from the steam.inf, this will be compared to the GC version
+	virtual CrossPlayPlatform_t GetClientCrossPlayPlatform( int par1 ) = 0;
+	virtual void EnsureInstanceBaseline( int par1 ) = 0;
+	virtual bool ReserveServerForQueuedGame( char const *par1 ) = 0;
+	virtual bool GetEngineHltvInfo( CEngineHltvInfo_t &par1 ) = 0;
+	virtual void AddHltvRelayProxyWhitelist( uint32 par1, uint32 par2, uint32 par3, uint32 par4, uint32 par5) = 0;
 	virtual int GetServerVersion() const = 0;
-
-	// On master HLTV this call updates number of external viewers and which portion of those are linked with Steam
-	virtual void UpdateHltvExternalViewers( uint32 numTotalViewers, uint32 numLinkedViewers ) = 0;
-
-	// Check whether sv_shutdown was requested
+	virtual void UpdateHltvExternalViewers( uint32 par1, uint32 par2 ) = 0;
 	virtual bool WasShutDownRequested() const = 0;
-
-	virtual bool StartClientHltvReplay( int nClientIndex, const HltvReplayParams_t &params ) = 0;
-	virtual void StopClientHltvReplay( int nClientIndex ) = 0;
-	virtual int GetClientHltvReplayDelay( int nClientIndex ) = 0;
+	virtual bool StartClientHltvReplay( int index, const HltvReplayParams_t &params ) = 0;
+	virtual void StopClientHltvReplay( int index ) = 0;
+	virtual int GetClientHltvReplayDelay( int index ) = 0;
 	virtual bool HasHltvReplay() = 0;
-	virtual bool ClientCanStartHltvReplay( int nClientIndex ) = 0;
-	virtual void ClientResetReplayRequestTime( int nClientIndex ) = 0;
+	virtual bool ClientCanStartHltvReplay( int index ) = 0;
+	virtual void ClientResetReplayRequestTime( int index ) = 0;
 	virtual bool AnyClientsInHltvReplayMode() = 0;
 	virtual int GetLocalClientIndex( void ) = 0;
 	virtual void StopClientsHltvReplay( ) = 0;
-	virtual void SetFixupTarget( int edict ) = 0;
-
-	virtual float GetGameTimescale() = 0; // Just the getter for SetGameTimescale; use GetTimescale() to get the actual scale with all modifiers applied
+	virtual void SetFixupTarget( int par1 ) = 0;
+	virtual float GetGameTimescale() = 0;
 };
 
 #define INTERFACEVERSION_SERVERGAMEDLL				"ServerGameDLL005"
@@ -691,6 +684,9 @@ public:
 								 // Build the list of maps adjacent to the current map
 								 virtual void			BuildAdjacentMapList( void ) = 0;
 
+								 // this is NOT in CS:GO
+								 //virtual bool			GetUserMessageInfo( int msg_type, char *name, int maxnamelength, int& size ) = 0;
+
 								 // Hand over the StandardSendProxies in the game DLL's module.
 								 virtual CStandardSendProxies*	GetStandardSendProxies() = 0;
 
@@ -698,6 +694,10 @@ public:
 								 virtual void			PostInit() = 0;
 								 // Called once per frame even when no level is loaded...
 								 virtual void			Think( bool finalTick ) = 0;
+
+#ifdef _XBOX
+								 virtual void			GetTitleName( const char *pMapName, char* pTitleBuff, int titleBuffSize ) = 0;
+#endif
 
 								 virtual void			PreSaveGameLoaded( char const *pSaveName, bool bCurrentlyInGame ) = 0;
 
@@ -717,9 +717,7 @@ public:
 								 // Called after tools are initialized (i.e. when Foundry is initialized so we can get IServerFoundry).
 								 virtual void			PostToolsInit() = 0;
 
-								 // When bActive = true the function is called after the steam API has been activated post-level startup
-								 // when bActive = false the function is called before the game server session will LogOff and all interfaces will shutdown
-								 virtual void			GameServerSteamAPIActivated( bool bActive ) = 0;
+								 virtual void			GameServerSteamAPIActivated( bool par1 ) = 0; // csgosdk
 
 								 // Called to apply lobby settings to a dedicated server
 								 virtual bool ApplyGameSettings( KeyValues *pKV ) = 0;
@@ -731,68 +729,36 @@ public:
 
 								 virtual bool			ShouldPreferSteamAuth() = 0;
 
-								 // Added for CS:GO -
-								 // In Competetive mode we do not want to allow direct-connect to Valve servers
-								 virtual bool			ShouldAllowDirectConnect() = 0;
-								 virtual bool			FriendsReqdForDirectConnect() = 0;
-								 virtual bool			IsLoadTestServer() = 0;
-
-								 // Is this an Official dedicated server for ranked matchmaking?
-								 virtual bool			IsValveDS() = 0;
-
-								 // Builds extended server info for new connecting client
-								 virtual KeyValues*		GetExtendedServerInfoForNewClient() = 0;
-
-								 // Updates GC information for this server
-								 virtual void UpdateGCInformation() = 0;
-
-								 // Marks the queue matchmaking game as starting
-								 virtual bool ReportGCQueuedMatchStart( int32 iReservationStage, uint32 *puiConfirmedAccounts, int numConfirmedAccounts ) = 0;
-
-								 // Get the published file id for the community map this server is running. 0 if non-ugc map or no map is running.
-								 virtual PublishedFileId_t GetUGCMapFileID( const char* szMapPath ) = 0;
-
 								 // Matchmaking game data buffer to set into SteamGameServer()->SetGameData
+								 // rogue(FIXME): currently we get a crash regarding the matchmaking.so interface, I suspect this function to be a culprit, alongside it being also disabled in Emulsion, but I'll keep this here just for current compatibility reasons
 								 virtual void			GetMatchmakingGameData( char *buf, size_t bufSize ) = 0;
 
-								 // Returns true if server is in the process of updating the given map
-								 virtual bool HasPendingMapDownloads( void ) const = 0;
-
-								 virtual void UpdateUGCMap( PublishedFileId_t id ) = 0;
-
-								 // Returns which encryption key to use for messages to be encrypted for TV
-								 virtual EncryptedMessageKeyType_t GetMessageEncryptionKey( INetMessage *pMessage ) = 0;
-
-								 // If server game dll needs more time before server process quits then
-								 // it should return true to hold game server reservation from this interface method.
-								 // If this method returns false then the server process will clear the reservation
-								 // and might shutdown to meet uptime or memory limit requirements.
-								 virtual bool ShouldHoldGameServerReservation( float flTimeElapsedWithoutClients ) = 0;
-
-								 // Pure server validation failed for the given client, client supplied
-								 // data is included in the payload
-								 virtual void OnPureServerFileValidationFailure( edict_t *edictClient, const char *path, const char *fileName, uint32 crc, int32 hashType, int32 len, int packNumber, int packFileID ) = 0;
+								 //// does this game support randomly generated maps?
+								 //virtual bool			SupportsRandomMaps() = 0;
 
 								 // Precaches particle systems defined in the specific file
 								 virtual void PrecacheParticleSystemFile( const char *pParticleSystemFile ) = 0;
 
-								 // Last chance validation on connect packet for the client, non-NULL return value
-								 // causes the client connect to be aborted with the provided error
-								 virtual char const * ClientConnectionValidatePreNetChan( bool bGameServer, char const *adr, int nAuthProtocol, uint64 ullSteamID ) = 0;
-
-								 // Network channel notification from engine to game server code
+								 // csgosdk
+								 virtual bool			ShouldAllowDirectConnect() = 0;
+								 virtual bool			FriendsReqdForDirectConnect() = 0;
+								 virtual bool			IsLoadTestServer() = 0;
+								 virtual bool			IsValveDS() = 0;
+								 virtual KeyValues*		GetExtendedServerInfoForNewClient() = 0;
+								 virtual void UpdateGCInformation() = 0;
+								 virtual bool ReportGCQueuedMatchStart( int32 par1, uint32 *par2, int par3 ) = 0;
+								 virtual PublishedFileId_t GetUGCMapFileID( const char* szMapPath ) = 0;
+								 virtual bool HasPendingMapDownloads( void ) const = 0;
+								 virtual void UpdateUGCMap( PublishedFileId_t id ) = 0;
+								 virtual EncryptedMessageKeyType_t GetMessageEncryptionKey( INetMessage *pMessage ) = 0;
+								 virtual bool ShouldHoldGameServerReservation( float par1 ) = 0;
+								 virtual void OnPureServerFileValidationFailure( edict_t *edict, const char *path, const char *filename, uint32 par4, int32 par5, int32 par6, int par7, int par8) = 0;
+								 virtual char const * ClientConnectionValidatePreNetChan( bool server, char const *adr, int auth, uint64 steamid ) = 0;
 								 virtual void OnEngineClientNetworkEvent( edict_t *edictClient, uint64 ullSteamID, int nEventType, void *pvParam ) = 0;
-
-								 // Engine notifying GC with a message
-								 virtual void EngineGotvSyncPacket( const CEngineGotvSyncPacket *pPkt ) = 0;
-
-								 // GOTV client attempt redirect over SDR
-								 virtual bool OnEngineClientProxiedRedirect( uint64 ullClient, const char *adrProxiedRedirect, const char *adrRegular ) = 0;
-
-								 // Tell server about a line we will write to the log file which may be sent to remote listeners
-								 virtual bool LogForHTTPListeners( const char* szLogLine ) = 0;
-
-								 virtual bool ValidateAndAddActiveCaster( const CSteamID &steamID, bool bAdd ) = 0;
+								 virtual void EngineGotvSyncPacket( const CEngineGotvSyncPacket *packet ) = 0;
+								 virtual bool OnEngineClientProxiedRedirect( uint64 par1, const char *adrredirect, const char *adr ) = 0;
+								 virtual bool LogForHTTPListeners( const char* log ) = 0;
+								 virtual bool ValidateAndAddActiveCaster( const CSteamID &steamid, bool par2 ) = 0;
 };
 
 //-----------------------------------------------------------------------------
@@ -831,7 +797,7 @@ public:
 	// TERROR: Perform any PVS cleanup before a full update
 	virtual void			PrepareForFullUpdate( edict_t *pEdict ) = 0;
 
-	virtual void			PreparePVSInfo_Parallel( const unsigned short *pEdictIndices, int nEdicts, volatile uint32 *pCounter ) = 0;
+	virtual void			PreparePVSInfo_Parallel( const unsigned short *pEdictIndices, int nEdicts, volatile uint32 *par3 ) = 0;
 };
 
 #define INTERFACEVERSION_SERVERGAMECLIENTS		"ServerGameClients004"

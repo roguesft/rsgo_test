@@ -1,12 +1,12 @@
 //-----------------------------------------------------------------------------
-//	VRAD_LAUNCHER.VPC
+//	MISSIONCHOOSER.VPC
 //
 //	Project Script
 //-----------------------------------------------------------------------------
 
 $Macro SRCDIR		"..\.."
-$Macro OUTBINDIR	"$SRCDIR\..\game\bin\$PLATSUBDIR"
-$Macro OUTBINNAME	"vrad"
+$Macro OUTBINDIR	"$SRCDIR\..\game\skeleton\bin\$PLATSUBDIR"
+$Macro OUTBINNAME	"missionchooser"
 
 $Include "$SRCDIR\vpc_scripts\source_exe_con_base.vpc"
 
