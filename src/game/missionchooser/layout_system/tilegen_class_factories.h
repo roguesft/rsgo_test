@@ -63,22 +63,22 @@ ITilegenExpression< float > *ReadLiteralFloatValue( KeyValues *pKeyValues );
 ITilegenExpression< const char * > *ReadLiteralStringValue( KeyValues *pKeyValues );
 
 // Class factory specializations to handle parsing literal values...
-
+template<> // this may not compile on windows but boohoo! - rogue
 ITilegenExpression< int > *ITilegenClassFactory< ITilegenExpression< int > >::ReadLiteralValue( KeyValues *pKeyValues )
 {
 	return ReadLiteralIntValue( pKeyValues );
 }
-
+template<>
 ITilegenExpression< bool > *ITilegenClassFactory< ITilegenExpression< bool > >::ReadLiteralValue( KeyValues *pKeyValues )
 {
 	return ReadLiteralBoolValue( pKeyValues );
 }
-
+template<>
 ITilegenExpression< float > *ITilegenClassFactory< ITilegenExpression< float > >::ReadLiteralValue( KeyValues *pKeyValues )
 {
 	return ReadLiteralFloatValue( pKeyValues );
 }
-
+template<>
 ITilegenExpression< char const * > *ITilegenClassFactory< ITilegenExpression< char const * > >::ReadLiteralValue( KeyValues *pKeyValues )
 {
 	return ReadLiteralStringValue( pKeyValues );

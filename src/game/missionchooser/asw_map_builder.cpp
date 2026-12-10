@@ -22,8 +22,17 @@
 
 // includes needed for the creating of a new process and handling its output
 // ASW TODO: Handle Linux/Xbox way of doing this
+#if defined(_WIN32)
 #pragma warning( disable : 4005 )
 #include <windows.h>
+#else
+// fucking hell
+#include <unistd.h>
+#include <sys/types.h>
+#include <sys/wait.h>
+#include <sys/resource.h>
+#include <fcntl.h>
+#endif
 #include <iostream>
 
 // memdbgon must be the last include file in a .cpp file!!!
@@ -318,81 +327,151 @@ bool CASW_Map_Builder::IsBuildingMission()
 	return m_iBuildStage != STAGE_NONE;
 }
 
+
 void CASW_Map_Builder::Execute(const char* pszCmd, const char* pszCmdLine)
 {
-	m_bFinishedExecution = false;
-	m_iProcessReturnValue = -1;
-	SECURITY_ATTRIBUTES saAttr; 
+    m_bFinishedExecution = false;
+    m_iProcessReturnValue = -1;
 
-	// Set the bInheritHandle flag so pipe handles are inherited.
-	saAttr.nLength = sizeof(SECURITY_ATTRIBUTES); 
-	saAttr.bInheritHandle = TRUE; 
-	saAttr.lpSecurityDescriptor = NULL; 
+    char cmdbuffer[512];
+    Q_snprintf(cmdbuffer, sizeof(cmdbuffer), "%s %s", pszCmd, pszCmdLine);
 
-	// Create a pipe for the child's STDOUT. 
-	if(CreatePipe(&m_hChildStdoutRd, &m_hChildStdoutWr, &saAttr, 0))
-	{
-		if(CreatePipe(&m_hChildStdinRd, &m_hChildStdinWr, &saAttr, 0))
-		{
-			if (DuplicateHandle(GetCurrentProcess(),m_hChildStdoutWr, GetCurrentProcess(),&m_hChildStderrWr,0, TRUE,DUPLICATE_SAME_ACCESS))
-			{
-				/* Now create the child process. */ 
-				STARTUPINFO si;
-				memset(&si, 0, sizeof si);
-				si.cb = sizeof(si);
-				si.dwFlags = STARTF_USESTDHANDLES;
-				si.hStdInput = m_hChildStdinRd;
-				si.hStdError = m_hChildStderrWr;
-				si.hStdOutput = m_hChildStdoutWr;
-				PROCESS_INFORMATION pi;
-				char cmdbuffer[512];
-				Q_snprintf(cmdbuffer, sizeof(cmdbuffer), "%s %s", pszCmd, pszCmdLine);
-				Msg("Sending command %s\n", cmdbuffer);
-				// run the process from the current game's map directory				
-				char dirbuffer[512];
-				Q_snprintf(dirbuffer, sizeof(dirbuffer), "%s/maps", engine->GetGameDirectory() );
-				Msg("  from directory %s\n", dirbuffer);
+    char dirbuffer[512];
+    Q_snprintf(dirbuffer, sizeof(dirbuffer), "%s/maps",
+        engine->GetGameDirectory());
 
-				if(CreateProcess(pszCmd, cmdbuffer, NULL, NULL, TRUE, 
-					DETACHED_PROCESS | BELOW_NORMAL_PRIORITY_CLASS, NULL, dirbuffer, &si, &pi))
-				{
-					m_hProcess = pi.hProcess;
-					m_bRunningProcess = true;
-					m_bFinishedExecution = false;
+    Msg("Sending command %s\n", cmdbuffer);
+    Msg("  from directory %s\n", dirbuffer);
 
-					// do one process of the execution
-					ProcessExecution();					
-				}
-				else
-				{
-					Msg("* Could not execute the command:\r\n   %s\r\n", cmdbuffer);
-					m_bRunningProcess = false;
-					FinishExecution();	// closes all handles
-				}								
-			}
-			else
-			{
-				// close the 4 handles we've opened so far
-				CloseHandle(m_hChildStdinRd);
-				CloseHandle(m_hChildStdinWr);
-				CloseHandle(m_hChildStdoutRd);
-				CloseHandle(m_hChildStdoutWr);
-			}
-		}
-		else
-		{
-			// close the 2 handles we've opened so far
-			CloseHandle(m_hChildStdoutRd);
-			CloseHandle(m_hChildStdoutWr);
-		}
-	}
+#if defined(_WIN32)
+
+    SECURITY_ATTRIBUTES saAttr;
+    saAttr.nLength = sizeof(SECURITY_ATTRIBUTES);
+    saAttr.bInheritHandle = TRUE;
+    saAttr.lpSecurityDescriptor = NULL;
+
+    if (CreatePipe(&m_hChildStdoutRd, &m_hChildStdoutWr, &saAttr, 0))
+    {
+        if (CreatePipe(&m_hChildStdinRd, &m_hChildStdinWr, &saAttr, 0))
+        {
+            if (DuplicateHandle(GetCurrentProcess(), m_hChildStdoutWr,
+                GetCurrentProcess(), &m_hChildStderrWr, 0, TRUE,
+                DUPLICATE_SAME_ACCESS))
+            {
+                STARTUPINFO si;
+                memset(&si, 0, sizeof si);
+                si.cb = sizeof(si);
+                si.dwFlags = STARTF_USESTDHANDLES;
+                si.hStdInput = m_hChildStdinRd;
+                si.hStdError = m_hChildStderrWr;
+                si.hStdOutput = m_hChildStdoutWr;
+
+                PROCESS_INFORMATION pi;
+
+                if (CreateProcess(pszCmd, cmdbuffer, NULL, NULL, TRUE,
+                    DETACHED_PROCESS | BELOW_NORMAL_PRIORITY_CLASS,
+                    NULL, dirbuffer, &si, &pi))
+                {
+                    m_hProcess = pi.hProcess;
+                    m_bRunningProcess = true;
+                    m_bFinishedExecution = false;
+
+                    CloseHandle(pi.hThread);
+                    ProcessExecution();
+                }
+                else
+                {
+                    Msg("* Could not execute the command:\n   %s\n",
+                        cmdbuffer);
+                    m_bRunningProcess = false;
+                    FinishExecution();
+                }
+            }
+            else
+            {
+                CloseHandle(m_hChildStdinRd);
+                CloseHandle(m_hChildStdinWr);
+                CloseHandle(m_hChildStdoutRd);
+                CloseHandle(m_hChildStdoutWr);
+            }
+        }
+        else
+        {
+            CloseHandle(m_hChildStdoutRd);
+            CloseHandle(m_hChildStdoutWr);
+        }
+    }
+
+#else
+    if (pipe(stdoutPipe) == -1)
+        return;
+
+    if (pipe(stdinPipe) == -1)
+    {
+        close(stdoutPipe[0]);
+        close(stdoutPipe[1]);
+        return;
+    }
+
+    pid_t pid = fork();
+
+    if (pid == 0)
+    {
+        close(stdoutPipe[0]);
+        close(stdinPipe[1]);
+
+        if (dup2(stdinPipe[0], STDIN_FILENO) == -1)
+            _exit(127);
+
+        if (dup2(stdoutPipe[1], STDOUT_FILENO) == -1)
+            _exit(127);
+
+        if (dup2(stdoutPipe[1], STDERR_FILENO) == -1)
+            _exit(127);
+
+        close(stdinPipe[0]);
+        close(stdoutPipe[1]);
+
+        if (chdir(dirbuffer) == -1)
+            _exit(127);
+
+        execl("/bin/sh", "sh", "-c", cmdbuffer, (char*)NULL);
+
+        _exit(127);
+    }
+    else if (pid > 0)
+    {
+        close(stdoutPipe[1]);
+        close(stdinPipe[0]);
+
+        m_hChildStdoutRd = stdoutPipe[0];
+        m_hChildStdinWr = stdinPipe[1];
+
+        m_hProcess = pid;
+        m_bRunningProcess = true;
+        m_bFinishedExecution = false;
+
+        ProcessExecution();
+    }
+    else
+    {
+        close(stdoutPipe[0]);
+        close(stdoutPipe[1]);
+        close(stdinPipe[0]);
+        close(stdinPipe[1]);
+        Msg("* Could not create process\n");
+        m_bRunningProcess = false;
+        FinishExecution();
+    }
+
+#endif
 }
 
 void CASW_Map_Builder::ProcessExecution()
 {
 	DWORD dwCount = 0;
 	DWORD dwRead = 0;
-
+#if defined(_WIN32)
 	// read from input handle
 	PeekNamedPipe(m_hChildStdoutRd, NULL, NULL, NULL, &dwCount, NULL);
 	if (dwCount)
@@ -419,13 +498,56 @@ void CASW_Map_Builder::ProcessExecution()
 			m_bFinishedExecution = true;
 		}
 	}	
+#else
+	if (m_hChildStdoutRd >= 0)
+	{
+		dwRead = read(stdoutPipe, m_szProcessBuffer, 4096 - 1);
+
+		if (dwRead > 0)
+		{
+			m_szProcessBuffer[dwRead] = '\0';
+
+			UpdateProgress();
+			Msg("%s", m_szProcessBuffer);
+		}
+		else
+		{
+			dwRead = 0;
+		}
+	}
+
+	if (dwRead == 0)
+	{
+		int status = 0;
+
+		pid_t result = waitpid(m_hProcess, &status, WNOHANG);
+
+		if (result == m_hProcess)
+		{
+			if (m_bFinishedExecution)
+			{
+				if (WIFEXITED(status))
+					m_iProcessReturnValue = WEXITSTATUS(status);
+				else
+					m_iProcessReturnValue = -1;
+
+				FinishExecution();
+			}
+			else
+			{
+				m_bFinishedExecution = true;
+			}
+		}
+	}
+#endif
 }
 
 // called when one of our processes finishes
 void CASW_Map_Builder::FinishExecution()
 {
-	m_bRunningProcess = false;	// next time we get it
+	m_bRunningProcess = false;
 
+#if defined(_WIN32)
 	CloseHandle(m_hChildStderrWr);
 
 	CloseHandle(m_hChildStdinRd);
@@ -433,28 +555,50 @@ void CASW_Map_Builder::FinishExecution()
 
 	CloseHandle(m_hChildStdoutRd);
 	CloseHandle(m_hChildStdoutWr);
+#else
+	close(stdoutPipe);
+	close(stdinPipe);
+#endif
 
 	if (m_iBuildStage == STAGE_VBSP && m_iProcessReturnValue == 0)
 	{
 		char buffer[512];
-		Q_snprintf(buffer, sizeof(buffer), "-game ..\\ %s %s", m_pMapBuilderOptions->GetString( "vvis", "" ), m_szLayoutName);	// todo: add code to chop into 256 blocks here
+
+#if defined(_WIN32)
+		Q_snprintf(buffer, sizeof(buffer), "-game ..\\ %s %s", m_pMapBuilderOptions->GetString("vvis", ""), m_szLayoutName);
+
 		Execute("bin/vvis.exe", buffer);
+#else
+		Q_snprintf(buffer, sizeof(buffer), "-game ../ %s %s", m_pMapBuilderOptions->GetString("vvis", ""), m_szLayoutName);
+
+		Execute("bin/vvis", buffer);
+#endif
+
 		m_iBuildStage = STAGE_VVIS;
 	}
 	else if (m_iBuildStage == STAGE_VVIS && m_iProcessReturnValue == 0)
 	{
-		if ( !m_pMapBuilderOptions->FindKey( "vrad", false ) )		// if no vrad key is specified in the map builder options, then skip vrad
+		if (!m_pMapBuilderOptions->FindKey("vrad", false))
 		{
 			m_iBuildStage = STAGE_NONE;
 			Msg("Map Build finished!\n");
 			m_flProgress = 1.0f;
-			Q_snprintf( m_szStatusMessage, sizeof( m_szStatusMessage ), "Build complete!" );
+			Q_snprintf(m_szStatusMessage, sizeof(m_szStatusMessage),
+					   "Build complete!");
 		}
 		else
 		{
 			char buffer[512];
-			Q_snprintf(buffer, sizeof(buffer), "-low -game ..\\ %s %s", m_pMapBuilderOptions->GetString( "vrad", "" ), m_szLayoutName);
+
+#if defined(_WIN32)
+			Q_snprintf(buffer, sizeof(buffer), "-low -game ..\\ %s %s", m_pMapBuilderOptions->GetString("vrad", ""), m_szLayoutName);
+
 			Execute("bin/vrad.exe", buffer);
+#else
+			Q_snprintf(buffer, sizeof(buffer), "-low -game ../ %s %s", m_pMapBuilderOptions->GetString("vrad", ""), m_szLayoutName);
+			Execute("bin/vrad", buffer);
+#endif
+
 			m_iBuildStage = STAGE_VRAD;
 		}
 	}
@@ -463,11 +607,13 @@ void CASW_Map_Builder::FinishExecution()
 		m_iBuildStage = STAGE_NONE;
 		Msg("Map Build finished!\n");
 		m_flProgress = 1.0f;
-		Q_snprintf( m_szStatusMessage, sizeof( m_szStatusMessage ), "Build complete!" );
+		Q_snprintf(m_szStatusMessage, sizeof(m_szStatusMessage),
+				   "Build complete!");
 	}
+
 	if (m_iProcessReturnValue == -1)
 	{
-		//Msg("Map Build error\n");
+		// Msg("Map Build error\n");
 	}
 }
 

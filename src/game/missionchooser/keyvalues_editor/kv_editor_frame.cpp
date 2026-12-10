@@ -102,7 +102,7 @@ void CKV_Editor_Frame::OnCommand( const char *command )
 		}
 		else if ( m_pEditor->GetKeys() )
 		{
-			m_pEditor->GetKeys()->SaveToFile( g_pFullFileSystem, m_szLastFileName, "GAME" );
+			m_pEditor->GetKeys()->SaveToFile( g_pFullFileSystem, m_szLastFileName, "GAME", false );
 		}
 		return;
 	}
@@ -169,7 +169,7 @@ void CKV_Editor_Frame::OnFileSelected( const char *fullpath )
         if ( m_pEditor->GetKeys() )
 		{
             Q_snprintf( m_szLastFileName, sizeof( m_szLastFileName ), "%s", fullpath );
-            m_pEditor->GetKeys()->SaveToFile( g_pFullFileSystem, fullpath, "GAME" );
+            m_pEditor->GetKeys()->SaveToFile( g_pFullFileSystem, fullpath, "GAME", false );
         }
 	}
 	else if ( m_FileSelectType == KV_FST_LAYOUT_OPEN )

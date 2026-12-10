@@ -23,6 +23,7 @@ $Project "server"
 
 $Project "missionchooser"
 {
+	"game\missionchooser\missionchooser_swarm.vpc"
 }
 
 
@@ -74,4 +75,9 @@ $Project "panoramadll"
 $Project "shaderapiempty"
 {
 	"materialsystem/shaderapiempty/shaderapiempty.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
+}
+
+$Project "fgdlib"
+{
+	"fgdlib/fgdlib.vpc"
 }

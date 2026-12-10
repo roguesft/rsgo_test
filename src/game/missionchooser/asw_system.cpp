@@ -89,3 +89,63 @@ void Sys_FindClose (FileFindHandle_t &searchhandle)
 		searchhandle = FILESYSTEM_INVALID_FIND_HANDLE;
 	}
 }
+
+#if __GNUC__ > 5
+
+extern "C" float __powf_finite(float x, float y)
+{
+	return powf(x, y);
+}
+
+extern "C" double __atan2_finite(double y, double x)
+{
+	return atan2(y, x);
+}
+
+extern "C" float __logf_finite(float f)
+{
+	return logf(f);
+}
+
+extern "C" float __acosf_finite(float f)
+{
+	return acosf(f);
+}
+
+extern "C" double __exp_finite(double f)
+{
+	return exp(f);
+}
+
+extern "C" float __expf_finite(float f)
+{
+	return expf(f);
+}
+
+extern "C" double __pow_finite(double x, double y)
+{
+	return pow(x, y);
+}
+
+extern "C" double __log_finite(double f)
+{
+	return log(f);
+}
+
+extern "C" double __log10_finite(double x) {
+	return std::log10(x);
+}
+
+extern "C" float __atan2f_finite(float y, float x) {
+	return std::atan2f(y, x);
+}
+
+extern "C" float __acos_finite(float num) {
+	return acosf(num);
+}
+
+extern "C" float __asin_finite( float num ) {
+	return asinf(num);
+}
+
+#endif

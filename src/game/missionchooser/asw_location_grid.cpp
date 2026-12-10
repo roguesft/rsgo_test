@@ -220,7 +220,7 @@ bool CASW_Reward::LoadFromKeyValues( KeyValues *pKeys, int iMissionDifficulty )
 		m_RewardType = ASW_REWARD_XP;
 		//TODO: this was the previous average of how much XP you got with the Tier system per objective.
 		// we probably want a more robust system for determining the amount of XP we want to reward on the mission
-		m_iRewardAmount = pKeys->GetInt( NULL, 400 * iMissionDifficulty );  
+		m_iRewardAmount = pKeys->GetInt( (int)NULL, (int)400 * iMissionDifficulty );
 		if ( m_iRewardAmount == 0 )
 		{
 			m_iRewardAmount = 400 * iMissionDifficulty;

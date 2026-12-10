@@ -6,6 +6,11 @@
 
 #include "missionchooser/iasw_map_builder.h"
 
+#ifdef POSIX
+#define HANDLE int
+#define _countof(a) (sizeof(a)/sizeof(*(a)))
+#endif // POSIX
+
 class KeyValues;
 class CMapLayout;
 class CLayoutSystem;
@@ -77,7 +82,9 @@ private:
 	char m_szOutputBuffer[MAP_BUILD_OUTPUT_BUFFER_SIZE];
 	bool m_bRunningProcess, m_bFinishedExecution;
 	int m_iProcessReturnValue;
-	HANDLE m_hChildStdinRd, m_hChildStdinWr, m_hChildStdoutRd, m_hChildStdoutWr, m_hChildStderrWr; 
+	HANDLE m_hChildStdinRd, m_hChildStdinWr, m_hChildStdoutRd, m_hChildStdoutWr, m_hChildStderrWr;
+	int stdoutPipe[2];
+	int stdinPipe[2];
 	HANDLE m_hProcess;
 
 	// Time at which to start map processing (map generation, map build, etc.).

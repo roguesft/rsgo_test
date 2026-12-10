@@ -6,6 +6,9 @@
 #include "leveltheme.h"
 #include "asw_spawn_selection.h"
 #include "asw_mission_chooser.h"
+#ifdef POSIX
+#define _countof(a) (sizeof(a)/sizeof(*(a)))
+#endif
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>

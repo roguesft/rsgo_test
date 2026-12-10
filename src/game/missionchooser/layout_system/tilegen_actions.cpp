@@ -11,7 +11,9 @@
 #include "tilegen_layout_system.h"
 #include "tilegen_ranges.h"
 #include "tilegen_actions.h"
-
+#if defined(POSIX)
+#define _countof(a) (sizeof(a)/sizeof(*(a)))
+#endif
 
 //////////////////////////////////////////////////////////////////////////
 // Forward Declarations

@@ -23,6 +23,10 @@
 #include "layout_system_editor/rule_instance_node_panel.h"
 #include "layout_system_editor/rule_instance_parameter_panel.h"
 
+#if defined(POSIX)
+#define _countof(a) (sizeof(a)/sizeof(*(a)))
+#endif
+
 using namespace vgui;
 
 //////////////////////////////////////////////////////////////////////////

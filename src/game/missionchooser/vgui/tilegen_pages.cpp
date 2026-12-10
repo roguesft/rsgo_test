@@ -76,7 +76,7 @@ void CTilegenKVEditorPage::OnCommand( const char *command )
 	if ( !Q_stricmp( command, "Save" ) )
 	{
 		KeyValues *pKV = GetKeyValues();
-		if ( pKV != NULL && !pKV->SaveToFile( g_pFullFileSystem, m_szFilename, "GAME" ) )
+		if ( pKV != NULL && !pKV->SaveToFile( g_pFullFileSystem, m_szFilename, "GAME", false ) )
 		{
 			if ( p4 )
 			{
@@ -118,7 +118,7 @@ void CTilegenKVEditorPage::OnCheckOutFromP4( KeyValues *pKV )
 		{
 			KeyValues *pKV = GetKeyValues();
 
-			if ( !pKV->SaveToFile( g_pFullFileSystem, m_szFilename, "GAME" ) )
+			if ( !pKV->SaveToFile( g_pFullFileSystem, m_szFilename, "GAME", false ) )
 			{
 				VGUIMessageBox( this, "Save Error!", "Checked out '%s' from Perforce, but failed to save file.", pPath );
 			}

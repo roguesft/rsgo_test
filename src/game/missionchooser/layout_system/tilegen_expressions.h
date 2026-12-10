@@ -854,8 +854,11 @@ template< typename TInput >
 class CTilegenExpression_CountRange : public CTilegenExpression_MapReduce< int, TInput >
 {
 public:
-	CTilegenExpression_CountRange( ITilegenRange< TInput > *pRange = NULL ) :
+	CTilegenExpression_CountRange( ITilegenRange< TInput > *pRange = NULL )
+#if !defined(POSIX)
+	:
 	  CTilegenExpression_MapReduce( pRange, new CTilegenExpression_LiteralInt( 1 ), new CTilegenExpression_Add(), "$$unused" )
+#endif
 	  {
 	  }
 };

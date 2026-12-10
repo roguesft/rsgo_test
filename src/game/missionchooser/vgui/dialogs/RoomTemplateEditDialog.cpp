@@ -27,6 +27,9 @@
 #include "room.h"
 #include "cdll_int.h"
 #include "p4lib/ip4.h"
+#ifdef POSIX
+#define _countof(a) (sizeof(a)/sizeof(*(a)))
+#endif
 
 // memdbgon must be the last include file in a .cpp file!!!
 #include <tier0/memdbgon.h>
@@ -238,7 +241,7 @@ void CRoomTemplateEditDialog::OnCommand( const char *command )
 				pMessage->SetOKButtonText( "#MessageBox_Yes" );
 				pMessage->SetCancelButtonText( "#MessageBox_No" );
 				pMessage->SetCommand( new KeyValues( "AddToP4", "file", fullPath ) );
-				pMessage->SetCancelCommand( new KeyValues( "AddToP4", "file", NULL ) );
+				pMessage->SetCancelCommand( new KeyValues( "AddToP4", "file", fullPath )  );
 				pMessage->DoModal();
 				return;
 			}

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CodeLite_Project Name="missionchooser" InternalType="">
+  <Description/>
+  <Dependencies/>
+  <Settings Type="Dynamic Library">
+    <GlobalSettings>
+      <Compiler Options="" C_Options="">
+        <IncludePath Value=""/>
+      </Compiler>
+      <Linker Options="">
+        <LibraryPath Value=""/>
+      </Linker>
+      <ResourceCompiler Options=""/>
+    </GlobalSettings>
+    <Configuration Name="Debug" CompilerType="gnu g++" DebuggerType="GNU gdb debugger" Type="Dynamic Library" BuildCmpWithGlobalSettings="append" BuildLnkWithGlobalSettings="append" BuildResWithGlobalSettings="append">
+      <CustomBuild Enabled="yes">
+        <RebuildCommand>make CFG=debug -f missionchooser_linux64.mak clean all</RebuildCommand>
+        <CleanCommand>make CFG=debug -f missionchooser_linux64.mak clean</CleanCommand>
+        <BuildCommand>make CFG=debug -f missionchooser_linux64.mak -j `getconf _NPROCESSORS_ONLN`</BuildCommand>
+        <WorkingDirectory>$(ProjectPath)</WorkingDirectory>
+      </CustomBuild>
+    </Configuration>
+    <Configuration Name="Release" CompilerType="gnu g++" DebuggerType="GNU gdb debugger" Type="Dynamic Library" BuildCmpWithGlobalSettings="append" BuildLnkWithGlobalSettings="append" BuildResWithGlobalSettings="append">
+      <CustomBuild Enabled="yes">
+        <RebuildCommand>make -f missionchooser_linux64.mak clean all</RebuildCommand>
+        <CleanCommand>make -f missionchooser_linux64.mak clean</CleanCommand>
+        <BuildCommand>make -f missionchooser_linux64.mak -j `getconf _NPROCESSORS_ONLN`</BuildCommand>
+        <WorkingDirectory>$(ProjectPath)</WorkingDirectory>
+      </CustomBuild>
+    </Configuration>
+  </Settings>
+    <VirtualDirectory Name="Source Files">
+      <File Name="../../game/missionchooser/layout_system/tilegen_actions.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_class_factories.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_enum.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_expressions.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_layout_system.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_listeners.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_mission_preprocessor.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_ranges.cpp"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_rule.cpp"/>
+      <File Name="../../game/missionchooser/layout_system_editor/layout_system_kv_editor.cpp"/>
+      <File Name="../../game/missionchooser/layout_system_editor/mission_panel.cpp"/>
+      <File Name="../../game/missionchooser/layout_system_editor/node_panel.cpp"/>
+      <File Name="../../game/missionchooser/layout_system_editor/rule_instance_node_panel.cpp"/>
+      <File Name="../../game/missionchooser/layout_system_editor/rule_instance_parameter_panel.cpp"/>
+      <File Name="../../game/missionchooser/layout_system_editor/state_node_panel.cpp"/>
+      <File Name="../../game/missionchooser/vgui/location_editor/location_editor_frame.cpp"/>
+      <File Name="../../game/missionchooser/vgui/location_editor/location_layout_panel.cpp"/>
+      <File Name="../../game/missionchooser/vgui/location_editor/mission_txt_leaf_panel.cpp"/>
+      <File Name="../../game/missionchooser/vgui/mission_editor/theme_room_picker.cpp"/>
+      <File Name="../../public/chunkfile.cpp"/>
+      <File Name="../../public/tier0/memoverride.cpp"/>
+      <File Name="../../public/vgui_controls/vgui_controls.cpp"/>
+      <File Name="asw_key_values_database.cpp"/>
+      <File Name="asw_location_grid.cpp"/>
+      <File Name="asw_map_builder.cpp"/>
+      <File Name="asw_mission_chooser.cpp"/>
+      <File Name="asw_mission_chooser_source_local.cpp"/>
+      <File Name="asw_mission_text_database.cpp"/>
+      <File Name="asw_npcs.cpp"/>
+      <File Name="asw_random_missions.cpp"/>
+      <File Name="asw_spawn_selection.cpp"/>
+      <File Name="asw_system.cpp"/>
+      <File Name="keyvalues_editor/kv_combo_leaf_panel.cpp"/>
+      <File Name="keyvalues_editor/kv_editor.cpp"/>
+      <File Name="keyvalues_editor/kv_editor_base_panel.cpp"/>
+      <File Name="keyvalues_editor/kv_editor_frame.cpp"/>
+      <File Name="keyvalues_editor/kv_fit_children_panel.cpp"/>
+      <File Name="keyvalues_editor/kv_leaf_panel.cpp"/>
+      <File Name="keyvalues_editor/kv_node_panel.cpp"/>
+      <File Name="TileSource/LevelTheme.cpp"/>
+      <File Name="TileSource/MapLayout.cpp"/>
+      <File Name="TileSource/Room.cpp"/>
+      <File Name="TileSource/RoomTemplate.cpp"/>
+      <File Name="TileSource/TagList.cpp"/>
+      <File Name="tile_check.cpp"/>
+      <File Name="vgui/dialogs/ExitEditDialog.cpp"/>
+      <File Name="vgui/dialogs/RoomTemplateEditDialog.cpp"/>
+      <File Name="vgui/dialogs/ThemeEditDialog.cpp"/>
+      <File Name="vgui/dialogs/ThemesDialog.cpp"/>
+      <File Name="vgui/dialogs/TileGenDialog.cpp"/>
+      <File Name="vgui/MapLayoutPanel.cpp"/>
+      <File Name="vgui/missionchooser_tgaimagepanel.cpp"/>
+      <File Name="vgui/npc_spawns_panel.cpp"/>
+      <File Name="vgui/PlacedRoomTemplatePanel.cpp"/>
+      <File Name="vgui/RoomTemplateListPanel.cpp"/>
+      <File Name="vgui/RoomTemplatePanel.cpp"/>
+      <File Name="vgui/ScrollingWindow.cpp"/>
+      <File Name="vgui/tilegen_pages.cpp"/>
+      <File Name="vgui/ToggleExitsPanel.cpp"/>
+      <File Name="VMFExporter.cpp"/>
+    </VirtualDirectory>
+    <VirtualDirectory Name="Header Files">
+      <File Name="../../game/missionchooser/layout_system/tilegen_actions.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_class_factories.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_class_interfaces.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_enum.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_expressions.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_layout_system.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_listeners.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_mission_preprocessor.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_ranges.h"/>
+      <File Name="../../game/missionchooser/layout_system/tilegen_rule.h"/>
+      <File Name="../../game/missionchooser/layout_system_editor/layout_system_kv_editor.h"/>
+      <File Name="../../game/missionchooser/layout_system_editor/mission_panel.h"/>
+      <File Name="../../game/missionchooser/layout_system_editor/node_panel.h"/>
+      <File Name="../../game/missionchooser/layout_system_editor/rule_instance_node_panel.h"/>
+      <File Name="../../game/missionchooser/layout_system_editor/rule_instance_parameter_panel.h"/>
+      <File Name="../../game/missionchooser/layout_system_editor/state_node_panel.h"/>
+      <File Name="../../game/missionchooser/vgui/location_editor/location_editor_frame.h"/>
+      <File Name="../../game/missionchooser/vgui/location_editor/location_layout_panel.h"/>
+      <File Name="../../game/missionchooser/vgui/location_editor/mission_txt_leaf_panel.h"/>
+      <File Name="../../game/missionchooser/vgui/mission_editor/theme_room_picker.h"/>
+      <File Name="../../public/chunkfile.h"/>
+      <File Name="../../public/missionchooser/iasw_mission_chooser.h"/>
+      <File Name="../../public/missionchooser/iasw_mission_chooser_source.h"/>
+      <File Name="../../public/missionchooser/iasw_random_missions.h"/>
+      <File Name="../../public/missionchooser/iasw_spawn_selection.h"/>
+      <File Name="../../public/tier1/interface.h"/>
+      <File Name="asw_key_values_database.h"/>
+      <File Name="asw_location_grid.h"/>
+      <File Name="asw_map_builder.h"/>
+      <File Name="asw_mission_chooser.h"/>
+      <File Name="asw_mission_chooser_source_local.h"/>
+      <File Name="asw_mission_text_database.h"/>
+      <File Name="asw_npcs.h"/>
+      <File Name="asw_random_missions.h"/>
+      <File Name="asw_spawn_selection.h"/>
+      <File Name="asw_system.h"/>
+      <File Name="keyvalues_editor/kv_combo_leaf_panel.h"/>
+      <File Name="keyvalues_editor/kv_editor.h"/>
+      <File Name="keyvalues_editor/kv_editor_base_panel.h"/>
+      <File Name="keyvalues_editor/kv_editor_frame.h"/>
+      <File Name="keyvalues_editor/kv_fit_children_panel.h"/>
+      <File Name="keyvalues_editor/kv_leaf_panel.h"/>
+      <File Name="keyvalues_editor/kv_node_panel.h"/>
+      <File Name="tilegen_core.h"/>
+      <File Name="TileSource/LevelTheme.h"/>
+      <File Name="TileSource/MapLayout.h"/>
+      <File Name="TileSource/Room.h"/>
+      <File Name="TileSource/RoomTemplate.h"/>
+      <File Name="TileSource/TagList.h"/>
+      <File Name="tile_check.h"/>
+      <File Name="vgui/dialogs/ExitEditDialog.h"/>
+      <File Name="vgui/dialogs/RoomTemplateEditDialog.h"/>
+      <File Name="vgui/dialogs/ThemeEditDialog.h"/>
+      <File Name="vgui/dialogs/ThemesDialog.h"/>
+      <File Name="vgui/dialogs/TileGenDialog.h"/>
+      <File Name="vgui/MapLayoutPanel.h"/>
+      <File Name="vgui/missionchooser_tgaimagepanel.h"/>
+      <File Name="vgui/npc_spawns_panel.h"/>
+      <File Name="vgui/PlacedRoomTemplatePanel.h"/>
+      <File Name="vgui/RoomTemplateListPanel.h"/>
+      <File Name="vgui/RoomTemplatePanel.h"/>
+      <File Name="vgui/ScrollingWindow.h"/>
+      <File Name="vgui/tilegen_pages.h"/>
+      <File Name="vgui/ToggleExitsPanel.h"/>
+      <File Name="VMFExporter.h"/>
+    </VirtualDirectory>
+    <VirtualDirectory Name="Resources">
+    </VirtualDirectory>
+    <VirtualDirectory Name="VPC Files">
+      <File Name="../../vpc_scripts/platform_dirs.vpc"/>
+      <File Name="../../vpc_scripts/source_base.vpc"/>
+      <File Name="../../vpc_scripts/source_dll_base.vpc"/>
+      <File Name="../../vpc_scripts/source_dll_posix_base.vpc"/>
+      <File Name="../../vpc_scripts/source_posix_base.vpc"/>
+      <File Name="../../vpc_scripts/source_video_base.vpc"/>
+      <File Name="../../vpc_scripts/version.vpc"/>
+      <File Name="../../vpc_scripts/version.vpc"/>
+      <File Name="missionchooser_swarm.vpc"/>
+      <File Name="missionchooser_swarm.vpc"/>
+    </VirtualDirectory>
+</CodeLite_Project>

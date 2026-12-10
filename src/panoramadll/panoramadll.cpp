@@ -41,6 +41,9 @@ panorama::UIEngine* uiengine = nullptr;
 AppSystemInfo_t s_pDependencies[] =
 {
     { "panorama_text_pango", "PanoramaTextServices001" },
+#ifdef _WIN32
+    { "imemanager", "IMEManager001" },
+#endif
     { NULL, NULL } // required to terminate list
 };
 
