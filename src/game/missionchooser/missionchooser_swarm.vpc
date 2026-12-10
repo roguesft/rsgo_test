@@ -36,6 +36,7 @@ $Configuration
 	{
 		$AdditionalIncludeDirectories	"$BASE;.\;.\vgui;.\vgui\dialogs;.\TileSource;.\keyvalues_editor"
 		$PreprocessorDefinitions		"$BASE;NO_STRING_T;VECTOR;VERSION_SAFE_STEAM_API_INTERFACES;PROTECTED_THINGS_ENABLE;strncpy=use_Q_strncpy_instead;_snprintf=use_Q_snprintf_instead" [!$POSIX]
+		$PreprocessorDefinitions		"$BASE;MISSIONCHOOSER"
 	}
 
 	$Linker
@@ -201,24 +202,31 @@ $Project "MissionChooser"
 		$File	"tilegen_core.h"
 		$File	"VMFExporter.cpp"
 		$File	"VMFExporter.h"
+		$File "$SRCDIR\game\client\aswgo_vpanelwrapper.cpp"
+		$File "$SRCDIR\game\client\aswgo_menu.cpp"
+		$File "$SRCDIR\game\client\aswgo_mdlpanel.cpp"
+		$File "$SRCDIR\game\client\aswgo_label.cpp"
+		$File "$SRCDIR\game\client\aswgo_frame.cpp"
+		$File "$SRCDIR\game\client\aswgo_editablepanel.cpp"
+		$File "$SRCDIR\game\client\aswgo_focusnavbar.cpp"
+		$File "$SRCDIR\interfaces\interfaces.cpp" [$POSIX]
+		$File "$SRCDIR/game/shared/tier0_stub.cpp"
+		$File "$SRCDIR/public/studio.cpp" // where i keep my stubs
+		$File "$SRCDIR/public/jigglebones.cpp"
 	}
 
-	$Folder	"Link Libraries"
+ 	$Folder	"Link Libraries"
 	{
 		$Lib		bitmap
 		$Lib		bonesetup
 		$Lib		dmxloader
-		$Lib		fgdlib
-		$Lib		jpeglib
 		$Lib		mathlib
 		$Lib		matsys_controls
 		$Lib		tier2
 		$Lib		tier3
-		$Lib		vbsp2lib [!$POSIX]
 		$Lib		vgui_controls
 		$Lib		vtf
 		$ImpLib		steam_api
-		$Lib		interfaces
-		$Lib		vgui_controls
+		$Lib		jpeglib [$POSIX]
  	}
 }

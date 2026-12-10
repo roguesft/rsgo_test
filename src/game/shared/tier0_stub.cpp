@@ -1,13 +1,12 @@
-//========= Copyright © 2025, Mohamed, All rights reserved. ============//
+//========= Copyright © 2025, Rogue, All rights reserved. ============//
 //
 // Purpose: Stubbing and defining TIER1 and TIER0 functions to avoid linker issues
 //
 //=============================================================================//
-#ifndef VRAD
+#if !defined(VRAD) || !defined(MISSIONCHOOSER)
 #include "cbase.h"
-#else
-#include <keyvalues.h>
 #endif
+#include <keyvalues.h>
 #include "tier0/dbg.h"
 #include "filesystem_init.h"
 #include "tier0/platform.h"

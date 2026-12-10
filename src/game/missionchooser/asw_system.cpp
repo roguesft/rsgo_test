@@ -148,4 +148,21 @@ extern "C" float __asin_finite( float num ) {
 	return asinf(num);
 }
 
+// from Emulsion SDK
+#include <keyvalues.h>
+void KeyValues::SetNextKey( KeyValues *pDat )
+{
+	m_pPeer = pDat;
+}
+
+KeyValues *KeyValues::GetFirstSubKey()
+{
+	return m_pSub;
+}
+
+KeyValues *KeyValues::GetNextKey()
+{
+	return m_pPeer;
+}
+
 #endif

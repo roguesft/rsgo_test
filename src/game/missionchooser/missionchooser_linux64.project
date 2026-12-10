@@ -30,6 +30,13 @@
     </Configuration>
   </Settings>
     <VirtualDirectory Name="Source Files">
+      <File Name="../../game/client/aswgo_editablepanel.cpp"/>
+      <File Name="../../game/client/aswgo_focusnavbar.cpp"/>
+      <File Name="../../game/client/aswgo_frame.cpp"/>
+      <File Name="../../game/client/aswgo_label.cpp"/>
+      <File Name="../../game/client/aswgo_mdlpanel.cpp"/>
+      <File Name="../../game/client/aswgo_menu.cpp"/>
+      <File Name="../../game/client/aswgo_vpanelwrapper.cpp"/>
       <File Name="../../game/missionchooser/layout_system/tilegen_actions.cpp"/>
       <File Name="../../game/missionchooser/layout_system/tilegen_class_factories.cpp"/>
       <File Name="../../game/missionchooser/layout_system/tilegen_enum.cpp"/>
@@ -49,7 +56,11 @@
       <File Name="../../game/missionchooser/vgui/location_editor/location_layout_panel.cpp"/>
       <File Name="../../game/missionchooser/vgui/location_editor/mission_txt_leaf_panel.cpp"/>
       <File Name="../../game/missionchooser/vgui/mission_editor/theme_room_picker.cpp"/>
+      <File Name="../../game/shared/tier0_stub.cpp"/>
+      <File Name="../../interfaces/interfaces.cpp"/>
       <File Name="../../public/chunkfile.cpp"/>
+      <File Name="../../public/jigglebones.cpp"/>
+      <File Name="../../public/studio.cpp"/>
       <File Name="../../public/tier0/memoverride.cpp"/>
       <File Name="../../public/vgui_controls/vgui_controls.cpp"/>
       <File Name="asw_key_values_database.cpp"/>
