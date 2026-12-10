@@ -21,12 +21,15 @@
 #include "inputsystem/buttoncode.h"
 #include "string_t.h"
 #include "toolframework/itoolentity.h"
+#include "steam/isteamremotestorage.h"
 
 #if !defined( _X360 )
 #include "xbox/xboxstubs.h"
 #endif
 
-#include "steam/isteamremotestorage.h"
+// #ifdef RESOURCES2
+// #include "../game/client/panelmetaclassmgr.h"
+// #endif
 
 //-----------------------------------------------------------------------------
 // forward declarations
@@ -71,6 +74,7 @@ class IAvatarImageMgr;
 class CSVCMsg_HltvReplay;
 class IScaleformSlotInitController {};
 
+// from NezuLoader, because i was lazy to do my own decomp of the struct
 struct CDemoPlaybackParameters_t {
 	unsigned long m_uiCaseID;
 	unsigned int m_uiHeaderPrefixLength;
@@ -86,7 +90,8 @@ struct CDemoPlaybackParameters_t {
 	unsigned long m_uiLiveMatchID4;
 	unsigned long m_uiLiveMatchID5;
 };
-// from sdk2013
+
+// from source sdk 2013
 struct WriteReplayScreenshotParams_t	// Passed from the engine into the client to take a screenshot
 {
 	const char	*m_pFilename;
@@ -136,6 +141,8 @@ typedef struct player_info_s
 	bool			fakeplayer;
 	// true if player is the HLTV proxy
 	bool			ishltv;
+	// true if player is the Replay proxy
+	bool			isreplay;
 	// custom files CRC for this player
 	CRC32_t			customFiles[MAX_CUSTOM_FILES];
 	// this counter increases each time the server downloaded a new file
@@ -550,7 +557,7 @@ public:
 
 	// This version does NOT check against FCVAR_CLIENTCMD_CAN_EXECUTE.
 	virtual void			ClientCmd_Unrestricted( const char *szCmdString, bool fromConsoleOrKeybind = false ) = 0;
-	virtual void			ClientCmd_Unrestricted( const char *szCmdString , bool fromConsoleOrKeybind, int nUserSlot, bool bCheckValidSlot = true ) = 0;
+	virtual void			ClientCmd_Unrestricted( const char *szCmdString , bool fromConsoleOrKeybind, int nUserSlot, bool bCheckValidSlot = true ) = 0; // csgosdk
 
 	// This used to be accessible through the cl_restrict_server_commands cvar.
 	// By default, Valve games restrict the server to only being able to execute commands marked with FCVAR_SERVER_CAN_EXECUTE.
@@ -570,9 +577,8 @@ public:
 	// Causes the engine to read in the user's configuration on disk
 	virtual void			ReadConfiguration( const int iController, const bool readDefault ) = 0;
 
-	// disabled in p2, but reenabled  in CS:GO - rogue
-	virtual void SetAchievementMgr( IAchievementMgr *pAchievementMgr ) = 0;
-	virtual IAchievementMgr *GetAchievementMgr() = 0;
+	virtual void SetAchievementMgr( IAchievementMgr *pAchievementMgr ) = 0; // csgosdk
+	virtual IAchievementMgr *GetAchievementMgr() = 0; // csgosdk
 
 	virtual bool			MapLoadFailed( void ) = 0;
 	virtual void			SetMapLoadFailed( bool bState ) = 0;
@@ -657,7 +663,7 @@ public:
 	virtual void SetGamestatsData( CGamestatsData *pGamestatsData ) = 0;
 	virtual CGamestatsData *GetGamestatsData() = 0;
 
-	virtual float GetMouseDelta(int* par1, int* par2, bool par3 = false) = 0;
+	virtual float GetMouseDelta(int* par1, int* par2, bool par3) = 0;
 
 	// Given the string pBinding which may be bound to a key,
 	//  returns the string name of the key to which this string is bound. Returns NULL if no such binding exists
@@ -707,7 +713,6 @@ public:
 	//	pKeyValues	- key values to be serialized and sent to server
 	//				  the pointer is deleted inside the function: pKeyValues->deleteThis()
 	virtual void ServerCmdKeyValues( KeyValues *pKeyValues ) = 0;
-	virtual void SendMessageToServer( INetMessage *par1, bool par2 = false, bool par3 = false ) = 0;
 	virtual void SpherePaintSurface(model_t* param_1, Vector* param_2, unsigned char param_3, float param_4, float param_5) = 0;
 	virtual bool HasPaintmap() = 0;
 	virtual void EnablePaintmapRender() = 0;
@@ -769,6 +774,7 @@ public:
 	virtual void ExecuteExceptionHandler( const char *szStringVal ) = 0;
 	virtual float GetPlayerVoiceVolume( unsigned long player_id ) = 0;
 	virtual void SetPlayerVoiceVolume( unsigned long, float fVol ) = 0;
+	virtual void SendMessageToServer( INetMessage *par1, bool par2, bool par3 ) = 0;
 };
 
 
@@ -811,7 +817,8 @@ public:
 	// Display a hud text message
 	virtual void			HudText( const char * message ) = 0;
 
-	virtual bool			HudShouldPaintThisFrame() = 0; // csgo sdk
+	virtual bool			HudShouldPaintThisFrame() = 0; // csgosdk
+
 	virtual bool 			ShouldDrawDropdownConsole() = 0; // p2sdk
 
 	// Mouse Input Interfaces
@@ -876,7 +883,6 @@ public:
 	// entindex is -2 to represent the local client's voice being acked by the server.
 	// entindex is GetPlayer() when the server acknowledges that the local client is talking.
 	virtual void			VoiceStatus( int entindex, int iSsSlot, qboolean bTalking ) = 0;
-	virtual bool			PlayerAudible( int iPlayerIndex ) = 0;
 
 	// Networked string table definitions have arrived, allow client .dll to
 	//  hook string changes with a callback function ( see INetworkStringTableClient.h )
@@ -921,7 +927,7 @@ public:
 	virtual void			OnDemoPlaybackStart( char const* pDemoBaseName ) = 0;
 	virtual void			OnDemoPlaybackStop() = 0;
 	virtual void			OnDemoPlaybackRestart() = 0;
-	virtual void			SetDemoPlaybackHighlightXuid( uint64 xuid, bool bLowlights ) = 0;
+	virtual void			SetDemoPlaybackHighlightXuid( uint64 xuid, bool par2 ) = 0;
 	virtual void			ShowHighlightSkippingMessage( bool bState, int nCurrentTick = 0, int nTickStart = 0, int nTickStop = 0 ) = 0;
 
 	// Demo polish callbacks.
@@ -943,9 +949,9 @@ public:
 	// save game screenshot writing
 	virtual void			WriteSaveGameScreenshotOfSize( const char *pFilename, int width, int height, bool bCreatePowerOf2Padded, bool bWriteVTF );
 	// these 2 p2sdk
-	virtual void 			WriteReplayScreenshot(WriteReplayScreenshotParams_t &params) = 0; // params from cs:go sdk - rogue
+	virtual void 			WriteReplayScreenshot(WriteReplayScreenshotParams_t &params) = 0; // csgosdk
 	virtual void 			UpdateReplayScreenshotCache() = 0;
-	// these are from CS:GO SDK - rogue
+	// these are from csgosdk
 	virtual int	 GetSpectatorTarget( ClientDLLObserverMode_t* pObserverMode ) = 0;
 	virtual bool GetSoundSpatialization( SpatializationInfo_t& info ) = 0;
 	virtual void Hud_SaveStarted() = 0;
@@ -987,6 +993,7 @@ public:
 	virtual void IN_PreKeyEvent( int eventcode, ButtonCode_t keynum, const char *pszCurrentBinding ) = 0;
 	virtual bool PlayerDeathInfo(IClientEntity* e, float* timeSinceDeath) = 0;
 	virtual bool PlayerOnSameTeamAsLocalPlayer(IClientEntity* e) = 0;
+	virtual bool PlayerAudible( int par1 ) = 0;
 
 	// Gets the current view
 	virtual bool			GetPlayerView( CViewSetup &playerView ) = 0;

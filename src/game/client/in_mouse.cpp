@@ -580,7 +580,7 @@ void CInput::AccumulateMouse( int nSlot )
 		ResetMouse();
 #elif defined( POSIX ) // was USE_SDL
 		int dx, dy;
-		engine->GetMouseDelta( dx, dy ); // rogue - from SDK2013
+		engine->GetMouseDelta( dx, dy, false ); // rogue - from source sdk 2013
 		user.m_flAccumulatedMouseXMovement += dx;
 		user.m_flAccumulatedMouseYMovement += dy;
 #else
