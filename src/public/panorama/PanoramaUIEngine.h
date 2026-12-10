@@ -249,11 +249,146 @@ public:
     virtual void ShutdownUIEngine(void) = 0;
     virtual panorama::UIEngine* AccessUIEngine(void) = 0;
     virtual void HandleInputEvent(const InputEvent_t &par1, const CUtlVector<panorama::IUIWindow *> &par2, bool par3 ) = 0;
-    virtual void SetIMEAllowed( bool bAllowed ) = 0;
-    virtual int DeleteClosedWindows() = 0;
+    virtual void SetIMEAllowed( bool bAllowed ) = 0; // call qword ptr [rax+0A0h]
+    virtual int DeleteClosedWindows() = 0; // unk2();
     virtual IDirect3DDevice9* GetD3Device() = 0;
     virtual void SetD3Device( IDirect3DDevice9* device ) = 0;
     virtual void AddDeviceDependentObject( IShaderDeviceDependentObject *pObject ) = 0;
     virtual void RemoveDeviceDependentObject( IShaderDeviceDependentObject *pObject ) = 0;
 };
+
+namespace panorama
+{
+    inline IPanoramaUIEngine* g_pUIEngine = nullptr;
+    panorama::UIEngine* g_pOtherUIEngine = nullptr;
+
+    inline bool GetPanoramaPtr()
+    {
+        CSysModule* module = Sys_LoadModule(
+#if defined(POSIX)
+            "panorama_original_client.so"
+#else
+            "panorama_original.dll"
+#endif
+        );
+
+        if (!module)
+            return false;
+
+        CreateInterfaceFn factory = Sys_GetFactory(module);
+
+        if (!factory)
+            return false;
+
+        g_pUIEngine = static_cast<IPanoramaUIEngine*>(factory(PANORAMAUI_ENGINE_INTERFACE_VERSION, nullptr));
+
+        if (!g_pUIEngine)
+            return false;
+
+        g_pOtherUIEngine = g_pUIEngine->AccessUIEngine();
+
+        return g_pOtherUIEngine != nullptr;
+    }
+
+    inline UIEngine* UIEngineInstance()
+    {
+        return g_pUIEngine ? g_pUIEngine->AccessUIEngine() : nullptr;
+    }
+}
+
+#define DECLARE_PANORAMA_EVENT(name, param1, param2) \
+    class name \
+    { \
+    public: \
+        typedef param1 TypenameParam1; \
+        typedef param2 TypenameParam2; \
+        static const int cParams = 2; \
+        static const bool bPanelEvent = false; \
+        static panorama::CPanoramaSymbol symbol; \
+        static const char* pchEvent; \
+        \
+        static panorama::CPanoramaSymbol GetEventType() \
+        { \
+            return symbol; \
+        } \
+    }; \
+    \
+    template<class T, class U> \
+    void RegisterEventHandler( \
+        const name& t, \
+        T* pPanel, \
+        bool (U::*memberfunc)(param1, param2)) \
+    { \
+        panorama::CPanoramaSymbol eventType = t.GetEventType(); \
+        panorama::UIEngineInstance()->RegisterEventHandler( \
+            eventType, \
+            pPanel, \
+            UtlMakeDelegate(pPanel, memberfunc).GetAbstractDelegate()); \
+    } \
+    \
+    template<class T, class U> \
+    void UnregisterEventHandler( \
+        const name& t, \
+        T* pPanel, \
+        bool (U::*memberfunc)(param1, param2)) \
+    { \
+        panorama::CPanoramaSymbol eventType = t.GetEventType(); \
+        panorama::UIEngineInstance()->UnregisterEventHandler( \
+            eventType, \
+            pPanel, \
+            UtlMakeDelegate(pPanel, memberfunc).GetAbstractDelegate()); \
+    } \
+    \
+    template<class T, class U> \
+    void RegisterEventHandlerOnPanel( \
+        const name& t, \
+        panorama::IUIPanel* pPanel, \
+        T* pHandler, \
+        bool (U::*memberfunc)(param1, param2)) \
+    { \
+        panorama::CPanoramaSymbol eventType = t.GetEventType(); \
+        panorama::UIEngineInstance()->RegisterEventHandler( \
+            eventType, \
+            pPanel, \
+            UtlMakeDelegate(pHandler, memberfunc).GetAbstractDelegate()); \
+    } \
+    \
+    template<class T, class U> \
+    void UnregisterEventHandlerOnPanel( \
+        const name& t, \
+        panorama::IUIPanel* pPanel, \
+        T* pHandler, \
+        bool (U::*memberfunc)(param1, param2)) \
+    { \
+        panorama::CPanoramaSymbol eventType = t.GetEventType(); \
+        panorama::UIEngineInstance()->UnregisterEventHandler( \
+            eventType, \
+            pPanel, \
+            UtlMakeDelegate(pHandler, memberfunc).GetAbstractDelegate()); \
+    } \
+    \
+    template<class T, class U> \
+    void RegisterForUnhandledEvent( \
+        const name& t, \
+        T* pObj, \
+        bool (U::*memberfunc)(param1, param2)) \
+    { \
+        panorama::CPanoramaSymbol eventType = t.GetEventType(); \
+        panorama::UIEngineInstance()->RegisterForUnhandledEvent( \
+            eventType, \
+            UtlMakeDelegate(pObj, memberfunc).GetAbstractDelegate()); \
+    } \
+    \
+    template<class T, class U> \
+    void UnregisterForUnhandledEvent( \
+        const name& t, \
+        T* pObj, \
+        bool (U::*memberfunc)(param1, param2)) \
+    { \
+        panorama::CPanoramaSymbol eventType = t.GetEventType(); \
+        panorama::UIEngineInstance()->UnregisterForUnhandledEvent( \
+            eventType, \
+            UtlMakeDelegate(pObj, memberfunc).GetAbstractDelegate()); \
+    }
+
 #endif
