@@ -779,7 +779,7 @@ public:
 	virtual void			ReplayUI_SendMessage( KeyValues *pMsg ) {}
 
 	// Get the client replay factory
-	virtual void* GetReplayFactory();
+	virtual IReplayFactory* GetReplayFactory();
 
 	// Clear out the local player's replay pointer so it doesn't get deleted
 	virtual void			ClearLocalPlayerReplayPtr();
@@ -2996,7 +2996,7 @@ bool CHLClient::CacheReplayRagdolls(const char* pFilename, int nStartTick)
 #endif
 }
 
-void *CHLClient::GetReplayFactory()
+IReplayFactory *CHLClient::GetReplayFactory()
 {
 	return NULL;
 }

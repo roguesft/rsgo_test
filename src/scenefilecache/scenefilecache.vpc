@@ -1,0 +1,39 @@
+//-----------------------------------------------------------------------------
+//	SCENEFILECACHE.VPC
+//
+//	Project Script
+//-----------------------------------------------------------------------------
+
+$Macro SRCDIR		".."
+$Macro OUTBINDIR	"$SRCDIR\..\game\bin" [!$POSIX]
+$Macro OUTBINDIR	"$SRCDIR\..\game\bin\linux64" [$POSIX]
+
+$Include "$SRCDIR\vpc_scripts\source_dll_base.vpc"
+
+$Configuration
+{
+	$General
+	{
+			AdditionalIncludeDirectories	"$SRCDIR/scenefilecache;$BASE"
+	}
+
+	$Compiler
+	{
+		$PreprocessorDefinitions		"$BASE;VRAD"
+	}
+}
+
+$Project "scenefilecache"
+{
+	$Folder	"Source Files"
+	{
+		$File	"scenefilecache.cpp"
+		//$File	"$SRCDIR/game/shared/tier0_stub.cpp"
+	}
+
+	$Folder	"Link Libraries"
+	{
+		$Lib		interfaces
+		$Lib		tier1
+ 	}
+}

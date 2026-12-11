@@ -1303,7 +1303,7 @@ void C_GameInstructor::ReadLessonsFromFile( const char *pchFileName )
 			continue;
 		}
 
-		CScriptedIconLesson *pNewLesson = new CScriptedIconLesson( m_pScriptKeys->GetName(), false, false, m_nSplitScreenSlot );
+		CScriptedIconLesson *pNewLesson = new CScriptedIconLesson( m_pScriptKeys->GetName(), false, false );
 		GetGameInstructor().DefineLesson( pNewLesson );
 	}
 

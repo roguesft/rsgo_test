@@ -79,5 +79,10 @@ $Project "shaderapiempty"
 
 $Project "fgdlib"
 {
-	"fgdlib/fgdlib.vpc"
+	"fgdlib/fgdlib.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
+}
+
+$Project "scenefilecache"
+{
+	"scenefilecache/scenefilecache.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
 }

@@ -16,6 +16,7 @@ $Group "game"
 	"panoramadll"
 	//"shaderapiempty"
 	"fgdlib"
+	"scenefilecache"
 }
 
 $Group "shaders"
