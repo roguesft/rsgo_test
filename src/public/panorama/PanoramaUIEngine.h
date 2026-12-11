@@ -292,6 +292,10 @@ namespace panorama
 
     inline UIEngine* UIEngineInstance()
     {
+        if(!GetPanoramaPtr())
+        {
+            return nullptr;
+        }
         return g_pUIEngine ? g_pUIEngine->AccessUIEngine() : nullptr;
     }
 }
