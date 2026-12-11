@@ -192,8 +192,6 @@ enum ClientFrameStage_t
 	FRAME_RENDER_START,
 	// We've finished rendering the scene.
 	FRAME_RENDER_END,
-
-	FRAME_NET_FULL_FRAME_UPDATE_ON_REMOVE
 };
 
 // Used by RenderView
