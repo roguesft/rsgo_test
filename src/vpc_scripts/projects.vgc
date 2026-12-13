@@ -86,3 +86,8 @@ $Project "scenefilecache"
 {
 	"scenefilecache/scenefilecache.vpc" [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
 }
+
+$Project "matchmaking"
+{
+	"matchmaking/matchmaking.vpc"  [$WINDOWS || $WIN64 || $X360 || $POSIX || $PS3]
+}

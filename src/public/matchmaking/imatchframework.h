@@ -15,7 +15,7 @@
 class IMatchFramework;
 class IMatchSession;
 
-#include "appframework/iAppSystem.h"
+#include "appframework/iappsystem.h"
 
 #include "tier1/interface.h"
 #include "keyvalues.h"
@@ -97,6 +97,13 @@ public:
 
 	// Issue a session command
 	virtual void Command( KeyValues *pCommand ) = 0;
+
+	// NOTICE: stuff from IMatchSessionInternal, I didn't want to make a wrapper class so i did this
+	// stay mad, dork. - rogue
+	 virtual void OnEvent(KeyValues *pEvent) = 0;
+	 virtual void Update() = 0;
+	 virtual void UpdateTeamProperties(KeyValues *pTeamProperties) = 0;
+	 virtual unsigned long GetSessionID() = 0;
 };
 
 

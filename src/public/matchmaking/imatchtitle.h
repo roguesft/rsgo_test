@@ -87,6 +87,7 @@ public:
 
 	// Start up a listen server with the given settings
 	virtual bool StartServerMap( KeyValues *pSettings ) = 0;
+	virtual void OnEvent( KeyValues *pEvent ) = 0;
 };
 
 //

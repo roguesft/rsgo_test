@@ -17,6 +17,7 @@ $Group "game"
 	//"shaderapiempty"
 	"fgdlib"
 	"scenefilecache"
+	"matchmaking"
 }
 
 $Group "shaders"

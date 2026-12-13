@@ -1,0 +1,37 @@
+//-----------------------------------------------------------------------------
+//	MATCHMAKING.VPC
+//
+//	Project Script
+//-----------------------------------------------------------------------------
+
+$Macro SRCDIR		".."
+$Macro OUTBINDIR	"$SRCDIR\..\game\skeleton\bin" [!$POSIX]
+$Macro OUTBINDIR	"$SRCDIR\..\game\bin\skeleton\linux64" [$POSIX]
+
+$Include "$SRCDIR\vpc_scripts\source_dll_base.vpc"
+
+$Configuration
+{
+	$General
+	{
+			AdditionalIncludeDirectories	".\;$BASE;$SRCDIR\public\matchmaking"
+	}
+}
+
+$Project "matchmaking"
+{
+	$Folder	"Source Files"
+	{
+		$File	"matchevents.cpp"
+		$File   "matchextensions.cpp"
+		$File   "matchframework.cpp"
+		$File   "matchsession.cpp"
+		$File   "matchsystem.cpp"
+        $File   "matchtitle.cpp"
+	}
+
+	$Folder	"Link Libraries"
+	{
+		$Lib		interfaces
+ 	}
+}
