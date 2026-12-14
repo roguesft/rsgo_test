@@ -740,9 +740,9 @@ bool CServerGameDLL::DLLInit( CreateInterfaceFn appSystemFactory,
 	if ( !g_pMatchFramework )
 		return false;
 
-	if ( IMatchExtensions *pIMatchExtensions = g_pMatchFramework->GetMatchExtensions() )
-		pIMatchExtensions->RegisterExtensionInterface(
-			INTERFACEVERSION_SERVERGAMEDLL, static_cast< IServerGameDLL * >( this ) );
+	// if ( IMatchExtensions *pIMatchExtensions = g_pMatchFramework->GetMatchExtensions() )
+		// pIMatchExtensions->RegisterExtensionInterface(
+			// INTERFACEVERSION_SERVERGAMEDLL, static_cast< IServerGameDLL * >( this ) );
 
 	COM_TimestampedLog( "Factories - Finish" );
 
