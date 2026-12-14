@@ -103,7 +103,7 @@ public:
 	 virtual void OnEvent(KeyValues *pEvent) = 0;
 	 virtual void Update() = 0;
 	 virtual void UpdateTeamProperties(KeyValues *pTeamProperties) = 0;
-	 virtual unsigned long GetSessionID() = 0;
+	 virtual uint64 GetSessionID() = 0;
 };
 
 
