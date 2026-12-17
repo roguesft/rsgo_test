@@ -677,10 +677,13 @@ void CAI_BaseNPC::SelectDeathPose( const CTakeDamageInfo &info )
 //-----------------------------------------------------------------------------
 void CAI_BaseNPC::Event_Killed( const CTakeDamageInfo &info )
 {
-	/*if( info.GetDamage() >= ( m_iMaxHealth * 0.75f ) )
+#ifdef BRUTAL
+	if( info.GetDamage() >= ( m_iMaxHealth * 0.75f ) )
 	{
 		if( info.GetDamageType() & ( DMG_BUCKSHOT | DMG_BLAST ) )
 		{
+			Vector vecDamageDir = info.GetDamageForce();
+			UTIL_BloodSpray(WorldSpaceCenter(), vecDamageDir, BLOOD_COLOR_RED, 13, FX_BLOODSPRAY_ALL);
 			CGib::SpawnSpecificGibs( this, 1, 750, 1500, "models/gibs/pgib_p1.mdl", 5 );
 			CGib::SpawnSpecificGibs( this, 1, 750, 1500, "models/gibs/pgib_p2.mdl", 5 );
 			CGib::SpawnSpecificGibs( this, 1, 750, 1500, "models/gibs/pgib_p3.mdl", 5 );
@@ -697,7 +700,8 @@ void CAI_BaseNPC::Event_Killed( const CTakeDamageInfo &info )
 			CGib::SpawnSpecificGibs( this, 1, 750, 1500, "models/gibs/rgib_p6.mdl", 5 );
 			CGib::SpawnSpecificGibs( this, 1, 750, 1500, "models/gibs/gibhead.mdl", 5 );
 		}
-	}*/
+	}
+#endif
 	if (IsCurSchedule(SCHED_NPC_FREEZE))
 	{
 		// We're frozen; don't die.
@@ -11065,7 +11069,8 @@ void CAI_BaseNPC::Precache( void )
 	PrecacheScriptSound( "AI_BaseNPC.BodyDrop_Light" );
 	PrecacheScriptSound( "AI_BaseNPC.SentenceStop" );
 
-	/*PrecacheModel("models/gibs/pgib_p1.mdl");
+#ifdef BRUTAL
+	PrecacheModel("models/gibs/pgib_p1.mdl");
 	PrecacheModel("models/gibs/pgib_p2.mdl");
 	PrecacheModel("models/gibs/pgib_p3.mdl");
 	PrecacheModel("models/gibs/pgib_p4.mdl");
@@ -11079,7 +11084,8 @@ void CAI_BaseNPC::Precache( void )
 	PrecacheModel("models/gibs/rgib_p4.mdl");
 	PrecacheModel("models/gibs/rgib_p5.mdl");
 	PrecacheModel("models/gibs/rgib_p6.mdl");
-	PrecacheModel("models/gibs/gibhead.mdl");*/
+	PrecacheModel("models/gibs/gibhead.mdl");
+#endif
 
 	BaseClass::Precache();
 }
