@@ -63,7 +63,7 @@ class IClientMaterialSystem;
 class CPaintMaterial;
 class IPaintMapDataManager;
 class IPaintMapTextureManager;
-
+struct CascadedShadowMappingState_t;
 
 //-----------------------------------------------------------------------------
 // The vertex format type
@@ -1139,6 +1139,9 @@ public:
 	// The cull mode
 	virtual void				CullMode( MaterialCullMode_t cullMode ) = 0;
 	virtual void				FlipCullMode( void ) = 0; //CW->CCW or CCW->CW, intended for mirror support where the view matrix is flipped horizontally
+	virtual void				BeginGeneratingCSMs(void) = 0;
+	virtual void				EndGeneratingCSMs(void) = 0;
+	virtual void				PerpareForCascadeDraw(int some_int, float some_float1, float some_float2);
 
 	// end matrix api
 
@@ -1167,6 +1170,10 @@ public:
 	// Creates/destroys Mesh
 	virtual IMesh* CreateStaticMesh( VertexFormat_t fmt, const char *pTextureBudgetGroup, IMaterial * pMaterial = NULL, VertexStreamSpec_t *pStreamSpec = NULL ) = 0;
 	virtual void DestroyStaticMesh( IMesh* mesh ) = 0;
+
+	virtual bool IsCascadedShadowMapping() const = 0;
+	virtual void SetCascadedShadowMapping(bool bEnable) = 0;
+	virtual void SetCascadedShadowMappingState(const CascadedShadowMappingState_t &state, ITexture *pDepthTextureAtlas) = 0;
 
 	// Gets the dynamic mesh associated with the currently bound material
 	// note that you've got to render the mesh before calling this function 
