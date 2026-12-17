@@ -57,6 +57,8 @@ $Project "Server (Skeleton)"
 			$File	"skeleton\skeleton_player.cpp"
 			$File	"skeleton\skeleton_playermove.cpp"
 			//$File 	"skeleton\prop_devcube.cpp"
+
+			$File	"$SRCDIR\game\shared\skeleton\weapon_chainsaw.cpp"
 		}
 	}
 }

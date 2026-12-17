@@ -68,6 +68,8 @@ $Project "Client (Skeleton)"
 			$File	"skeleton\skeleton_in_main.cpp"
 			$File	"skeleton\skeleton_prediction.cpp"
 			$File	"skeleton\vgui_rootpanel_skeleton.cpp"
+
+			$File	"$SRCDIR\game\shared\skeleton\weapon_chainsaw.cpp"
 		}
 	}
 
