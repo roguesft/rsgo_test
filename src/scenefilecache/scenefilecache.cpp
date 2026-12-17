@@ -81,7 +81,7 @@ private:
 
 bool CSceneFileCache::Connect(CreateInterfaceFn factory)
 {
-    filesystem = (*factory)("VFileSystem017", nullptr);
+    filesystem = (*factory)(FILESYSTEM_INTERFACE_VERSION, nullptr);
     return filesystem != nullptr;
 }
 
