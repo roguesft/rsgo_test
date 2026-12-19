@@ -108,6 +108,7 @@
       <File Name="../../game/shared/skeleton/skeleton_gamerules.cpp"/>
       <File Name="../../game/shared/skeleton/skeleton_parsers.cpp"/>
       <File Name="../../game/shared/skeleton/skeleton_usermessages.cpp"/>
+      <File Name="../../game/shared/skeleton/weapon_chainsaw.cpp"/>
       <File Name="../../game/shared/smmod/weapon_parse_custom_weapon.cpp"/>
       <File Name="../../game/shared/SoundEmitterSystem.cpp"/>
       <File Name="../../game/shared/soundenvelope.cpp"/>

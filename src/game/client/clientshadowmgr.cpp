@@ -99,6 +99,7 @@
 #include "debugoverlay_shared.h"
 #include "shaderapi/ishaderapi.h"
 #include "renderparm.h"
+#include "c_lights.h"
 #include "rendertexture.h"
 #include "clientalphaproperty.h"
 #include "flashlighteffect.h"
@@ -1001,6 +1002,15 @@ private:
 	ShadowType_t GetActualShadowCastType( ClientShadowHandle_t handle ) const;
 	ShadowType_t GetActualShadowCastType( IClientRenderable *pRenderable ) const;
 
+	virtual ShadowHandle_t GetShadowDepthHandle( int num )
+	{
+		if ( num < 0 || num >= ARRAYSIZE( m_ActiveDepthTextureShadows ) )	return SHADOW_HANDLE_INVALID;
+		ClientShadowHandle_t handle = m_ActiveDepthTextureShadows[ num ];
+		if ( handle == CLIENTSHADOW_INVALID_HANDLE ) return SHADOW_HANDLE_INVALID;
+
+		return m_Shadows[ handle ].m_ShadowHandle;
+	}
+
 	// Builds a simple blobby shadow
 	void BuildOrthoShadow( IClientRenderable* pRenderable, ClientShadowHandle_t handle, const Vector& mins, const Vector& maxs);
 
@@ -1125,6 +1135,10 @@ private:
 	static void ComputeFalloffInfo( const ClientShadow_t& shadow, Vector* pShadowFalloffParams );
 
 private:
+	ClientShadowHandle_t m_ActiveDepthTextureShadows[ 64 ];
+	ShadowHandle_t m_ActiveDepthTextureHandle;
+	CTextureReference m_CascadedDepthTexture;
+	CTextureReference m_CascadedColorTexture;
 	Vector	m_SimpleShadowDir;
 	color32	m_AmbientLightColor;
 	CMaterialReference m_SimpleShadow;
@@ -1412,8 +1426,7 @@ CClientShadowMgr::CClientShadowMgr() :
 	m_bShadowFromWorldLights( false ),
 	m_bSuppressShadowFromWorldLights( false )
 {
-
-	
+	m_ActiveDepthTextureHandle = SHADOW_HANDLE_INVALID;
 }
 
 
@@ -1669,6 +1682,10 @@ void CClientShadowMgr::InitDepthTextureShadows()
 			m_DepthTextureCacheLocks.AddToTail( bFalse );
 		}
 
+		const int iCadcadedShadowWidth = 8192;
+		const int iCadcadedShadowHeight = 8192;
+		m_CascadedColorTexture.InitRenderTarget( iCadcadedShadowWidth, iCadcadedShadowHeight, RT_SIZE_NO_CHANGE, nullFormat, MATERIAL_RT_DEPTH_NONE, false, "_rt_CascadedShadowColor" );
+		m_CascadedDepthTexture.InitRenderTarget( iCadcadedShadowWidth, iCadcadedShadowHeight, RT_SIZE_NO_CHANGE, dstFormat, MATERIAL_RT_DEPTH_NONE, false, "_rt_CascadedShadowDepth" );
 		materials->EndRenderTargetAllocation();
 	}
 }
@@ -1687,6 +1704,9 @@ void CClientShadowMgr::ShutdownDepthTextureShadows()
 			m_DepthTextureCacheLocks.Remove( m_DepthTextureCache.Count()-1 );
 			m_DepthTextureCache.Remove( m_DepthTextureCache.Count()-1 );
 		}
+
+		m_CascadedDepthTexture.Shutdown();
+		m_CascadedColorTexture.Shutdown();
 
 		m_bDepthTexturesAllocated = false;
 	}
@@ -2436,6 +2456,10 @@ ClientShadowHandle_t CClientShadowMgr::CreateShadow( ClientEntityHandle_t entity
 void CClientShadowMgr::UpdateFlashlightState( ClientShadowHandle_t shadowHandle, const FlashlightState_t &flashlightState )
 {
 	VPROF_BUDGET( "CClientShadowMgr::UpdateFlashlightState", VPROF_BUDGETGROUP_SHADOW_DEPTH_TEXTURING );
+
+	ClientShadow_t &shadow = m_Shadows[shadowHandle];
+	BuildPerspectiveWorldToFlashlightMatrix( shadow.m_WorldToShadow, flashlightState );
+	shadowmgr->UpdateFlashlightState( shadow.m_ShadowHandle, flashlightState );
 
 	if( flashlightState.m_bEnableShadows && r_flashlightdepthtexture.GetBool() )
 	{
@@ -4249,7 +4273,8 @@ void CClientShadowMgr::ReprojectShadows()
 		return;
 	}
 
-	bool bRenderToTextureActive = r_shadowrendertotexture.GetBool();
+	bool bRenderToTextureActive = r_shadowrendertotexture.GetBool() &&
+			( g_pCSMEnvLight == NULL || !g_pCSMEnvLight->IsCascadedShadowMappingEnabled() );
 	if ( !m_RenderToTextureActive && bRenderToTextureActive )
 	{
 		materials->ReEnableRenderTargetAllocation_IRealizeIfICallThisAllTexturesWillBeUnloadedAndLoadTimeWillSufferHorribly();
@@ -4934,8 +4959,10 @@ void CClientShadowMgr::AddShadowToReceiver( ClientShadowHandle_t handle,
 	if (pSourceRenderable == pRenderable)
 		return;
 
+	int flags = SHADOW_FLAGS_PROJECTED_TEXTURE_TYPE_MASK;
+
 	// Don't bother if this renderable doesn't receive shadows or light from flashlights
-	if( !pRenderable->ShouldReceiveProjectedTextures( SHADOW_FLAGS_PROJECTED_TEXTURE_TYPE_MASK ) )
+	if( !pRenderable->ShouldReceiveProjectedTextures( flags ) )
 		return;
 
 	// Cull if the origin is on the wrong side of a shadow clip plane....
@@ -5627,6 +5654,13 @@ void CClientShadowMgr::ComputeShadowDepthTextures( const CViewSetup &viewSetup )
 	ClientShadowHandle_t pActiveDepthShadows[1024];
 	int nActiveDepthShadowCount = BuildActiveShadowDepthList( viewSetup, ARRAYSIZE( pActiveDepthShadows ), pActiveDepthShadows, iNumHighRes );
 
+	for ( int i = 0; i < m_nMaxDepthTextureShadows; i++ )
+	{
+		m_ActiveDepthTextureShadows[ i ] = SHADOW_HANDLE_INVALID;
+	}
+
+	Assert( m_nMaxDepthTextureShadows < ARRAYSIZE( m_ActiveDepthTextureShadows ) );
+
 	int iLowResStart = ( iNumHighRes >= m_nMaxDepthTextureShadows ? 0 : iNumHighRes );
 
 	// Iterate over all existing textures and allocate shadow textures
@@ -5644,8 +5678,15 @@ void CClientShadowMgr::ComputeShadowDepthTextures( const CViewSetup &viewSetup )
 		{
 			// If we don't get one, that means all the shadow maps allowed for this fram have already been used, no depth texture
 			shadowmgr->SetFlashlightDepthTexture( shadow.m_ShadowHandle, NULL, 0 );
+			if ( j <= ( INT_FLASHLIGHT_DEPTHTEXTURE_FALLBACK_LAST - INT_FLASHLIGHT_DEPTHTEXTURE_FALLBACK_FIRST ) )
+			{
+				pRenderContext->SetIntRenderingParameter( INT_FLASHLIGHT_DEPTHTEXTURE_FALLBACK_FIRST + j, 0 );
+			}
 			continue;
 		}
+
+		m_ActiveDepthTextureHandle = shadow.m_ShadowHandle;
+		m_ActiveDepthTextureShadows[ j ] = shadow.m_ShadowHandle;
 
 		CViewSetup shadowView;
 		shadowView.m_flAspectRatio = 1.0f;
@@ -5707,6 +5748,16 @@ void CClientShadowMgr::ComputeShadowDepthTextures( const CViewSetup &viewSetup )
 
 		// Render to the shadow depth texture with appropriate view
 		view->UpdateShadowDepthTexture( m_DummyColorTexture, shadowDepthTexture, shadowView );
+
+		if ( j <= ( INT_FLASHLIGHT_DEPTHTEXTURE_FALLBACK_LAST - INT_FLASHLIGHT_DEPTHTEXTURE_FALLBACK_FIRST ) )
+		{
+			pRenderContext->SetIntRenderingParameter( INT_FLASHLIGHT_DEPTHTEXTURE_FALLBACK_FIRST + j, reinterpret_cast<int>( &(*shadowDepthTexture) )  );
+			FlashlightState_t state = shadowmgr->GetFlashlightState( shadow.m_ShadowHandle );
+			state.m_nShadowQuality = state.m_nShadowQuality | ( ( j + 1 ) << 16 );
+			shadowmgr->UpdateFlashlightState( shadow.m_ShadowHandle, state );
+		}
+
+		m_ActiveDepthTextureHandle = SHADOW_HANDLE_INVALID;
 
 		// Associate the shadow depth texture and stencil bit with the flashlight for use during scene rendering
 		shadowmgr->SetFlashlightDepthTexture( shadow.m_ShadowHandle, shadowDepthTexture, 0 );

@@ -109,6 +109,7 @@
       <File Name="../../game/shared/skeleton/skeleton_gamerules.cpp"/>
       <File Name="../../game/shared/skeleton/skeleton_parsers.cpp"/>
       <File Name="../../game/shared/skeleton/skeleton_usermessages.cpp"/>
+      <File Name="../../game/shared/skeleton/weapon_chainsaw.cpp"/>
       <File Name="../../game/shared/smmod/weapon_parse_custom_weapon.cpp"/>
       <File Name="../../game/shared/SoundEmitterSystem.cpp"/>
       <File Name="../../game/shared/soundenvelope.cpp"/>
@@ -248,6 +249,8 @@
       <File Name="c_impact_effects.cpp"/>
       <File Name="c_info_overlay_accessor.cpp"/>
       <File Name="c_lightglow.cpp"/>
+      <File Name="c_lights.cpp"/>
+      <File Name="c_lights.cpp"/>
       <File Name="C_MaterialModifyControl.cpp"/>
       <File Name="c_movie_display.cpp"/>
       <File Name="c_movie_explosion.cpp"/>

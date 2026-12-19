@@ -490,6 +490,7 @@ protected:
 	// Sets up, cleans up the main 3D view
 	void			SetupMain3DView( int nSlot, const CViewSetup &view, const CViewSetup &hudViewSetup, int &nClearFlags, ITexture *pRenderTarget );
 	void			CleanupMain3DView( const CViewSetup &view );
+	void			UpdateCascadedShadow( const CViewSetup &view );
 
 	void			GetLetterBoxRectangles( int nSlot, const CViewSetup &view, CUtlVector< vrect_t >& vecLetterBoxRectangles );
 	void			DrawLetterBoxRectangles( int nSlot, const CUtlVector< vrect_t >& vecLetterBoxRectangles );

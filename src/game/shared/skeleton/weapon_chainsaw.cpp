@@ -27,7 +27,7 @@
 #ifdef GAME_DLL
 #include "player.h"
 #else
-#define CWeaponChainsaw c_WeaponChainsaw
+#define CWeaponChainsaw C_WeaponChainsaw
 #endif
 
 class CWeaponChainsaw : public CBaseCombatWeapon
