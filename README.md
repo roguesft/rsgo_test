@@ -1,3 +1,7 @@
+basically this was supposed to be an SDK for CS:Go engine with decompiled stuff but it uses leaked code. im not mainting this shit anymore.
+feel free to use it in your project, just credit "rogue".
+
+// old license
 RS:GO SOURCE CODE LICENSE
 
 You may copy and modify the source code in this repository to develop a modified version
